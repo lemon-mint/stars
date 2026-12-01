@@ -167,7 +167,7 @@ Repository: [below/HelloSilicon](https://github.com/below/HelloSilicon)
 
 Author: [below](https://github.com/below)
 
-Stars: 5013
+Stars: 5016
 
 Forks: 329
 
@@ -184,9 +184,9 @@ Repository: [briansmith/ring](https://github.com/briansmith/ring)
 
 Author: [briansmith](https://github.com/briansmith)
 
-Stars: 4160
+Stars: 4191
 
-Forks: 811
+Forks: 817
 
 License: Other
 
@@ -201,7 +201,7 @@ Repository: [ebitengine/purego](https://github.com/ebitengine/purego)
 
 Author: [ebitengine](https://github.com/ebitengine)
 
-Stars: 4136
+Stars: 4144
 
 Forks: 144
 
@@ -218,9 +218,9 @@ Repository: [klauspost/reedsolomon](https://github.com/klauspost/reedsolomon)
 
 Author: [klauspost](https://github.com/klauspost)
 
-Stars: 2099
+Stars: 2100
 
-Forks: 281
+Forks: 280
 
 License: MIT License
 
@@ -235,9 +235,9 @@ Repository: [microsoft/MS-DOS](https://github.com/microsoft/MS-DOS)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 32251
+Stars: 32256
 
-Forks: 4693
+Forks: 4698
 
 License: MIT License
 
@@ -252,9 +252,9 @@ Repository: [minio/minlz](https://github.com/minio/minlz)
 
 Author: [minio](https://github.com/minio)
 
-Stars: 184
+Stars: 185
 
-Forks: 20
+Forks: 21
 
 License: Apache License 2.0
 
@@ -269,9 +269,9 @@ Repository: [mytechnotalent/Reverse-Engineering](https://github.com/mytechnotale
 
 Author: [mytechnotalent](https://github.com/mytechnotalent)
 
-Stars: 15262
+Stars: 15303
 
-Forks: 1699
+Forks: 1707
 
 License: Apache License 2.0
 
@@ -305,7 +305,7 @@ Author: [stuartcarnie](https://github.com/stuartcarnie)
 
 Stars: 192
 
-Forks: 9
+Forks: 8
 
 License: Other
 
@@ -575,7 +575,7 @@ Repository: [Aorimn/dislocker](https://github.com/Aorimn/dislocker)
 
 Author: [Aorimn](https://github.com/Aorimn)
 
-Stars: 1961
+Stars: 1964
 
 Forks: 236
 
@@ -643,7 +643,7 @@ Repository: [DaveBben/esp32-llm](https://github.com/DaveBben/esp32-llm)
 
 Author: [DaveBben](https://github.com/DaveBben)
 
-Stars: 669
+Stars: 672
 
 Forks: 86
 
@@ -677,9 +677,9 @@ Repository: [Dr-TSNG/ZygiskNext](https://github.com/Dr-TSNG/ZygiskNext)
 
 Author: [Dr-TSNG](https://github.com/Dr-TSNG)
 
-Stars: 11181
+Stars: 11250
 
-Forks: 645
+Forks: 647
 
 License: Other
 
@@ -711,7 +711,7 @@ Repository: [GrapheneOS/hardened_malloc](https://github.com/GrapheneOS/hardened_
 
 Author: [GrapheneOS](https://github.com/GrapheneOS)
 
-Stars: 2082
+Stars: 2083
 
 Forks: 183
 
@@ -745,9 +745,9 @@ Repository: [Mbed-TLS/mbedtls](https://github.com/Mbed-TLS/mbedtls)
 
 Author: [Mbed-TLS](https://github.com/Mbed-TLS)
 
-Stars: 7085
+Stars: 7097
 
-Forks: 3039
+Forks: 3041
 
 License: Other
 
@@ -762,7 +762,7 @@ Repository: [Mithril-mine/libmdbx](https://github.com/Mithril-mine/libmdbx)
 
 Author: [Mithril-mine](https://github.com/Mithril-mine)
 
-Stars: 1482
+Stars: 1484
 
 Forks: 158
 
@@ -779,9 +779,9 @@ Repository: [NLnetLabs/unbound](https://github.com/NLnetLabs/unbound)
 
 Author: [NLnetLabs](https://github.com/NLnetLabs)
 
-Stars: 5104
+Stars: 5112
 
-Forks: 478
+Forks: 477
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -796,9 +796,9 @@ Repository: [NVIDIA/open-gpu-kernel-modules](https://github.com/NVIDIA/open-gpu-
 
 Author: [NVIDIA](https://github.com/NVIDIA)
 
-Stars: 17643
+Stars: 17672
 
-Forks: 2011
+Forks: 2027
 
 License: Other
 
@@ -813,7 +813,7 @@ Repository: [OpenCyphal/libcanard](https://github.com/OpenCyphal/libcanard)
 
 Author: [OpenCyphal](https://github.com/OpenCyphal)
 
-Stars: 456
+Stars: 457
 
 Forks: 221
 
@@ -830,9 +830,9 @@ Repository: [OpenSC/OpenSC](https://github.com/OpenSC/OpenSC)
 
 Author: [OpenSC](https://github.com/OpenSC)
 
-Stars: 3132
+Stars: 3134
 
-Forks: 882
+Forks: 883
 
 License: GNU Lesser General Public License v2.1
 
@@ -847,9 +847,9 @@ Repository: [PQClean/PQClean](https://github.com/PQClean/PQClean)
 
 Author: [PQClean](https://github.com/PQClean)
 
-Stars: 957
+Stars: 956
 
-Forks: 197
+Forks: 198
 
 License: Other
 
@@ -881,9 +881,9 @@ Repository: [QwenAudio/SenseVoice](https://github.com/QwenAudio/SenseVoice)
 
 Author: [QwenAudio](https://github.com/QwenAudio)
 
-Stars: 9818
+Stars: 9847
 
-Forks: 851
+Forks: 855
 
 License: MIT License
 
@@ -898,9 +898,9 @@ Repository: [RfidResearchGroup/ChameleonUltra](https://github.com/RfidResearchGr
 
 Author: [RfidResearchGroup](https://github.com/RfidResearchGroup)
 
-Stars: 3275
+Stars: 3294
 
-Forks: 507
+Forks: 515
 
 License: GNU General Public License v3.0
 
@@ -915,7 +915,7 @@ Repository: [Snapchat/ModJS](https://github.com/Snapchat/ModJS)
 
 Author: [Snapchat](https://github.com/Snapchat)
 
-Stars: 225
+Stars: 226
 
 Forks: 15
 
@@ -934,7 +934,7 @@ Author: [ThakeeNathees](https://github.com/ThakeeNathees)
 
 Stars: 1548
 
-Forks: 85
+Forks: 84
 
 License: MIT License
 
@@ -949,9 +949,9 @@ Repository: [TheAlgorithms/C](https://github.com/TheAlgorithms/C)
 
 Author: [TheAlgorithms](https://github.com/TheAlgorithms)
 
-Stars: 22675
+Stars: 22685
 
-Forks: 4816
+Forks: 4815
 
 License: GNU General Public License v3.0
 
@@ -983,7 +983,7 @@ Repository: [ValdikSS/GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI)
 
 Author: [ValdikSS](https://github.com/ValdikSS)
 
-Stars: 28895
+Stars: 28907
 
 Forks: 2269
 
@@ -1017,7 +1017,7 @@ Repository: [Yubico/libfido2](https://github.com/Yubico/libfido2)
 
 Author: [Yubico](https://github.com/Yubico)
 
-Stars: 754
+Stars: 756
 
 Forks: 201
 
@@ -1034,9 +1034,9 @@ Repository: [apache/nuttx](https://github.com/apache/nuttx)
 
 Author: [apache](https://github.com/apache)
 
-Stars: 4134
+Stars: 4138
 
-Forks: 1784
+Forks: 1793
 
 License: Apache License 2.0
 
@@ -1068,9 +1068,9 @@ Repository: [arendst/Tasmota](https://github.com/arendst/Tasmota)
 
 Author: [arendst](https://github.com/arendst)
 
-Stars: 25027
+Stars: 25051
 
-Forks: 5222
+Forks: 5227
 
 License: GNU General Public License v3.0
 
@@ -1085,7 +1085,7 @@ Repository: [ashvardanian/NumKong](https://github.com/ashvardanian/NumKong)
 
 Author: [ashvardanian](https://github.com/ashvardanian)
 
-Stars: 1912
+Stars: 1915
 
 Forks: 142
 
@@ -1102,7 +1102,7 @@ Repository: [avaneev/prvhash](https://github.com/avaneev/prvhash)
 
 Author: [avaneev](https://github.com/avaneev)
 
-Stars: 330
+Stars: 331
 
 Forks: 25
 
@@ -1119,9 +1119,9 @@ Repository: [aws/s2n-tls](https://github.com/aws/s2n-tls)
 
 Author: [aws](https://github.com/aws)
 
-Stars: 4797
+Stars: 4795
 
-Forks: 820
+Forks: 819
 
 License: Apache License 2.0
 
@@ -1136,9 +1136,9 @@ Repository: [axboe/liburing](https://github.com/axboe/liburing)
 
 Author: [axboe](https://github.com/axboe)
 
-Stars: 3827
+Stars: 3831
 
-Forks: 559
+Forks: 560
 
 License: MIT License
 
@@ -1153,7 +1153,7 @@ Repository: [bdwgc/bdwgc](https://github.com/bdwgc/bdwgc)
 
 Author: [bdwgc](https://github.com/bdwgc)
 
-Stars: 3567
+Stars: 3571
 
 Forks: 453
 
@@ -1170,9 +1170,9 @@ Repository: [bellard/mquickjs](https://github.com/bellard/mquickjs)
 
 Author: [bellard](https://github.com/bellard)
 
-Stars: 6244
+Stars: 6246
 
-Forks: 251
+Forks: 252
 
 License: Other
 
@@ -1189,7 +1189,7 @@ Author: [bminor](https://github.com/bminor)
 
 Stars: 1890
 
-Forks: 490
+Forks: 493
 
 License: GNU Lesser General Public License v2.1
 
@@ -1204,9 +1204,9 @@ Repository: [bol-van/zapret](https://github.com/bol-van/zapret)
 
 Author: [bol-van](https://github.com/bol-van)
 
-Stars: 17680
+Stars: 17724
 
-Forks: 1332
+Forks: 1328
 
 License: Other
 
@@ -1238,9 +1238,9 @@ Repository: [bulwarkid/virtual-fido](https://github.com/bulwarkid/virtual-fido)
 
 Author: [bulwarkid](https://github.com/bulwarkid)
 
-Stars: 1432
+Stars: 1433
 
-Forks: 92
+Forks: 93
 
 License: MIT License
 
@@ -1255,7 +1255,7 @@ Repository: [capstone-engine/capstone](https://github.com/capstone-engine/capsto
 
 Author: [capstone-engine](https://github.com/capstone-engine)
 
-Stars: 9220
+Stars: 9230
 
 Forks: 1758
 
@@ -1274,7 +1274,7 @@ Author: [ciniml](https://github.com/ciniml)
 
 Stars: 971
 
-Forks: 114
+Forks: 116
 
 License: Other
 
@@ -1289,9 +1289,9 @@ Repository: [citusdata/citus](https://github.com/citusdata/citus)
 
 Author: [citusdata](https://github.com/citusdata)
 
-Stars: 12873
+Stars: 12877
 
-Forks: 812
+Forks: 814
 
 License: GNU Affero General Public License v3.0
 
@@ -1323,7 +1323,7 @@ Repository: [cloudius-systems/osv](https://github.com/cloudius-systems/osv)
 
 Author: [cloudius-systems](https://github.com/cloudius-systems)
 
-Stars: 4267
+Stars: 4270
 
 Forks: 612
 
@@ -1340,9 +1340,9 @@ Repository: [cnlohr/rawdrawandroid](https://github.com/cnlohr/rawdrawandroid)
 
 Author: [cnlohr](https://github.com/cnlohr)
 
-Stars: 4341
+Stars: 4342
 
-Forks: 264
+Forks: 263
 
 License: MIT License
 
@@ -1357,9 +1357,9 @@ Repository: [containers/bubblewrap](https://github.com/containers/bubblewrap)
 
 Author: [containers](https://github.com/containers)
 
-Stars: 9627
+Stars: 9698
 
-Forks: 418
+Forks: 423
 
 License: Other
 
@@ -1442,9 +1442,9 @@ Repository: [dicedb/dicedb](https://github.com/dicedb/dicedb)
 
 Author: [dicedb](https://github.com/dicedb)
 
-Stars: 10774
+Stars: 10775
 
-Forks: 1398
+Forks: 1399
 
 License: Other
 
@@ -1459,7 +1459,7 @@ Repository: [dynup/kpatch](https://github.com/dynup/kpatch)
 
 Author: [dynup](https://github.com/dynup)
 
-Stars: 1704
+Stars: 1705
 
 Forks: 350
 
@@ -1476,7 +1476,7 @@ Repository: [emmericp/ixy](https://github.com/emmericp/ixy)
 
 Author: [emmericp](https://github.com/emmericp)
 
-Stars: 1327
+Stars: 1328
 
 Forks: 140
 
@@ -1527,7 +1527,7 @@ Repository: [gen2brain/malgo](https://github.com/gen2brain/malgo)
 
 Author: [gen2brain](https://github.com/gen2brain)
 
-Stars: 439
+Stars: 441
 
 Forks: 64
 
@@ -1544,9 +1544,9 @@ Repository: [giltene/wrk2](https://github.com/giltene/wrk2)
 
 Author: [giltene](https://github.com/giltene)
 
-Stars: 4642
+Stars: 4644
 
-Forks: 424
+Forks: 423
 
 License: Apache License 2.0
 
@@ -1561,9 +1561,9 @@ Repository: [glfw/glfw](https://github.com/glfw/glfw)
 
 Author: [glfw](https://github.com/glfw)
 
-Stars: 15481
+Stars: 15486
 
-Forks: 5988
+Forks: 5989
 
 License: zlib License
 
@@ -1612,9 +1612,9 @@ Repository: [google/XNNPACK](https://github.com/google/XNNPACK)
 
 Author: [google](https://github.com/google)
 
-Stars: 2508
+Stars: 2511
 
-Forks: 598
+Forks: 599
 
 License: Other
 
@@ -1629,9 +1629,9 @@ Repository: [google/go-tpm-tools](https://github.com/google/go-tpm-tools)
 
 Author: [google](https://github.com/google)
 
-Stars: 312
+Stars: 313
 
-Forks: 123
+Forks: 124
 
 License: Apache License 2.0
 
@@ -1648,7 +1648,7 @@ Author: [google](https://github.com/google)
 
 Stars: 1292
 
-Forks: 90
+Forks: 89
 
 License: Apache License 2.0
 
@@ -1665,7 +1665,7 @@ Author: [google](https://github.com/google)
 
 Stars: 978
 
-Forks: 246
+Forks: 245
 
 License: GNU General Public License v2.0
 
@@ -1714,9 +1714,9 @@ Repository: [google/sanitizers](https://github.com/google/sanitizers)
 
 Author: [google](https://github.com/google)
 
-Stars: 12538
+Stars: 12541
 
-Forks: 1099
+Forks: 1101
 
 License: Other
 
@@ -1731,7 +1731,7 @@ Repository: [google/wuffs](https://github.com/google/wuffs)
 
 Author: [google](https://github.com/google)
 
-Stars: 4895
+Stars: 4900
 
 Forks: 156
 
@@ -1750,7 +1750,7 @@ Author: [gsliepen](https://github.com/gsliepen)
 
 Stars: 2270
 
-Forks: 302
+Forks: 304
 
 License: Other
 
@@ -1782,9 +1782,9 @@ Repository: [immortalwrt/immortalwrt](https://github.com/immortalwrt/immortalwrt
 
 Author: [immortalwrt](https://github.com/immortalwrt)
 
-Stars: 12007
+Stars: 12030
 
-Forks: 4149
+Forks: 4158
 
 License: Other
 
@@ -1816,7 +1816,7 @@ Repository: [jamesroberts/fastwsgi](https://github.com/jamesroberts/fastwsgi)
 
 Author: [jamesroberts](https://github.com/jamesroberts)
 
-Stars: 512
+Stars: 511
 
 Forks: 19
 
@@ -1833,9 +1833,9 @@ Repository: [jart/cosmopolitan](https://github.com/jart/cosmopolitan)
 
 Author: [jart](https://github.com/jart)
 
-Stars: 21452
+Stars: 21467
 
-Forks: 788
+Forks: 791
 
 License: ISC License
 
@@ -1850,9 +1850,9 @@ Repository: [jedisct1/libsodium](https://github.com/jedisct1/libsodium)
 
 Author: [jedisct1](https://github.com/jedisct1)
 
-Stars: 14078
+Stars: 14092
 
-Forks: 1893
+Forks: 1895
 
 License: Other
 
@@ -1867,9 +1867,9 @@ Repository: [jedisct1/minisign](https://github.com/jedisct1/minisign)
 
 Author: [jedisct1](https://github.com/jedisct1)
 
-Stars: 2902
+Stars: 2907
 
-Forks: 157
+Forks: 158
 
 License: ISC License
 
@@ -1901,7 +1901,7 @@ Repository: [jerryscript-project/jerryscript](https://github.com/jerryscript-pro
 
 Author: [jerryscript-project](https://github.com/jerryscript-project)
 
-Stars: 7422
+Stars: 7423
 
 Forks: 693
 
@@ -1986,9 +1986,9 @@ Repository: [libvips/libvips](https://github.com/libvips/libvips)
 
 Author: [libvips](https://github.com/libvips)
 
-Stars: 11839
+Stars: 11855
 
-Forks: 810
+Forks: 812
 
 License: GNU Lesser General Public License v2.1
 
@@ -2003,9 +2003,9 @@ Repository: [mackron/miniaudio](https://github.com/mackron/miniaudio)
 
 Author: [mackron](https://github.com/mackron)
 
-Stars: 7703
+Stars: 7732
 
-Forks: 653
+Forks: 654
 
 License: Other
 
@@ -2020,9 +2020,9 @@ Repository: [maharmstone/btrfs](https://github.com/maharmstone/btrfs)
 
 Author: [maharmstone](https://github.com/maharmstone)
 
-Stars: 7938
+Stars: 7948
 
-Forks: 314
+Forks: 313
 
 License: GNU Lesser General Public License v3.0
 
@@ -2037,9 +2037,9 @@ Repository: [maharmstone/quibble](https://github.com/maharmstone/quibble)
 
 Author: [maharmstone](https://github.com/maharmstone)
 
-Stars: 2474
+Stars: 2476
 
-Forks: 106
+Forks: 108
 
 License: GNU Lesser General Public License v3.0
 
@@ -2054,9 +2054,9 @@ Repository: [martijnvanbrummelen/nwipe](https://github.com/martijnvanbrummelen/n
 
 Author: [martijnvanbrummelen](https://github.com/martijnvanbrummelen)
 
-Stars: 1250
+Stars: 1251
 
-Forks: 127
+Forks: 128
 
 License: GNU General Public License v2.0
 
@@ -2071,9 +2071,9 @@ Repository: [mattconte/tlsf](https://github.com/mattconte/tlsf)
 
 Author: [mattconte](https://github.com/mattconte)
 
-Stars: 1646
+Stars: 1648
 
-Forks: 242
+Forks: 243
 
 License: Other
 
@@ -2088,9 +2088,9 @@ Repository: [meta/zstd](https://github.com/meta/zstd)
 
 Author: [meta](https://github.com/meta)
 
-Stars: 28332
+Stars: 28407
 
-Forks: 2713
+Forks: 2718
 
 License: Other
 
@@ -2107,7 +2107,7 @@ Author: [microsoft](https://github.com/microsoft)
 
 Stars: 95
 
-Forks: 43
+Forks: 44
 
 License: MIT License
 
@@ -2124,7 +2124,7 @@ Author: [microsoft](https://github.com/microsoft)
 
 Stars: 168
 
-Forks: 47
+Forks: 48
 
 License: MIT License
 
@@ -2139,9 +2139,9 @@ Repository: [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 141411
+Stars: 141625
 
-Forks: 8737
+Forks: 8748
 
 License: MIT License
 
@@ -2173,9 +2173,9 @@ Repository: [microsoft/mimalloc](https://github.com/microsoft/mimalloc)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 13579
+Stars: 13599
 
-Forks: 1226
+Forks: 1229
 
 License: MIT License
 
@@ -2190,9 +2190,9 @@ Repository: [microsoft/msquic](https://github.com/microsoft/msquic)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 4804
+Stars: 4811
 
-Forks: 731
+Forks: 737
 
 License: MIT License
 
@@ -2209,7 +2209,7 @@ Author: [microsoft](https://github.com/microsoft)
 
 Stars: 191
 
-Forks: 39
+Forks: 40
 
 License: MIT License
 
@@ -2241,9 +2241,9 @@ Repository: [miniupnp/miniupnp](https://github.com/miniupnp/miniupnp)
 
 Author: [miniupnp](https://github.com/miniupnp)
 
-Stars: 1615
+Stars: 1616
 
-Forks: 490
+Forks: 491
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -2258,9 +2258,9 @@ Repository: [mupq/pqm4](https://github.com/mupq/pqm4)
 
 Author: [mupq](https://github.com/mupq)
 
-Stars: 466
+Stars: 468
 
-Forks: 130
+Forks: 132
 
 License: Other
 
@@ -2275,9 +2275,9 @@ Repository: [nanopb/nanopb](https://github.com/nanopb/nanopb)
 
 Author: [nanopb](https://github.com/nanopb)
 
-Stars: 5620
+Stars: 5622
 
-Forks: 1062
+Forks: 1063
 
 License: zlib License
 
@@ -2294,7 +2294,7 @@ Author: [nbd-wtf](https://github.com/nbd-wtf)
 
 Stars: 407
 
-Forks: 131
+Forks: 132
 
 License: MIT License
 
@@ -2309,9 +2309,9 @@ Repository: [ngtcp2/ngtcp2](https://github.com/ngtcp2/ngtcp2)
 
 Author: [ngtcp2](https://github.com/ngtcp2)
 
-Stars: 1548
+Stars: 1550
 
-Forks: 315
+Forks: 316
 
 License: MIT License
 
@@ -2326,7 +2326,7 @@ Repository: [ntop/nDPI](https://github.com/ntop/nDPI)
 
 Author: [ntop](https://github.com/ntop)
 
-Stars: 4681
+Stars: 4685
 
 Forks: 1025
 
@@ -2343,9 +2343,9 @@ Repository: [obsproject/obs-studio](https://github.com/obsproject/obs-studio)
 
 Author: [obsproject](https://github.com/obsproject)
 
-Stars: 80154
+Stars: 80360
 
-Forks: 11372
+Forks: 11429
 
 License: GNU General Public License v2.0
 
@@ -2360,9 +2360,9 @@ Repository: [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/libo
 
 Author: [open-quantum-safe](https://github.com/open-quantum-safe)
 
-Stars: 3138
+Stars: 3145
 
-Forks: 814
+Forks: 816
 
 License: Other
 
@@ -2377,9 +2377,9 @@ Repository: [openwrt/openwrt](https://github.com/openwrt/openwrt)
 
 Author: [openwrt](https://github.com/openwrt)
 
-Stars: 29366
+Stars: 29433
 
-Forks: 13522
+Forks: 13569
 
 License: Other
 
@@ -2394,9 +2394,9 @@ Repository: [p2r3/bareiron](https://github.com/p2r3/bareiron)
 
 Author: [p2r3](https://github.com/p2r3)
 
-Stars: 4460
+Stars: 4462
 
-Forks: 270
+Forks: 271
 
 License: GNU General Public License v3.0
 
@@ -2413,7 +2413,7 @@ Author: [pgEdge](https://github.com/pgEdge)
 
 Stars: 770
 
-Forks: 60
+Forks: 61
 
 License: Other
 
@@ -2445,9 +2445,9 @@ Repository: [pgvector/pgvector](https://github.com/pgvector/pgvector)
 
 Author: [pgvector](https://github.com/pgvector)
 
-Stars: 23825
+Stars: 23890
 
-Forks: 1408
+Forks: 1421
 
 License: Other
 
@@ -2496,7 +2496,7 @@ Repository: [powturbo/Turbo-Base64](https://github.com/powturbo/Turbo-Base64)
 
 Author: [powturbo](https://github.com/powturbo)
 
-Stars: 340
+Stars: 341
 
 Forks: 48
 
@@ -2513,9 +2513,9 @@ Repository: [pq-crystals/dilithium](https://github.com/pq-crystals/dilithium)
 
 Author: [pq-crystals](https://github.com/pq-crystals)
 
-Stars: 626
+Stars: 628
 
-Forks: 229
+Forks: 230
 
 License: Other
 
@@ -2530,9 +2530,9 @@ Repository: [quickjs-ng/quickjs](https://github.com/quickjs-ng/quickjs)
 
 Author: [quickjs-ng](https://github.com/quickjs-ng)
 
-Stars: 4206
+Stars: 4234
 
-Forks: 464
+Forks: 468
 
 License: MIT License
 
@@ -2549,7 +2549,7 @@ Author: [quictls](https://github.com/quictls)
 
 Stars: 413
 
-Forks: 62
+Forks: 63
 
 License: Apache License 2.0
 
@@ -2564,7 +2564,7 @@ Repository: [rapier1/hpn-ssh](https://github.com/rapier1/hpn-ssh)
 
 Author: [rapier1](https://github.com/rapier1)
 
-Stars: 492
+Stars: 493
 
 Forks: 58
 
@@ -2581,9 +2581,9 @@ Repository: [raspberrypi/pico-sdk](https://github.com/raspberrypi/pico-sdk)
 
 Author: [raspberrypi](https://github.com/raspberrypi)
 
-Stars: 5032
+Stars: 5038
 
-Forks: 1312
+Forks: 1317
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -2598,7 +2598,7 @@ Repository: [risinek/esp32-wifi-penetration-tool](https://github.com/risinek/esp
 
 Author: [risinek](https://github.com/risinek)
 
-Stars: 3176
+Stars: 3188
 
 Forks: 485
 
@@ -2632,7 +2632,7 @@ Repository: [rootless-containers/slirp4netns](https://github.com/rootless-contai
 
 Author: [rootless-containers](https://github.com/rootless-containers)
 
-Stars: 965
+Stars: 967
 
 Forks: 92
 
@@ -2649,7 +2649,7 @@ Repository: [rswinkle/PortableGL](https://github.com/rswinkle/PortableGL)
 
 Author: [rswinkle](https://github.com/rswinkle)
 
-Stars: 1290
+Stars: 1291
 
 Forks: 64
 
@@ -2666,7 +2666,7 @@ Repository: [scandum/fluxsort](https://github.com/scandum/fluxsort)
 
 Author: [scandum](https://github.com/scandum)
 
-Stars: 754
+Stars: 755
 
 Forks: 27
 
@@ -2683,7 +2683,7 @@ Repository: [scandum/quadsort](https://github.com/scandum/quadsort)
 
 Author: [scandum](https://github.com/scandum)
 
-Stars: 2210
+Stars: 2212
 
 Forks: 109
 
@@ -2700,7 +2700,7 @@ Repository: [scandum/wolfsort](https://github.com/scandum/wolfsort)
 
 Author: [scandum](https://github.com/scandum)
 
-Stars: 201
+Stars: 202
 
 Forks: 9
 
@@ -2751,7 +2751,7 @@ Repository: [shuveb/io_uring-by-example](https://github.com/shuveb/io_uring-by-e
 
 Author: [shuveb](https://github.com/shuveb)
 
-Stars: 433
+Stars: 434
 
 Forks: 64
 
@@ -2785,7 +2785,7 @@ Repository: [skvadrik/re2c](https://github.com/skvadrik/re2c)
 
 Author: [skvadrik](https://github.com/skvadrik)
 
-Stars: 1317
+Stars: 1319
 
 Forks: 201
 
@@ -2802,9 +2802,9 @@ Repository: [skywind3000/kcp](https://github.com/skywind3000/kcp)
 
 Author: [skywind3000](https://github.com/skywind3000)
 
-Stars: 16971
+Stars: 16979
 
-Forks: 2631
+Forks: 2629
 
 License: MIT License
 
@@ -2836,9 +2836,9 @@ Repository: [sustrik/libmill](https://github.com/sustrik/libmill)
 
 Author: [sustrik](https://github.com/sustrik)
 
-Stars: 3184
+Stars: 3186
 
-Forks: 220
+Forks: 221
 
 License: MIT License
 
@@ -2853,9 +2853,9 @@ Repository: [systemd/systemd](https://github.com/systemd/systemd)
 
 Author: [systemd](https://github.com/systemd)
 
-Stars: 17066
+Stars: 17078
 
-Forks: 4863
+Forks: 4874
 
 License: GNU General Public License v2.0
 
@@ -2972,7 +2972,7 @@ Repository: [tidwall/hashmap.c](https://github.com/tidwall/hashmap.c)
 
 Author: [tidwall](https://github.com/tidwall)
 
-Stars: 1066
+Stars: 1065
 
 Forks: 142
 
@@ -3040,7 +3040,7 @@ Repository: [tpm2-software/tpm2-pkcs11](https://github.com/tpm2-software/tpm2-pk
 
 Author: [tpm2-software](https://github.com/tpm2-software)
 
-Stars: 371
+Stars: 372
 
 Forks: 137
 
@@ -3059,7 +3059,7 @@ Author: [trombik](https://github.com/trombik)
 
 Stars: 272
 
-Forks: 64
+Forks: 65
 
 License: Other
 
@@ -3074,9 +3074,9 @@ Repository: [tursodatabase/libsql](https://github.com/tursodatabase/libsql)
 
 Author: [tursodatabase](https://github.com/tursodatabase)
 
-Stars: 17379
+Stars: 17423
 
-Forks: 569
+Forks: 571
 
 License: MIT License
 
@@ -3108,7 +3108,7 @@ Repository: [twitter/twemproxy](https://github.com/twitter/twemproxy)
 
 Author: [twitter](https://github.com/twitter)
 
-Stars: 12336
+Stars: 12333
 
 Forks: 2023
 
@@ -3125,9 +3125,9 @@ Repository: [u-boot/u-boot](https://github.com/u-boot/u-boot)
 
 Author: [u-boot](https://github.com/u-boot)
 
-Stars: 5346
+Stars: 5355
 
-Forks: 4820
+Forks: 4843
 
 License: Other
 
@@ -3142,9 +3142,9 @@ Repository: [unicorn-engine/unicorn](https://github.com/unicorn-engine/unicorn)
 
 Author: [unicorn-engine](https://github.com/unicorn-engine)
 
-Stars: 9615
+Stars: 9629
 
-Forks: 1608
+Forks: 1614
 
 License: GNU General Public License v2.0
 
@@ -3176,9 +3176,9 @@ Repository: [valkey-io/valkey](https://github.com/valkey-io/valkey)
 
 Author: [valkey-io](https://github.com/valkey-io)
 
-Stars: 27881
+Stars: 27944
 
-Forks: 1488
+Forks: 1512
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -3193,7 +3193,7 @@ Repository: [valyala/gozstd](https://github.com/valyala/gozstd)
 
 Author: [valyala](https://github.com/valyala)
 
-Stars: 480
+Stars: 481
 
 Forks: 76
 
@@ -3227,9 +3227,9 @@ Repository: [ventoy/Ventoy](https://github.com/ventoy/Ventoy)
 
 Author: [ventoy](https://github.com/ventoy)
 
-Stars: 81210
+Stars: 81317
 
-Forks: 5092
+Forks: 5096
 
 License: GNU General Public License v3.0
 
@@ -3244,7 +3244,7 @@ Repository: [wangyi-fudan/wyhash](https://github.com/wangyi-fudan/wyhash)
 
 Author: [wangyi-fudan](https://github.com/wangyi-fudan)
 
-Stars: 1160
+Stars: 1161
 
 Forks: 74
 
@@ -3261,7 +3261,7 @@ Repository: [wasm-micro-runtime/wasm-micro-runtime](https://github.com/wasm-micr
 
 Author: [wasm-micro-runtime](https://github.com/wasm-micro-runtime)
 
-Stars: 6237
+Stars: 6245
 
 Forks: 893
 
@@ -3278,9 +3278,9 @@ Repository: [wasm3/wasm3](https://github.com/wasm3/wasm3)
 
 Author: [wasm3](https://github.com/wasm3)
 
-Stars: 8095
+Stars: 8103
 
-Forks: 540
+Forks: 541
 
 License: MIT License
 
@@ -3295,7 +3295,7 @@ Repository: [waywardgeek/infnoise](https://github.com/waywardgeek/infnoise)
 
 Author: [waywardgeek](https://github.com/waywardgeek)
 
-Stars: 856
+Stars: 857
 
 Forks: 116
 
@@ -3312,9 +3312,9 @@ Repository: [webmproject/libwebp](https://github.com/webmproject/libwebp)
 
 Author: [webmproject](https://github.com/webmproject)
 
-Stars: 2434
+Stars: 2438
 
-Forks: 652
+Forks: 657
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -3346,9 +3346,9 @@ Repository: [wg/wrk](https://github.com/wg/wrk)
 
 Author: [wg](https://github.com/wg)
 
-Stars: 40427
+Stars: 40430
 
-Forks: 3021
+Forks: 3020
 
 License: Other
 
@@ -3363,7 +3363,7 @@ Repository: [willemt/bipbuffer](https://github.com/willemt/bipbuffer)
 
 Author: [willemt](https://github.com/willemt)
 
-Stars: 151
+Stars: 152
 
 Forks: 26
 
@@ -3397,9 +3397,9 @@ Repository: [xmrig/xmrig](https://github.com/xmrig/xmrig)
 
 Author: [xmrig](https://github.com/xmrig)
 
-Stars: 10235
+Stars: 10239
 
-Forks: 3845
+Forks: 3849
 
 License: GNU General Public License v3.0
 
@@ -3414,7 +3414,7 @@ Repository: [xoreaxeaxeax/movfuscator](https://github.com/xoreaxeaxeax/movfuscat
 
 Author: [xoreaxeaxeax](https://github.com/xoreaxeaxeax)
 
-Stars: 10596
+Stars: 10598
 
 Forks: 443
 
@@ -3431,7 +3431,7 @@ Repository: [yarrick/iodine](https://github.com/yarrick/iodine)
 
 Author: [yarrick](https://github.com/yarrick)
 
-Stars: 8044
+Stars: 8045
 
 Forks: 604
 
@@ -3448,9 +3448,9 @@ Repository: [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
 
 Author: [yugabyte](https://github.com/yugabyte)
 
-Stars: 10678
+Stars: 10681
 
-Forks: 1413
+Forks: 1421
 
 License: Other
 
@@ -3465,9 +3465,9 @@ Repository: [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/ze
 
 Author: [zephyrproject-rtos](https://github.com/zephyrproject-rtos)
 
-Stars: 17186
+Stars: 17226
 
-Forks: 10584
+Forks: 10620
 
 License: Apache License 2.0
 
@@ -3510,9 +3510,9 @@ Repository: [0x7c13/Notepads](https://github.com/0x7c13/Notepads)
 
 Author: [0x7c13](https://github.com/0x7c13)
 
-Stars: 10376
+Stars: 10386
 
-Forks: 565
+Forks: 567
 
 License: MIT License
 
@@ -3544,7 +3544,7 @@ Repository: [Cysharp/MemoryPack](https://github.com/Cysharp/MemoryPack)
 
 Author: [Cysharp](https://github.com/Cysharp)
 
-Stars: 4783
+Stars: 4785
 
 Forks: 324
 
@@ -3561,9 +3561,9 @@ Repository: [MessagePack-CSharp/MessagePack-CSharp](https://github.com/MessagePa
 
 Author: [MessagePack-CSharp](https://github.com/MessagePack-CSharp)
 
-Stars: 6812
+Stars: 6818
 
-Forks: 782
+Forks: 783
 
 License: Other
 
@@ -3631,7 +3631,7 @@ Author: [ZetrisAI](https://github.com/ZetrisAI)
 
 Stars: 84
 
-Forks: 6
+Forks: 7
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -3665,7 +3665,7 @@ Author: [bflattened](https://github.com/bflattened)
 
 Stars: 3998
 
-Forks: 125
+Forks: 127
 
 License: GNU Affero General Public License v3.0
 
@@ -3680,9 +3680,9 @@ Repository: [boxqkrtm/com.unity.ide.cursor](https://github.com/boxqkrtm/com.unit
 
 Author: [boxqkrtm](https://github.com/boxqkrtm)
 
-Stars: 1689
+Stars: 1690
 
-Forks: 168
+Forks: 170
 
 License: MIT License
 
@@ -3714,9 +3714,9 @@ Repository: [dotnet/runtime](https://github.com/dotnet/runtime)
 
 Author: [dotnet](https://github.com/dotnet)
 
-Stars: 18468
+Stars: 18478
 
-Forks: 5772
+Forks: 5782
 
 License: MIT License
 
@@ -3748,9 +3748,9 @@ Repository: [git-ecosystem/git-credential-manager](https://github.com/git-ecosys
 
 Author: [git-ecosystem](https://github.com/git-ecosystem)
 
-Stars: 9480
+Stars: 9491
 
-Forks: 2985
+Forks: 2995
 
 License: Other
 
@@ -3765,9 +3765,9 @@ Repository: [hellzerg/optimizer](https://github.com/hellzerg/optimizer)
 
 Author: [hellzerg](https://github.com/hellzerg)
 
-Stars: 18348
+Stars: 18399
 
-Forks: 1239
+Forks: 1237
 
 License: GNU General Public License v3.0
 
@@ -3784,7 +3784,7 @@ Author: [microsoft](https://github.com/microsoft)
 
 Stars: 884
 
-Forks: 200
+Forks: 201
 
 License: Other
 
@@ -3799,9 +3799,9 @@ Repository: [microsoft/calculator](https://github.com/microsoft/calculator)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 31098
+Stars: 31104
 
-Forks: 5834
+Forks: 5837
 
 License: MIT License
 
@@ -3816,9 +3816,9 @@ Repository: [microsoft/garnet](https://github.com/microsoft/garnet)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 12103
+Stars: 12106
 
-Forks: 728
+Forks: 730
 
 License: MIT License
 
@@ -3833,7 +3833,7 @@ Repository: [planetarium/libplanet](https://github.com/planetarium/libplanet)
 
 Author: [planetarium](https://github.com/planetarium)
 
-Stars: 533
+Stars: 532
 
 Forks: 153
 
@@ -3968,7 +3968,7 @@ License: GNU Affero General Public License v3.0
 * [microsoft/Detours](#microsoftdetours)
 * [microsoft/SEAL](#microsoftseal)
 * [microsoft/verona](#microsoftverona)
-* [mindspore-ai/mindspore-bk](#mindspore-aimindspore-bk)
+* [mindspore-ai/mindspore](#mindspore-aimindspore)
 * [ml-explore/mlx](#ml-exploremlx)
 * [moonshine-ai/moonshine](#moonshine-aimoonshine)
 * [mozilla-ai/llamafile](#mozilla-aillamafile)
@@ -4032,7 +4032,7 @@ Repository: [ASDAlexander77/TypeScriptCompiler](https://github.com/ASDAlexander7
 
 Author: [ASDAlexander77](https://github.com/ASDAlexander77)
 
-Stars: 781
+Stars: 783
 
 Forks: 41
 
@@ -4049,7 +4049,7 @@ Repository: [ArkScript-lang/Ark](https://github.com/ArkScript-lang/Ark)
 
 Author: [ArkScript-lang](https://github.com/ArkScript-lang)
 
-Stars: 745
+Stars: 748
 
 Forks: 54
 
@@ -4083,9 +4083,9 @@ Repository: [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
 
 Author: [ClickHouse](https://github.com/ClickHouse)
 
-Stars: 51148
+Stars: 51274
 
-Forks: 9328
+Forks: 9353
 
 License: Apache License 2.0
 
@@ -4134,9 +4134,9 @@ Repository: [MatsuriDayo/nekoray](https://github.com/MatsuriDayo/nekoray)
 
 Author: [MatsuriDayo](https://github.com/MatsuriDayo)
 
-Stars: 15211
+Stars: 15201
 
-Forks: 1513
+Forks: 1510
 
 License: GNU General Public License v3.0
 
@@ -4151,9 +4151,9 @@ Repository: [NixOS/nix](https://github.com/NixOS/nix)
 
 Author: [NixOS](https://github.com/NixOS)
 
-Stars: 18080
+Stars: 18107
 
-Forks: 2090
+Forks: 2096
 
 License: GNU Lesser General Public License v2.1
 
@@ -4185,7 +4185,7 @@ Repository: [PurpleI2P/i2pd](https://github.com/PurpleI2P/i2pd)
 
 Author: [PurpleI2P](https://github.com/PurpleI2P)
 
-Stars: 4284
+Stars: 4289
 
 Forks: 528
 
@@ -4219,7 +4219,7 @@ Repository: [SChernykh/p2pool](https://github.com/SChernykh/p2pool)
 
 Author: [SChernykh](https://github.com/SChernykh)
 
-Stars: 1525
+Stars: 1530
 
 Forks: 200
 
@@ -4236,9 +4236,9 @@ Repository: [Samsung/escargot](https://github.com/Samsung/escargot)
 
 Author: [Samsung](https://github.com/Samsung)
 
-Stars: 373
+Stars: 376
 
-Forks: 65
+Forks: 66
 
 License: GNU Lesser General Public License v2.1
 
@@ -4253,7 +4253,7 @@ Repository: [SerenityOS/jakt](https://github.com/SerenityOS/jakt)
 
 Author: [SerenityOS](https://github.com/SerenityOS)
 
-Stars: 2989
+Stars: 2990
 
 Forks: 235
 
@@ -4287,9 +4287,9 @@ Repository: [Snapchat/KeyDB](https://github.com/Snapchat/KeyDB)
 
 Author: [Snapchat](https://github.com/Snapchat)
 
-Stars: 12502
+Stars: 12500
 
-Forks: 678
+Forks: 679
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -4304,7 +4304,7 @@ Repository: [Snapchat/Valdi](https://github.com/Snapchat/Valdi)
 
 Author: [Snapchat](https://github.com/Snapchat)
 
-Stars: 16390
+Stars: 16388
 
 Forks: 539
 
@@ -4338,7 +4338,7 @@ Repository: [SysSec-KAIST/LTESniffer](https://github.com/SysSec-KAIST/LTESniffer
 
 Author: [SysSec-KAIST](https://github.com/SysSec-KAIST)
 
-Stars: 2259
+Stars: 2258
 
 Forks: 246
 
@@ -4372,7 +4372,7 @@ Repository: [TelegramMessenger/tgcalls](https://github.com/TelegramMessenger/tgc
 
 Author: [TelegramMessenger](https://github.com/TelegramMessenger)
 
-Stars: 251
+Stars: 252
 
 Forks: 234
 
@@ -4389,9 +4389,9 @@ Repository: [Tencent/rapidjson](https://github.com/Tencent/rapidjson)
 
 Author: [Tencent](https://github.com/Tencent)
 
-Stars: 15160
+Stars: 15163
 
-Forks: 3664
+Forks: 3669
 
 License: Other
 
@@ -4406,9 +4406,9 @@ Repository: [Tiiny-AI/PowerInfer](https://github.com/Tiiny-AI/PowerInfer)
 
 Author: [Tiiny-AI](https://github.com/Tiiny-AI)
 
-Stars: 9900
+Stars: 9901
 
-Forks: 623
+Forks: 624
 
 License: MIT License
 
@@ -4425,7 +4425,7 @@ Author: [Tripwire](https://github.com/Tripwire)
 
 Stars: 943
 
-Forks: 140
+Forks: 139
 
 License: GNU General Public License v2.0
 
@@ -4440,9 +4440,9 @@ Repository: [WebAssembly/wabt](https://github.com/WebAssembly/wabt)
 
 Author: [WebAssembly](https://github.com/WebAssembly)
 
-Stars: 8221
+Stars: 8226
 
-Forks: 846
+Forks: 847
 
 License: Apache License 2.0
 
@@ -4457,9 +4457,9 @@ Repository: [Z3Prover/z3](https://github.com/Z3Prover/z3)
 
 Author: [Z3Prover](https://github.com/Z3Prover)
 
-Stars: 12998
+Stars: 13027
 
-Forks: 1740
+Forks: 1744
 
 License: Other
 
@@ -4491,9 +4491,9 @@ Repository: [ada-url/ada](https://github.com/ada-url/ada)
 
 Author: [ada-url](https://github.com/ada-url)
 
-Stars: 1909
+Stars: 1916
 
-Forks: 155
+Forks: 156
 
 License: Apache License 2.0
 
@@ -4525,9 +4525,9 @@ Repository: [apache/kvrocks](https://github.com/apache/kvrocks)
 
 Author: [apache](https://github.com/apache)
 
-Stars: 4508
+Stars: 4512
 
-Forks: 696
+Forks: 700
 
 License: Apache License 2.0
 
@@ -4542,9 +4542,9 @@ Repository: [apple/foundationdb](https://github.com/apple/foundationdb)
 
 Author: [apple](https://github.com/apple)
 
-Stars: 16876
+Stars: 16885
 
-Forks: 1598
+Forks: 1600
 
 License: Apache License 2.0
 
@@ -4559,9 +4559,9 @@ Repository: [aristocratos/btop](https://github.com/aristocratos/btop)
 
 Author: [aristocratos](https://github.com/aristocratos)
 
-Stars: 35526
+Stars: 35601
 
-Forks: 1275
+Forks: 1278
 
 License: Apache License 2.0
 
@@ -4576,9 +4576,9 @@ Repository: [ariya/phantomjs](https://github.com/ariya/phantomjs)
 
 Author: [ariya](https://github.com/ariya)
 
-Stars: 29408
+Stars: 29402
 
-Forks: 5641
+Forks: 5640
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -4612,7 +4612,7 @@ Author: [b4rtaz](https://github.com/b4rtaz)
 
 Stars: 3142
 
-Forks: 264
+Forks: 266
 
 License: MIT License
 
@@ -4627,7 +4627,7 @@ Repository: [bab2min/Kiwi](https://github.com/bab2min/Kiwi)
 
 Author: [bab2min](https://github.com/bab2min)
 
-Stars: 811
+Stars: 813
 
 Forks: 84
 
@@ -4695,9 +4695,9 @@ Repository: [carbon-language/carbon-lang](https://github.com/carbon-language/car
 
 Author: [carbon-language](https://github.com/carbon-language)
 
-Stars: 33979
+Stars: 33996
 
-Forks: 1621
+Forks: 1617
 
 License: Other
 
@@ -4712,9 +4712,9 @@ Repository: [cloudflare/workerd](https://github.com/cloudflare/workerd)
 
 Author: [cloudflare](https://github.com/cloudflare)
 
-Stars: 9269
+Stars: 9319
 
-Forks: 846
+Forks: 851
 
 License: Apache License 2.0
 
@@ -4729,9 +4729,9 @@ Repository: [dmlc/xgboost](https://github.com/dmlc/xgboost)
 
 Author: [dmlc](https://github.com/dmlc)
 
-Stars: 29017
+Stars: 29040
 
-Forks: 8985
+Forks: 8999
 
 License: Apache License 2.0
 
@@ -4746,9 +4746,9 @@ Repository: [drogonframework/drogon](https://github.com/drogonframework/drogon)
 
 Author: [drogonframework](https://github.com/drogonframework)
 
-Stars: 14444
+Stars: 14461
 
-Forks: 1395
+Forks: 1394
 
 License: MIT License
 
@@ -4763,9 +4763,9 @@ Repository: [duckdb/duckdb](https://github.com/duckdb/duckdb)
 
 Author: [duckdb](https://github.com/duckdb)
 
-Stars: 43364
+Stars: 43551
 
-Forks: 4203
+Forks: 4227
 
 License: MIT License
 
@@ -4780,7 +4780,7 @@ Repository: [eBay/NuRaft](https://github.com/eBay/NuRaft)
 
 Author: [eBay](https://github.com/eBay)
 
-Stars: 1211
+Stars: 1213
 
 Forks: 299
 
@@ -4797,7 +4797,7 @@ Repository: [efficient/SuRF](https://github.com/efficient/SuRF)
 
 Author: [efficient](https://github.com/efficient)
 
-Stars: 555
+Stars: 556
 
 Forks: 94
 
@@ -4814,7 +4814,7 @@ Repository: [efficient/libcuckoo](https://github.com/efficient/libcuckoo)
 
 Author: [efficient](https://github.com/efficient)
 
-Stars: 1756
+Stars: 1758
 
 Forks: 294
 
@@ -4865,9 +4865,9 @@ Repository: [emscripten-core/emscripten](https://github.com/emscripten-core/emsc
 
 Author: [emscripten-core](https://github.com/emscripten-core)
 
-Stars: 27795
+Stars: 27799
 
-Forks: 3596
+Forks: 3595
 
 License: Other
 
@@ -4882,9 +4882,9 @@ Repository: [envoyproxy/envoy](https://github.com/envoyproxy/envoy)
 
 Author: [envoyproxy](https://github.com/envoyproxy)
 
-Stars: 29297
+Stars: 29327
 
-Forks: 5748
+Forks: 5761
 
 License: Apache License 2.0
 
@@ -4933,7 +4933,7 @@ Repository: [ethz-asl/COIN-LIO](https://github.com/ethz-asl/COIN-LIO)
 
 Author: [ethz-asl](https://github.com/ethz-asl)
 
-Stars: 525
+Stars: 526
 
 Forks: 52
 
@@ -4967,7 +4967,7 @@ Repository: [foldl/chatllm.cpp](https://github.com/foldl/chatllm.cpp)
 
 Author: [foldl](https://github.com/foldl)
 
-Stars: 943
+Stars: 944
 
 Forks: 76
 
@@ -5001,9 +5001,9 @@ Repository: [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
 
 Author: [ggml-org](https://github.com/ggml-org)
 
-Stars: 136312
+Stars: 136885
 
-Forks: 26101
+Forks: 26340
 
 License: MIT License
 
@@ -5035,9 +5035,9 @@ Repository: [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco)
 
 Author: [google-deepmind](https://github.com/google-deepmind)
 
-Stars: 18492
+Stars: 18640
 
-Forks: 2237
+Forks: 2251
 
 License: Apache License 2.0
 
@@ -5052,9 +5052,9 @@ Repository: [google/binexport](https://github.com/google/binexport)
 
 Author: [google](https://github.com/google)
 
-Stars: 1217
+Stars: 1219
 
-Forks: 249
+Forks: 250
 
 License: Apache License 2.0
 
@@ -5069,9 +5069,9 @@ Repository: [google/boringssl](https://github.com/google/boringssl)
 
 Author: [google](https://github.com/google)
 
-Stars: 2304
+Stars: 2308
 
-Forks: 929
+Forks: 934
 
 License: Apache License 2.0
 
@@ -5103,9 +5103,9 @@ Repository: [google/filament](https://github.com/google/filament)
 
 Author: [google](https://github.com/google)
 
-Stars: 20796
+Stars: 20828
 
-Forks: 2319
+Forks: 2325
 
 License: Apache License 2.0
 
@@ -5120,9 +5120,9 @@ Repository: [google/flatbuffers](https://github.com/google/flatbuffers)
 
 Author: [google](https://github.com/google)
 
-Stars: 26664
+Stars: 26677
 
-Forks: 3743
+Forks: 3753
 
 License: Apache License 2.0
 
@@ -5137,9 +5137,9 @@ Repository: [google/gemma.cpp](https://github.com/google/gemma.cpp)
 
 Author: [google](https://github.com/google)
 
-Stars: 7089
+Stars: 7092
 
-Forks: 677
+Forks: 678
 
 License: Apache License 2.0
 
@@ -5154,9 +5154,9 @@ Repository: [google/glog](https://github.com/google/glog)
 
 Author: [google](https://github.com/google)
 
-Stars: 7370
+Stars: 7368
 
-Forks: 2163
+Forks: 2162
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -5171,7 +5171,7 @@ Repository: [google/googlesql](https://github.com/google/googlesql)
 
 Author: [google](https://github.com/google)
 
-Stars: 2644
+Stars: 2646
 
 Forks: 261
 
@@ -5188,9 +5188,9 @@ Repository: [google/highway](https://github.com/google/highway)
 
 Author: [google](https://github.com/google)
 
-Stars: 5992
+Stars: 6003
 
-Forks: 501
+Forks: 503
 
 License: Other
 
@@ -5205,9 +5205,9 @@ Repository: [google/leveldb](https://github.com/google/leveldb)
 
 Author: [google](https://github.com/google)
 
-Stars: 39576
+Stars: 39587
 
-Forks: 8254
+Forks: 8247
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -5239,9 +5239,9 @@ Repository: [google/mozc-devices](https://github.com/google/mozc-devices)
 
 Author: [google](https://github.com/google)
 
-Stars: 3005
+Stars: 3006
 
-Forks: 184
+Forks: 185
 
 License: Apache License 2.0
 
@@ -5256,9 +5256,9 @@ Repository: [google/nsjail](https://github.com/google/nsjail)
 
 Author: [google](https://github.com/google)
 
-Stars: 4208
+Stars: 4218
 
-Forks: 414
+Forks: 418
 
 License: Apache License 2.0
 
@@ -5273,9 +5273,9 @@ Repository: [google/or-tools](https://github.com/google/or-tools)
 
 Author: [google](https://github.com/google)
 
-Stars: 14459
+Stars: 14479
 
-Forks: 2565
+Forks: 2575
 
 License: Apache License 2.0
 
@@ -5290,9 +5290,9 @@ Repository: [google/quiche](https://github.com/google/quiche)
 
 Author: [google](https://github.com/google)
 
-Stars: 911
+Stars: 912
 
-Forks: 185
+Forks: 186
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -5307,9 +5307,9 @@ Repository: [google/re2](https://github.com/google/re2)
 
 Author: [google](https://github.com/google)
 
-Stars: 9856
+Stars: 9857
 
-Forks: 1265
+Forks: 1264
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -5324,7 +5324,7 @@ Repository: [google/redgrep](https://github.com/google/redgrep)
 
 Author: [google](https://github.com/google)
 
-Stars: 165
+Stars: 166
 
 Forks: 20
 
@@ -5341,7 +5341,7 @@ Repository: [google/sentencepiece](https://github.com/google/sentencepiece)
 
 Author: [google](https://github.com/google)
 
-Stars: 12182
+Stars: 12186
 
 Forks: 1403
 
@@ -5375,9 +5375,9 @@ Repository: [google/tcmalloc](https://github.com/google/tcmalloc)
 
 Author: [google](https://github.com/google)
 
-Stars: 5414
+Stars: 5416
 
-Forks: 573
+Forks: 574
 
 License: Apache License 2.0
 
@@ -5409,7 +5409,7 @@ Repository: [gvinciguerra/PGM-index](https://github.com/gvinciguerra/PGM-index)
 
 Author: [gvinciguerra](https://github.com/gvinciguerra)
 
-Stars: 879
+Stars: 880
 
 Forks: 104
 
@@ -5426,9 +5426,9 @@ Repository: [hsutter/cppfront](https://github.com/hsutter/cppfront)
 
 Author: [hsutter](https://github.com/hsutter)
 
-Stars: 6021
+Stars: 6020
 
-Forks: 272
+Forks: 273
 
 License: Other
 
@@ -5443,9 +5443,9 @@ Repository: [ikawrakow/ik_llama.cpp](https://github.com/ikawrakow/ik_llama.cpp)
 
 Author: [ikawrakow](https://github.com/ikawrakow)
 
-Stars: 3425
+Stars: 3453
 
-Forks: 519
+Forks: 528
 
 License: MIT License
 
@@ -5460,7 +5460,7 @@ Repository: [infiniflow/infinity](https://github.com/infiniflow/infinity)
 
 Author: [infiniflow](https://github.com/infiniflow)
 
-Stars: 4775
+Stars: 4781
 
 Forks: 462
 
@@ -5477,7 +5477,7 @@ Repository: [intel/hyperscan](https://github.com/intel/hyperscan)
 
 Author: [intel](https://github.com/intel)
 
-Stars: 5522
+Stars: 5523
 
 Forks: 825
 
@@ -5511,7 +5511,7 @@ Repository: [jk-jeon/dragonbox](https://github.com/jk-jeon/dragonbox)
 
 Author: [jk-jeon](https://github.com/jk-jeon)
 
-Stars: 824
+Stars: 825
 
 Forks: 51
 
@@ -5562,7 +5562,7 @@ Repository: [kasmtech/KasmVNC](https://github.com/kasmtech/KasmVNC)
 
 Author: [kasmtech](https://github.com/kasmtech)
 
-Stars: 5398
+Stars: 5404
 
 Forks: 485
 
@@ -5596,9 +5596,9 @@ Repository: [klzgrad/naiveproxy](https://github.com/klzgrad/naiveproxy)
 
 Author: [klzgrad](https://github.com/klzgrad)
 
-Stars: 9680
+Stars: 9706
 
-Forks: 1045
+Forks: 1048
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -5613,9 +5613,9 @@ Repository: [leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffu
 
 Author: [leejet](https://github.com/leejet)
 
-Stars: 8140
+Stars: 8171
 
-Forks: 998
+Forks: 1016
 
 License: MIT License
 
@@ -5632,7 +5632,7 @@ Author: [line](https://github.com/line)
 
 Stars: 476
 
-Forks: 78
+Forks: 77
 
 License: Apache License 2.0
 
@@ -5647,9 +5647,9 @@ Repository: [maharmstone/ntfs2btrfs](https://github.com/maharmstone/ntfs2btrfs)
 
 Author: [maharmstone](https://github.com/maharmstone)
 
-Stars: 1238
+Stars: 1239
 
-Forks: 50
+Forks: 51
 
 License: GNU General Public License v2.0
 
@@ -5664,9 +5664,9 @@ Repository: [manticoresoftware/manticoresearch](https://github.com/manticoresoft
 
 Author: [manticoresoftware](https://github.com/manticoresoftware)
 
-Stars: 12105
+Stars: 12111
 
-Forks: 654
+Forks: 656
 
 License: GNU General Public License v3.0
 
@@ -5683,7 +5683,7 @@ Author: [matt-42](https://github.com/matt-42)
 
 Stars: 1409
 
-Forks: 97
+Forks: 98
 
 License: MIT License
 
@@ -5698,9 +5698,9 @@ Repository: [meta/folly](https://github.com/meta/folly)
 
 Author: [meta](https://github.com/meta)
 
-Stars: 30570
+Stars: 30577
 
-Forks: 5885
+Forks: 5891
 
 License: Apache License 2.0
 
@@ -5715,9 +5715,9 @@ Repository: [meta/rocksdb](https://github.com/meta/rocksdb)
 
 Author: [meta](https://github.com/meta)
 
-Stars: 32330
+Stars: 32368
 
-Forks: 7040
+Forks: 7049
 
 License: GNU General Public License v2.0
 
@@ -5732,9 +5732,9 @@ Repository: [michaelfeil/infinity](https://github.com/michaelfeil/infinity)
 
 Author: [michaelfeil](https://github.com/michaelfeil)
 
-Stars: 2992
+Stars: 2995
 
-Forks: 223
+Forks: 224
 
 License: MIT License
 
@@ -5749,9 +5749,9 @@ Repository: [microsoft/Detours](https://github.com/microsoft/Detours)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 6432
+Stars: 6436
 
-Forks: 1174
+Forks: 1175
 
 License: MIT License
 
@@ -5766,9 +5766,9 @@ Repository: [microsoft/SEAL](https://github.com/microsoft/SEAL)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 4067
+Stars: 4068
 
-Forks: 784
+Forks: 785
 
 License: MIT License
 
@@ -5783,9 +5783,9 @@ Repository: [microsoft/verona](https://github.com/microsoft/verona)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 3745
+Stars: 3746
 
-Forks: 176
+Forks: 177
 
 License: MIT License
 
@@ -5793,16 +5793,16 @@ Research programming language for concurrent ownership
 
 [✅ Return to C++](#c-2)
 
-<a name="repo-ylm24wvxsbpcwciguain6m77"></a>
-## mindspore-ai/mindspore-bk
+<a name="repo-fumpifv777y3ykoxt3yzgfab"></a>
+## mindspore-ai/mindspore
 
-Repository: [mindspore-ai/mindspore-bk](https://github.com/mindspore-ai/mindspore-bk)
+Repository: [mindspore-ai/mindspore](https://github.com/mindspore-ai/mindspore)
 
 Author: [mindspore-ai](https://github.com/mindspore-ai)
 
-Stars: 4727
+Stars: 4728
 
-Forks: 750
+Forks: 748
 
 License: Apache License 2.0
 
@@ -5817,9 +5817,9 @@ Repository: [ml-explore/mlx](https://github.com/ml-explore/mlx)
 
 Author: [ml-explore](https://github.com/ml-explore)
 
-Stars: 29292
+Stars: 29345
 
-Forks: 2468
+Forks: 2498
 
 License: MIT License
 
@@ -5834,9 +5834,9 @@ Repository: [moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine)
 
 Author: [moonshine-ai](https://github.com/moonshine-ai)
 
-Stars: 11607
+Stars: 11644
 
-Forks: 670
+Forks: 674
 
 License: Other
 
@@ -5851,9 +5851,9 @@ Repository: [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile)
 
 Author: [mozilla-ai](https://github.com/mozilla-ai)
 
-Stars: 26723
+Stars: 26756
 
-Forks: 1682
+Forks: 1681
 
 License: Other
 
@@ -5868,7 +5868,7 @@ Repository: [mpoeter/xenium](https://github.com/mpoeter/xenium)
 
 Author: [mpoeter](https://github.com/mpoeter)
 
-Stars: 667
+Stars: 668
 
 Forks: 65
 
@@ -5902,9 +5902,9 @@ Repository: [nasa/fprime](https://github.com/nasa/fprime)
 
 Author: [nasa](https://github.com/nasa)
 
-Stars: 11903
+Stars: 11906
 
-Forks: 1796
+Forks: 1799
 
 License: Apache License 2.0
 
@@ -5919,7 +5919,7 @@ Repository: [nghttp2/nghttp2](https://github.com/nghttp2/nghttp2)
 
 Author: [nghttp2](https://github.com/nghttp2)
 
-Stars: 5083
+Stars: 5087
 
 Forks: 972
 
@@ -5936,9 +5936,9 @@ Repository: [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all)
 
 Author: [nomic-ai](https://github.com/nomic-ai)
 
-Stars: 77345
+Stars: 77336
 
-Forks: 8256
+Forks: 8260
 
 License: MIT License
 
@@ -5987,7 +5987,7 @@ Repository: [oceanbase/oceanbase](https://github.com/oceanbase/oceanbase)
 
 Author: [oceanbase](https://github.com/oceanbase)
 
-Stars: 10439
+Stars: 10451
 
 Forks: 1936
 
@@ -6004,9 +6004,9 @@ Repository: [openxla/xla](https://github.com/openxla/xla)
 
 Author: [openxla](https://github.com/openxla)
 
-Stars: 4689
+Stars: 4698
 
-Forks: 1031
+Forks: 1042
 
 License: Apache License 2.0
 
@@ -6038,9 +6038,9 @@ Repository: [oxen-io/lokinet](https://github.com/oxen-io/lokinet)
 
 Author: [oxen-io](https://github.com/oxen-io)
 
-Stars: 2112
+Stars: 2116
 
-Forks: 261
+Forks: 262
 
 License: GNU General Public License v3.0
 
@@ -6055,7 +6055,7 @@ Repository: [pavel-kirienko/o1heap](https://github.com/pavel-kirienko/o1heap)
 
 Author: [pavel-kirienko](https://github.com/pavel-kirienko)
 
-Stars: 426
+Stars: 427
 
 Forks: 55
 
@@ -6106,9 +6106,9 @@ Repository: [pigweed-project/pigweed](https://github.com/pigweed-project/pigweed
 
 Author: [pigweed-project](https://github.com/pigweed-project)
 
-Stars: 567
+Stars: 569
 
-Forks: 128
+Forks: 129
 
 License: Apache License 2.0
 
@@ -6157,7 +6157,7 @@ Repository: [pschatzmann/ESP32-A2DP](https://github.com/pschatzmann/ESP32-A2DP)
 
 Author: [pschatzmann](https://github.com/pschatzmann)
 
-Stars: 2816
+Stars: 2822
 
 Forks: 404
 
@@ -6174,7 +6174,7 @@ Repository: [ravenscroftj/turbopilot](https://github.com/ravenscroftj/turbopilot
 
 Author: [ravenscroftj](https://github.com/ravenscroftj)
 
-Stars: 3760
+Stars: 3756
 
 Forks: 120
 
@@ -6191,7 +6191,7 @@ Repository: [redpanda-data/redpanda](https://github.com/redpanda-data/redpanda)
 
 Author: [redpanda-data](https://github.com/redpanda-data)
 
-Stars: 12676
+Stars: 12673
 
 Forks: 812
 
@@ -6225,9 +6225,9 @@ Repository: [rethinkdb/rethinkdb](https://github.com/rethinkdb/rethinkdb)
 
 Author: [rethinkdb](https://github.com/rethinkdb)
 
-Stars: 27015
+Stars: 27016
 
-Forks: 1853
+Forks: 1850
 
 License: Other
 
@@ -6242,9 +6242,9 @@ Repository: [rigtorp/SPSCQueue](https://github.com/rigtorp/SPSCQueue)
 
 Author: [rigtorp](https://github.com/rigtorp)
 
-Stars: 1334
+Stars: 1341
 
-Forks: 176
+Forks: 177
 
 License: MIT License
 
@@ -6276,7 +6276,7 @@ Repository: [rr-debugger/rr](https://github.com/rr-debugger/rr)
 
 Author: [rr-debugger](https://github.com/rr-debugger)
 
-Stars: 10767
+Stars: 10773
 
 Forks: 672
 
@@ -6293,7 +6293,7 @@ Repository: [rurban/smhasher](https://github.com/rurban/smhasher)
 
 Author: [rurban](https://github.com/rurban)
 
-Stars: 2184
+Stars: 2183
 
 Forks: 192
 
@@ -6327,9 +6327,9 @@ Repository: [scylladb/scylladb](https://github.com/scylladb/scylladb)
 
 Author: [scylladb](https://github.com/scylladb)
 
-Stars: 15846
+Stars: 15859
 
-Forks: 1538
+Forks: 1540
 
 License: Other
 
@@ -6344,9 +6344,9 @@ Repository: [shader-slang/slang](https://github.com/shader-slang/slang)
 
 Author: [shader-slang](https://github.com/shader-slang)
 
-Stars: 5836
+Stars: 5856
 
-Forks: 545
+Forks: 548
 
 License: Other
 
@@ -6361,9 +6361,9 @@ Repository: [shaka-project/shaka-packager](https://github.com/shaka-project/shak
 
 Author: [shaka-project](https://github.com/shaka-project)
 
-Stars: 2673
+Stars: 2674
 
-Forks: 578
+Forks: 577
 
 License: Other
 
@@ -6378,7 +6378,7 @@ Repository: [shedskin/shedskin](https://github.com/shedskin/shedskin)
 
 Author: [shedskin](https://github.com/shedskin)
 
-Stars: 1027
+Stars: 1029
 
 Forks: 118
 
@@ -6448,7 +6448,7 @@ Author: [srsran](https://github.com/srsran)
 
 Stars: 1101
 
-Forks: 397
+Forks: 396
 
 License: Other
 
@@ -6480,7 +6480,7 @@ Repository: [thepowersgang/mrustc](https://github.com/thepowersgang/mrustc)
 
 Author: [thepowersgang](https://github.com/thepowersgang)
 
-Stars: 2561
+Stars: 2564
 
 Forks: 146
 
@@ -6497,9 +6497,9 @@ Repository: [typesense/typesense](https://github.com/typesense/typesense)
 
 Author: [typesense](https://github.com/typesense)
 
-Stars: 27174
+Stars: 27193
 
-Forks: 1036
+Forks: 1039
 
 License: GNU General Public License v3.0
 
@@ -6514,9 +6514,9 @@ Repository: [uNetworking/uWebSockets.js](https://github.com/uNetworking/uWebSock
 
 Author: [uNetworking](https://github.com/uNetworking)
 
-Stars: 9200
+Stars: 9201
 
-Forks: 625
+Forks: 626
 
 License: Apache License 2.0
 
@@ -6531,9 +6531,9 @@ Repository: [uazo/cromite](https://github.com/uazo/cromite)
 
 Author: [uazo](https://github.com/uazo)
 
-Stars: 8551
+Stars: 8563
 
-Forks: 339
+Forks: 338
 
 License: GNU General Public License v3.0
 
@@ -6550,7 +6550,7 @@ Author: [ublk-org](https://github.com/ublk-org)
 
 Stars: 225
 
-Forks: 89
+Forks: 90
 
 License: MIT License
 
@@ -6565,9 +6565,9 @@ Repository: [unum-cloud/UCall](https://github.com/unum-cloud/UCall)
 
 Author: [unum-cloud](https://github.com/unum-cloud)
 
-Stars: 1337
+Stars: 1338
 
-Forks: 52
+Forks: 54
 
 License: Apache License 2.0
 
@@ -6582,9 +6582,9 @@ Repository: [upx/upx](https://github.com/upx/upx)
 
 Author: [upx](https://github.com/upx)
 
-Stars: 18034
+Stars: 18049
 
-Forks: 1553
+Forks: 1557
 
 License: Other
 
@@ -6616,9 +6616,9 @@ Repository: [wangyu-/udp2raw](https://github.com/wangyu-/udp2raw)
 
 Author: [wangyu-](https://github.com/wangyu-)
 
-Stars: 8594
+Stars: 8598
 
-Forks: 1283
+Forks: 1279
 
 License: MIT License
 
@@ -6650,9 +6650,9 @@ Repository: [wolfpld/tracy](https://github.com/wolfpld/tracy)
 
 Author: [wolfpld](https://github.com/wolfpld)
 
-Stars: 17187
+Stars: 17211
 
-Forks: 1240
+Forks: 1241
 
 License: Other
 
@@ -6669,7 +6669,7 @@ Author: [ytsaurus](https://github.com/ytsaurus)
 
 Stars: 2327
 
-Forks: 242
+Forks: 247
 
 License: Apache License 2.0
 
@@ -6684,9 +6684,9 @@ Repository: [zen-browser/desktop](https://github.com/zen-browser/desktop)
 
 Author: [zen-browser](https://github.com/zen-browser)
 
-Stars: 46018
+Stars: 46096
 
-Forks: 2028
+Forks: 2046
 
 License: Mozilla Public License 2.0
 
@@ -6701,9 +6701,9 @@ Repository: [znc/znc](https://github.com/znc/znc)
 
 Author: [znc](https://github.com/znc)
 
-Stars: 2129
+Stars: 2130
 
-Forks: 413
+Forks: 412
 
 License: Apache License 2.0
 
@@ -6732,9 +6732,9 @@ Repository: [Nutlope/hallmark](https://github.com/Nutlope/hallmark)
 
 Author: [Nutlope](https://github.com/Nutlope)
 
-Stars: 61231
+Stars: 64057
 
-Forks: 3357
+Forks: 3567
 
 License: MIT License
 
@@ -6783,7 +6783,7 @@ Repository: [lowlighter/matcha](https://github.com/lowlighter/matcha)
 
 Author: [lowlighter](https://github.com/lowlighter)
 
-Stars: 1944
+Stars: 1945
 
 Forks: 48
 
@@ -6800,9 +6800,9 @@ Repository: [necolas/normalize.css](https://github.com/necolas/normalize.css)
 
 Author: [necolas](https://github.com/necolas)
 
-Stars: 53482
+Stars: 53479
 
-Forks: 10247
+Forks: 10240
 
 License: MIT License
 
@@ -6860,7 +6860,7 @@ Repository: [jepsen-io/elle](https://github.com/jepsen-io/elle)
 
 Author: [jepsen-io](https://github.com/jepsen-io)
 
-Stars: 717
+Stars: 718
 
 Forks: 41
 
@@ -6877,7 +6877,7 @@ Repository: [jepsen-io/jepsen](https://github.com/jepsen-io/jepsen)
 
 Author: [jepsen-io](https://github.com/jepsen-io)
 
-Stars: 7606
+Stars: 7610
 
 Forks: 760
 
@@ -6927,9 +6927,9 @@ Repository: [NVlabs/instant-ngp](https://github.com/NVlabs/instant-ngp)
 
 Author: [NVlabs](https://github.com/NVlabs)
 
-Stars: 17603
+Stars: 17613
 
-Forks: 2067
+Forks: 2068
 
 License: Other
 
@@ -6952,7 +6952,7 @@ Repository: [cztomczak/cefpython](https://github.com/cztomczak/cefpython)
 
 Author: [cztomczak](https://github.com/cztomczak)
 
-Stars: 3237
+Stars: 3238
 
 Forks: 476
 
@@ -6977,7 +6977,7 @@ Repository: [confidential-containers/confidential-containers](https://github.com
 
 Author: [confidential-containers](https://github.com/confidential-containers)
 
-Stars: 418
+Stars: 419
 
 Forks: 88
 
@@ -6996,7 +6996,7 @@ Confidential Containers Community
 * [TheAlgorithms/Dart](#thealgorithmsdart)
 * [VGVentures/io_crossword](#vgventuresio_crossword)
 * [VGVentures/news_toolkit](#vgventuresnews_toolkit)
-* [chen08209/FlClash](#chen08209flclash)
+* [concord-net/FlClash](#concord-netflclash)
 * [firebase/flutterfire](#firebaseflutterfire)
 * [flame-engine/flame](#flame-engineflame)
 * [flutter-team-archive/pinball](#flutter-team-archivepinball)
@@ -7019,9 +7019,9 @@ Repository: [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter)
 
 Author: [Solido](https://github.com/Solido)
 
-Stars: 62036
+Stars: 62083
 
-Forks: 6944
+Forks: 6951
 
 License: Other
 
@@ -7087,7 +7087,7 @@ Repository: [VGVentures/news_toolkit](https://github.com/VGVentures/news_toolkit
 
 Author: [VGVentures](https://github.com/VGVentures)
 
-Stars: 1441
+Stars: 1443
 
 Forks: 237
 
@@ -7097,16 +7097,16 @@ A news template application built in Flutter, by Google and Very Good Ventures. 
 
 [✅ Return to Dart](#dart)
 
-<a name="repo-2aztxizd2apqsqzm7uxl4yxb"></a>
-## chen08209/FlClash
+<a name="repo-fowldjafxparlpvzm3sgpo34"></a>
+## concord-net/FlClash
 
-Repository: [chen08209/FlClash](https://github.com/chen08209/FlClash)
+Repository: [concord-net/FlClash](https://github.com/concord-net/FlClash)
 
-Author: [chen08209](https://github.com/chen08209)
+Author: [concord-net](https://github.com/concord-net)
 
-Stars: 65514
+Stars: 66814
 
-Forks: 4357
+Forks: 4454
 
 License: GNU General Public License v3.0
 
@@ -7121,9 +7121,9 @@ Repository: [firebase/flutterfire](https://github.com/firebase/flutterfire)
 
 Author: [firebase](https://github.com/firebase)
 
-Stars: 9279
+Stars: 9281
 
-Forks: 4133
+Forks: 4134
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -7138,7 +7138,7 @@ Repository: [flame-engine/flame](https://github.com/flame-engine/flame)
 
 Author: [flame-engine](https://github.com/flame-engine)
 
-Stars: 10824
+Stars: 10828
 
 Forks: 1070
 
@@ -7155,7 +7155,7 @@ Repository: [flutter-team-archive/pinball](https://github.com/flutter-team-archi
 
 Author: [flutter-team-archive](https://github.com/flutter-team-archive)
 
-Stars: 2309
+Stars: 2308
 
 Forks: 273
 
@@ -7172,9 +7172,9 @@ Repository: [fzyzcjy/flutter_rust_bridge](https://github.com/fzyzcjy/flutter_rus
 
 Author: [fzyzcjy](https://github.com/fzyzcjy)
 
-Stars: 5498
+Stars: 5502
 
-Forks: 432
+Forks: 434
 
 License: MIT License
 
@@ -7189,9 +7189,9 @@ Repository: [getlantern/lantern](https://github.com/getlantern/lantern)
 
 Author: [getlantern](https://github.com/getlantern)
 
-Stars: 16929
+Stars: 16992
 
-Forks: 11037
+Forks: 11036
 
 License: GNU General Public License v3.0
 
@@ -7257,9 +7257,9 @@ Repository: [localsend/localsend](https://github.com/localsend/localsend)
 
 Author: [localsend](https://github.com/localsend)
 
-Stars: 100915
+Stars: 101750
 
-Forks: 5824
+Forks: 5909
 
 License: Apache License 2.0
 
@@ -7291,7 +7291,7 @@ Repository: [shorebirdtech/shorebird](https://github.com/shorebirdtech/shorebird
 
 Author: [shorebirdtech](https://github.com/shorebirdtech)
 
-Stars: 3061
+Stars: 3060
 
 Forks: 246
 
@@ -7399,7 +7399,7 @@ Author: [Logflare](https://github.com/Logflare)
 
 Stars: 1004
 
-Forks: 101
+Forks: 113
 
 License: Apache License 2.0
 
@@ -7416,7 +7416,7 @@ Author: [algora-io](https://github.com/algora-io)
 
 Stars: 1248
 
-Forks: 81
+Forks: 80
 
 License: Other
 
@@ -7431,9 +7431,9 @@ Repository: [firezone/firezone](https://github.com/firezone/firezone)
 
 Author: [firezone](https://github.com/firezone)
 
-Stars: 9202
+Stars: 9206
 
-Forks: 470
+Forks: 469
 
 License: Apache License 2.0
 
@@ -7448,9 +7448,9 @@ Repository: [supabase/supavisor](https://github.com/supabase/supavisor)
 
 Author: [supabase](https://github.com/supabase)
 
-Stars: 2290
+Stars: 2294
 
-Forks: 130
+Forks: 131
 
 License: Apache License 2.0
 
@@ -8241,6 +8241,7 @@ A fork of OpenBLAS with Armv8-A SVE (Scalable Vector Extension) support
 * [geziyor/geziyor](#geziyorgeziyor)
 * [gfire-sigs/gvx](#gfire-sigsgvx)
 * [gfire-sigs/supernet](#gfire-sigssupernet)
+* [gfire-sigs/supervsr](#gfire-sigssupervsr)
 * [gh123man/cgo-rust-perf-test](#gh123mancgo-rust-perf-test)
 * [ghostunnel/ghostunnel](#ghostunnelghostunnel)
 * [git-bug/git-bug](#git-buggit-bug)
@@ -8451,12 +8452,16 @@ A fork of OpenBLAS with Armv8-A SVE (Scalable Vector Extension) support
 * [gosuda/badge-api.gosuda.org](#gosudabadge-apigosudaorg)
 * [gosuda/boxo-starter-kit](#gosudaboxo-starter-kit)
 * [gosuda/chromenet](#gosudachromenet)
+* [gosuda/flats](#gosudaflats)
+* [gosuda/go-ahp](#gosudago-ahp)
 * [gosuda/go-websocket-libraries](#gosudago-websocket-libraries)
 * [gosuda/maek](#gosudamaek)
 * [gosuda/ornn](#gosudaornn)
 * [gosuda/portal-tunnel](#gosudaportal-tunnel)
+* [gosuda/portalite](#gosudaportalite)
 * [gosuda/randflake](#gosudarandflake)
 * [gosuda/securl](#gosudasecurl)
+* [gosuda/webjjonku](#gosudawebjjonku)
 * [gosuda/website](#gosudawebsite)
 * [gosuda/x402-facilitator](#gosudax402-facilitator)
 * [gosunuts/dbms_badger](#gosunutsdbms_badger)
@@ -8473,6 +8478,7 @@ A fork of OpenBLAS with Armv8-A SVE (Scalable Vector Extension) support
 * [gotzmann/llama.go](#gotzmannllamago)
 * [goui-org/goui](#goui-orggoui)
 * [goyek/goyek](#goyekgoyek)
+* [grafana/grafana](#grafanagrafana)
 * [grafana/k6](#grafanak6)
 * [grafana/loki](#grafanaloki)
 * [grafana/mimir](#grafanamimir)
@@ -8495,6 +8501,7 @@ A fork of OpenBLAS with Armv8-A SVE (Scalable Vector Extension) support
 * [gwuhaolin/livego](#gwuhaolinlivego)
 * [h2non/bimg](#h2nonbimg)
 * [hajimehoshi/ebiten](#hajimehoshiebiten)
+* [hajimehoshi/ekuma](#hajimehoshiekuma)
 * [hajimehoshi/go2cpp](#hajimehoshigo2cpp)
 * [hajimehoshi/wasmserve](#hajimehoshiwasmserve)
 * [halfrost/LeetCode-Go](#halfrostleetcode-go)
@@ -8565,6 +8572,7 @@ A fork of OpenBLAS with Armv8-A SVE (Scalable Vector Extension) support
 * [irbis-sh/zen-desktop](#irbis-shzen-desktop)
 * [ironpark/acp-go](#ironparkacp-go)
 * [ironpark/gvx-desktop](#ironparkgvx-desktop)
+* [ironpark/mako](#ironparkmako)
 * [ironpark/remotray](#ironparkremotray)
 * [isgasho/bitcask](#isgashobitcask)
 * [istio/istio](#istioistio)
@@ -9456,7 +9464,6 @@ A fork of OpenBLAS with Armv8-A SVE (Scalable Vector Extension) support
 * [upspin/upspin](#upspinupspin)
 * [uptrace/bun](#uptracebun)
 * [usememos/gomark](#usememosgomark)
-* [usememos/memos](#usememosmemos)
 * [v2fly/v2ray-core](#v2flyv2ray-core)
 * [v2ray/v2ray-core](#v2rayv2ray-core)
 * [v2rayA/v2rayA](#v2rayav2raya)
@@ -9617,7 +9624,7 @@ Repository: [0x2E/fusion](https://github.com/0x2E/fusion)
 
 Author: [0x2E](https://github.com/0x2E)
 
-Stars: 2440
+Stars: 2450
 
 Forks: 97
 
@@ -9719,7 +9726,7 @@ Repository: [76creates/stickers](https://github.com/76creates/stickers)
 
 Author: [76creates](https://github.com/76creates)
 
-Stars: 401
+Stars: 400
 
 Forks: 23
 
@@ -9753,9 +9760,9 @@ Repository: [99designs/gqlgen](https://github.com/99designs/gqlgen)
 
 Author: [99designs](https://github.com/99designs)
 
-Stars: 10773
+Stars: 10775
 
-Forks: 1271
+Forks: 1270
 
 License: MIT License
 
@@ -9789,7 +9796,7 @@ Author: [9seconds](https://github.com/9seconds)
 
 Stars: 3690
 
-Forks: 394
+Forks: 393
 
 License: MIT License
 
@@ -9804,7 +9811,7 @@ Repository: [ANG13T/SatIntel](https://github.com/ANG13T/SatIntel)
 
 Author: [ANG13T](https://github.com/ANG13T)
 
-Stars: 905
+Stars: 904
 
 Forks: 100
 
@@ -9838,7 +9845,7 @@ Repository: [AccentDesign/gcss](https://github.com/AccentDesign/gcss)
 
 Author: [AccentDesign](https://github.com/AccentDesign)
 
-Stars: 353
+Stars: 352
 
 Forks: 10
 
@@ -9855,7 +9862,7 @@ Repository: [Achno/gowall](https://github.com/Achno/gowall)
 
 Author: [Achno](https://github.com/Achno)
 
-Stars: 2335
+Stars: 2334
 
 Forks: 38
 
@@ -9889,7 +9896,7 @@ Repository: [AfterShip/email-verifier](https://github.com/AfterShip/email-verifi
 
 Author: [AfterShip](https://github.com/AfterShip)
 
-Stars: 1666
+Stars: 1668
 
 Forks: 243
 
@@ -9940,7 +9947,7 @@ Repository: [AlexStocks/getty](https://github.com/AlexStocks/getty)
 
 Author: [AlexStocks](https://github.com/AlexStocks)
 
-Stars: 958
+Stars: 959
 
 Forks: 197
 
@@ -9957,9 +9964,9 @@ Repository: [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc)
 
 Author: [AlexxIT](https://github.com/AlexxIT)
 
-Stars: 14732
+Stars: 14776
 
-Forks: 1537
+Forks: 1548
 
 License: MIT License
 
@@ -9991,7 +9998,7 @@ Repository: [AllenDang/w32](https://github.com/AllenDang/w32)
 
 Author: [AllenDang](https://github.com/AllenDang)
 
-Stars: 780
+Stars: 779
 
 Forks: 241
 
@@ -10010,7 +10017,7 @@ Author: [Allenxuxu](https://github.com/Allenxuxu)
 
 Stars: 1775
 
-Forks: 194
+Forks: 193
 
 License: MIT License
 
@@ -10042,9 +10049,9 @@ Repository: [AnalogJ/scrutiny](https://github.com/AnalogJ/scrutiny)
 
 Author: [AnalogJ](https://github.com/AnalogJ)
 
-Stars: 8469
+Stars: 8485
 
-Forks: 310
+Forks: 313
 
 License: MIT License
 
@@ -10076,9 +10083,9 @@ Repository: [ArtalkJS/Artalk](https://github.com/ArtalkJS/Artalk)
 
 Author: [ArtalkJS](https://github.com/ArtalkJS)
 
-Stars: 2370
+Stars: 2374
 
-Forks: 211
+Forks: 210
 
 License: MIT License
 
@@ -10180,7 +10187,7 @@ Author: [C2FO](https://github.com/C2FO)
 
 Stars: 371
 
-Forks: 35
+Forks: 34
 
 License: MIT License
 
@@ -10195,7 +10202,7 @@ Repository: [C2SP/C2SP](https://github.com/C2SP/C2SP)
 
 Author: [C2SP](https://github.com/C2SP)
 
-Stars: 696
+Stars: 700
 
 Forks: 114
 
@@ -10212,9 +10219,9 @@ Repository: [C2SP/wycheproof](https://github.com/C2SP/wycheproof)
 
 Author: [C2SP](https://github.com/C2SP)
 
-Stars: 3150
+Stars: 3156
 
-Forks: 341
+Forks: 344
 
 License: Apache License 2.0
 
@@ -10246,9 +10253,9 @@ Repository: [ClickHouse/clickhouse-go](https://github.com/ClickHouse/clickhouse-
 
 Author: [ClickHouse](https://github.com/ClickHouse)
 
-Stars: 3358
+Stars: 3360
 
-Forks: 720
+Forks: 728
 
 License: Apache License 2.0
 
@@ -10263,7 +10270,7 @@ Repository: [Clivern/Beaver](https://github.com/Clivern/Beaver)
 
 Author: [Clivern](https://github.com/Clivern)
 
-Stars: 1583
+Stars: 1584
 
 Forks: 85
 
@@ -10297,7 +10304,7 @@ Repository: [Code-Hex/vz](https://github.com/Code-Hex/vz)
 
 Author: [Code-Hex](https://github.com/Code-Hex)
 
-Stars: 933
+Stars: 934
 
 Forks: 98
 
@@ -10316,7 +10323,7 @@ Author: [Comcast](https://github.com/Comcast)
 
 Stars: 310
 
-Forks: 88
+Forks: 89
 
 License: Other
 
@@ -10382,7 +10389,7 @@ Repository: [Consensys-Incorporated/gnark](https://github.com/Consensys-Incorpor
 
 Author: [Consensys-Incorporated](https://github.com/Consensys-Incorporated)
 
-Stars: 1749
+Stars: 1750
 
 Forks: 563
 
@@ -10401,7 +10408,7 @@ Author: [Consensys-Incorporated](https://github.com/Consensys-Incorporated)
 
 Stars: 605
 
-Forks: 247
+Forks: 246
 
 License: Apache License 2.0
 
@@ -10433,7 +10440,7 @@ Repository: [CrowdStrike/csproto](https://github.com/CrowdStrike/csproto)
 
 Author: [CrowdStrike](https://github.com/CrowdStrike)
 
-Stars: 141
+Stars: 142
 
 Forks: 26
 
@@ -10450,7 +10457,7 @@ Repository: [CrunchyData/postgres-operator](https://github.com/CrunchyData/postg
 
 Author: [CrunchyData](https://github.com/CrunchyData)
 
-Stars: 4460
+Stars: 4459
 
 Forks: 688
 
@@ -10569,9 +10576,9 @@ Repository: [Danny-Dasilva/CycleTLS](https://github.com/Danny-Dasilva/CycleTLS)
 
 Author: [Danny-Dasilva](https://github.com/Danny-Dasilva)
 
-Stars: 1539
+Stars: 1541
 
-Forks: 222
+Forks: 221
 
 License: GNU General Public License v3.0
 
@@ -10605,7 +10612,7 @@ Author: [Debian](https://github.com/Debian)
 
 Stars: 403
 
-Forks: 90
+Forks: 91
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -10671,9 +10678,9 @@ Repository: [DrmagicE/gmqtt](https://github.com/DrmagicE/gmqtt)
 
 Author: [DrmagicE](https://github.com/DrmagicE)
 
-Stars: 1051
+Stars: 1052
 
-Forks: 215
+Forks: 216
 
 License: MIT License
 
@@ -10688,7 +10695,7 @@ Repository: [EchoVault/SugarDB](https://github.com/EchoVault/SugarDB)
 
 Author: [EchoVault](https://github.com/EchoVault)
 
-Stars: 539
+Stars: 538
 
 Forks: 47
 
@@ -10707,7 +10714,7 @@ Author: [EmbarkStudios](https://github.com/EmbarkStudios)
 
 Stars: 1517
 
-Forks: 116
+Forks: 115
 
 License: Apache License 2.0
 
@@ -10756,7 +10763,7 @@ Repository: [EwenQuim/entropy](https://github.com/EwenQuim/entropy)
 
 Author: [EwenQuim](https://github.com/EwenQuim)
 
-Stars: 735
+Stars: 734
 
 Forks: 22
 
@@ -10773,7 +10780,7 @@ Repository: [Fantom-foundation/go-opera](https://github.com/Fantom-foundation/go
 
 Author: [Fantom-foundation](https://github.com/Fantom-foundation)
 
-Stars: 294
+Stars: 293
 
 Forks: 221
 
@@ -10824,9 +10831,9 @@ Repository: [FiloSottile/age](https://github.com/FiloSottile/age)
 
 Author: [FiloSottile](https://github.com/FiloSottile)
 
-Stars: 24478
+Stars: 24585
 
-Forks: 689
+Forks: 696
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -10858,9 +10865,9 @@ Repository: [FiloSottile/mkcert](https://github.com/FiloSottile/mkcert)
 
 Author: [FiloSottile](https://github.com/FiloSottile)
 
-Stars: 59929
+Stars: 59974
 
-Forks: 3186
+Forks: 3190
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -10926,7 +10933,7 @@ Repository: [FiloSottile/yubikey-agent](https://github.com/FiloSottile/yubikey-a
 
 Author: [FiloSottile](https://github.com/FiloSottile)
 
-Stars: 2921
+Stars: 2924
 
 Forks: 166
 
@@ -10994,7 +11001,7 @@ Repository: [Foxboron/age-plugin-tpm](https://github.com/Foxboron/age-plugin-tpm
 
 Author: [Foxboron](https://github.com/Foxboron)
 
-Stars: 178
+Stars: 179
 
 Forks: 17
 
@@ -11028,9 +11035,9 @@ Repository: [Foxboron/sbctl](https://github.com/Foxboron/sbctl)
 
 Author: [Foxboron](https://github.com/Foxboron)
 
-Stars: 2298
+Stars: 2301
 
-Forks: 113
+Forks: 114
 
 License: MIT License
 
@@ -11045,7 +11052,7 @@ Repository: [Foxboron/ssh-tpm-ca-authority](https://github.com/Foxboron/ssh-tpm-
 
 Author: [Foxboron](https://github.com/Foxboron)
 
-Stars: 61
+Stars: 62
 
 Forks: 4
 
@@ -11113,9 +11120,9 @@ Repository: [HDT3213/godis](https://github.com/HDT3213/godis)
 
 Author: [HDT3213](https://github.com/HDT3213)
 
-Stars: 3829
+Stars: 3827
 
-Forks: 596
+Forks: 597
 
 License: GNU General Public License v3.0
 
@@ -11166,7 +11173,7 @@ Author: [HewlettPackard](https://github.com/HewlettPackard)
 
 Stars: 201
 
-Forks: 51
+Forks: 52
 
 License: Apache License 2.0
 
@@ -11181,9 +11188,9 @@ Repository: [HyNetworks/hysteria](https://github.com/HyNetworks/hysteria)
 
 Author: [HyNetworks](https://github.com/HyNetworks)
 
-Stars: 23008
+Stars: 23273
 
-Forks: 2295
+Forks: 2338
 
 License: MIT License
 
@@ -11215,7 +11222,7 @@ Repository: [IceFireDB/IceFireDB](https://github.com/IceFireDB/IceFireDB)
 
 Author: [IceFireDB](https://github.com/IceFireDB)
 
-Stars: 1157
+Stars: 1156
 
 Forks: 94
 
@@ -11232,7 +11239,7 @@ Repository: [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS)
 
 Author: [IceWhaleTech](https://github.com/IceWhaleTech)
 
-Stars: 37710
+Stars: 37760
 
 Forks: 2228
 
@@ -11283,9 +11290,9 @@ Repository: [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-
 
 Author: [JanDeDobbeleer](https://github.com/JanDeDobbeleer)
 
-Stars: 23794
+Stars: 23812
 
-Forks: 2811
+Forks: 2810
 
 License: MIT License
 
@@ -11300,7 +11307,7 @@ Repository: [Jeffail/tunny](https://github.com/Jeffail/tunny)
 
 Author: [Jeffail](https://github.com/Jeffail)
 
-Stars: 4017
+Stars: 4016
 
 Forks: 305
 
@@ -11317,9 +11324,9 @@ Repository: [Jguer/yay](https://github.com/Jguer/yay)
 
 Author: [Jguer](https://github.com/Jguer)
 
-Stars: 13856
+Stars: 13863
 
-Forks: 439
+Forks: 440
 
 License: GNU General Public License v3.0
 
@@ -11334,7 +11341,7 @@ Repository: [JohannesKaufmann/html-to-markdown](https://github.com/JohannesKaufm
 
 Author: [JohannesKaufmann](https://github.com/JohannesKaufmann)
 
-Stars: 3844
+Stars: 3849
 
 Forks: 230
 
@@ -11385,7 +11392,7 @@ Repository: [KiExitDispatcher/GoDefender](https://github.com/KiExitDispatcher/Go
 
 Author: [KiExitDispatcher](https://github.com/KiExitDispatcher)
 
-Stars: 854
+Stars: 853
 
 Forks: 88
 
@@ -11402,7 +11409,7 @@ Repository: [KusionStack/karpor](https://github.com/KusionStack/karpor)
 
 Author: [KusionStack](https://github.com/KusionStack)
 
-Stars: 1724
+Stars: 1723
 
 Forks: 115
 
@@ -11455,7 +11462,7 @@ Author: [Layer-Edge](https://github.com/Layer-Edge)
 
 Stars: 290
 
-Forks: 213
+Forks: 212
 
 License: Other
 
@@ -11470,9 +11477,9 @@ Repository: [Luzifer/ots](https://github.com/Luzifer/ots)
 
 Author: [Luzifer](https://github.com/Luzifer)
 
-Stars: 815
+Stars: 817
 
-Forks: 99
+Forks: 101
 
 License: Apache License 2.0
 
@@ -11487,7 +11494,7 @@ Repository: [MariaLetta/free-gophers-pack](https://github.com/MariaLetta/free-go
 
 Author: [MariaLetta](https://github.com/MariaLetta)
 
-Stars: 4015
+Stars: 4012
 
 Forks: 224
 
@@ -11504,7 +11511,7 @@ Repository: [Masterminds/glide](https://github.com/Masterminds/glide)
 
 Author: [Masterminds](https://github.com/Masterminds)
 
-Stars: 8075
+Stars: 8073
 
 Forks: 527
 
@@ -11538,7 +11545,7 @@ Repository: [MightyMoud/sidekick](https://github.com/MightyMoud/sidekick)
 
 Author: [MightyMoud](https://github.com/MightyMoud)
 
-Stars: 7599
+Stars: 7598
 
 Forks: 176
 
@@ -11606,9 +11613,9 @@ Repository: [Netflix/chaosmonkey](https://github.com/Netflix/chaosmonkey)
 
 Author: [Netflix](https://github.com/Netflix)
 
-Stars: 17273
+Stars: 17282
 
-Forks: 1315
+Forks: 1318
 
 License: Apache License 2.0
 
@@ -11710,7 +11717,7 @@ Author: [Oudwins](https://github.com/Oudwins)
 
 Stars: 1222
 
-Forks: 41
+Forks: 42
 
 License: MIT License
 
@@ -11742,9 +11749,9 @@ Repository: [OutlineFoundation/outline-sdk](https://github.com/OutlineFoundation
 
 Author: [OutlineFoundation](https://github.com/OutlineFoundation)
 
-Stars: 686
+Stars: 687
 
-Forks: 199
+Forks: 198
 
 License: Apache License 2.0
 
@@ -11776,7 +11783,7 @@ Repository: [PeerDB-io/peerdb](https://github.com/PeerDB-io/peerdb)
 
 Author: [PeerDB-io](https://github.com/PeerDB-io)
 
-Stars: 3325
+Stars: 3328
 
 Forks: 236
 
@@ -11793,7 +11800,7 @@ Repository: [Permify/permify](https://github.com/Permify/permify)
 
 Author: [Permify](https://github.com/Permify)
 
-Stars: 5975
+Stars: 5976
 
 Forks: 334
 
@@ -11846,7 +11853,7 @@ Author: [PuerkitoBio](https://github.com/PuerkitoBio)
 
 Stars: 14997
 
-Forks: 953
+Forks: 955
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -11997,9 +12004,9 @@ Repository: [SagerNet/sing-box](https://github.com/SagerNet/sing-box)
 
 Author: [SagerNet](https://github.com/SagerNet)
 
-Stars: 40331
+Stars: 40495
 
-Forks: 4996
+Forks: 5023
 
 License: Other
 
@@ -12014,9 +12021,9 @@ Repository: [SagerNet/sing-tun](https://github.com/SagerNet/sing-tun)
 
 Author: [SagerNet](https://github.com/SagerNet)
 
-Stars: 244
+Stars: 247
 
-Forks: 260
+Forks: 263
 
 License: Other
 
@@ -12082,7 +12089,7 @@ Repository: [ServiceWeaver/weaver](https://github.com/ServiceWeaver/weaver)
 
 Author: [ServiceWeaver](https://github.com/ServiceWeaver)
 
-Stars: 4809
+Stars: 4808
 
 Forks: 262
 
@@ -12116,7 +12123,7 @@ Repository: [Shopify/toxiproxy](https://github.com/Shopify/toxiproxy)
 
 Author: [Shopify](https://github.com/Shopify)
 
-Stars: 12549
+Stars: 12563
 
 Forks: 523
 
@@ -12133,9 +12140,9 @@ Repository: [Shpota/goxygen](https://github.com/Shpota/goxygen)
 
 Author: [Shpota](https://github.com/Shpota)
 
-Stars: 3585
+Stars: 3584
 
-Forks: 220
+Forks: 219
 
 License: Apache License 2.0
 
@@ -12218,7 +12225,7 @@ Repository: [SlyMarbo/rss](https://github.com/SlyMarbo/rss)
 
 Author: [SlyMarbo](https://github.com/SlyMarbo)
 
-Stars: 414
+Stars: 415
 
 Forks: 83
 
@@ -12235,9 +12242,9 @@ Repository: [SmilyOrg/photofield](https://github.com/SmilyOrg/photofield)
 
 Author: [SmilyOrg](https://github.com/SmilyOrg)
 
-Stars: 621
+Stars: 622
 
-Forks: 18
+Forks: 19
 
 License: MIT License
 
@@ -12269,7 +12276,7 @@ Repository: [SolarLune/resolv](https://github.com/SolarLune/resolv)
 
 Author: [SolarLune](https://github.com/SolarLune)
 
-Stars: 536
+Stars: 538
 
 Forks: 52
 
@@ -12303,9 +12310,9 @@ Repository: [TheAlgorithms/Go](https://github.com/TheAlgorithms/Go)
 
 Author: [TheAlgorithms](https://github.com/TheAlgorithms)
 
-Stars: 18275
+Stars: 18282
 
-Forks: 2832
+Forks: 2833
 
 License: MIT License
 
@@ -12320,7 +12327,7 @@ Repository: [ThreeDotsLabs/watermill](https://github.com/ThreeDotsLabs/watermill
 
 Author: [ThreeDotsLabs](https://github.com/ThreeDotsLabs)
 
-Stars: 9976
+Stars: 9980
 
 Forks: 516
 
@@ -12337,7 +12344,7 @@ Repository: [TomWright/dasel](https://github.com/TomWright/dasel)
 
 Author: [TomWright](https://github.com/TomWright)
 
-Stars: 8112
+Stars: 8155
 
 Forks: 189
 
@@ -12371,9 +12378,9 @@ Repository: [TykTechnologies/tyk](https://github.com/TykTechnologies/tyk)
 
 Author: [TykTechnologies](https://github.com/TykTechnologies)
 
-Stars: 10897
+Stars: 10911
 
-Forks: 1172
+Forks: 1173
 
 License: Other
 
@@ -12405,9 +12412,9 @@ Repository: [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics
 
 Author: [VictoriaMetrics](https://github.com/VictoriaMetrics)
 
-Stars: 18206
+Stars: 18267
 
-Forks: 1817
+Forks: 1824
 
 License: Apache License 2.0
 
@@ -12422,7 +12429,7 @@ Repository: [VictoriaMetrics/easyproto](https://github.com/VictoriaMetrics/easyp
 
 Author: [VictoriaMetrics](https://github.com/VictoriaMetrics)
 
-Stars: 293
+Stars: 294
 
 Forks: 5
 
@@ -12439,9 +12446,9 @@ Repository: [VictoriaMetrics/fastcache](https://github.com/VictoriaMetrics/fastc
 
 Author: [VictoriaMetrics](https://github.com/VictoriaMetrics)
 
-Stars: 2373
+Stars: 2374
 
-Forks: 199
+Forks: 197
 
 License: MIT License
 
@@ -12456,7 +12463,7 @@ Repository: [WireGuard/wgctrl-go](https://github.com/WireGuard/wgctrl-go)
 
 Author: [WireGuard](https://github.com/WireGuard)
 
-Stars: 931
+Stars: 932
 
 Forks: 119
 
@@ -12473,9 +12480,9 @@ Repository: [WireGuard/wireguard-go](https://github.com/WireGuard/wireguard-go)
 
 Author: [WireGuard](https://github.com/WireGuard)
 
-Stars: 4573
+Stars: 4613
 
-Forks: 1756
+Forks: 1761
 
 License: MIT License
 
@@ -12490,9 +12497,9 @@ Repository: [Workiva/go-datastructures](https://github.com/Workiva/go-datastruct
 
 Author: [Workiva](https://github.com/Workiva)
 
-Stars: 7973
+Stars: 7974
 
-Forks: 851
+Forks: 852
 
 License: Apache License 2.0
 
@@ -12507,9 +12514,9 @@ Repository: [XTLS/Xray-core](https://github.com/XTLS/Xray-core)
 
 Author: [XTLS](https://github.com/XTLS)
 
-Stars: 43172
+Stars: 43277
 
-Forks: 6200
+Forks: 6220
 
 License: Mozilla Public License 2.0
 
@@ -12526,7 +12533,7 @@ Author: [Xe](https://github.com/Xe)
 
 Stars: 340
 
-Forks: 16
+Forks: 17
 
 License: Creative Commons Zero v1.0 Universal
 
@@ -12541,9 +12548,9 @@ Repository: [YaoApp/yao](https://github.com/YaoApp/yao)
 
 Author: [YaoApp](https://github.com/YaoApp)
 
-Stars: 8350
+Stars: 8363
 
-Forks: 741
+Forks: 742
 
 License: Other
 
@@ -12558,7 +12565,7 @@ Repository: [Yash-Handa/logo-ls](https://github.com/Yash-Handa/logo-ls)
 
 Author: [Yash-Handa](https://github.com/Yash-Handa)
 
-Stars: 1183
+Stars: 1182
 
 Forks: 44
 
@@ -12577,7 +12584,7 @@ Author: [Yiling-J](https://github.com/Yiling-J)
 
 Stars: 381
 
-Forks: 25
+Forks: 26
 
 License: MIT License
 
@@ -12609,7 +12616,7 @@ Repository: [Zouuup/landrun](https://github.com/Zouuup/landrun)
 
 Author: [Zouuup](https://github.com/Zouuup)
 
-Stars: 2356
+Stars: 2360
 
 Forks: 56
 
@@ -12694,9 +12701,9 @@ Repository: [a-h/templ](https://github.com/a-h/templ)
 
 Author: [a-h](https://github.com/a-h)
 
-Stars: 10616
+Stars: 10618
 
-Forks: 385
+Forks: 387
 
 License: MIT License
 
@@ -12747,7 +12754,7 @@ Author: [aarondl](https://github.com/aarondl)
 
 Stars: 6978
 
-Forks: 560
+Forks: 574
 
 License: Other
 
@@ -12830,9 +12837,9 @@ Repository: [abiosoft/colima](https://github.com/abiosoft/colima)
 
 Author: [abiosoft](https://github.com/abiosoft)
 
-Stars: 31840
+Stars: 31886
 
-Forks: 650
+Forks: 648
 
 License: MIT License
 
@@ -12864,7 +12871,7 @@ Repository: [acheong08/ChatGPTProxy](https://github.com/acheong08/ChatGPTProxy)
 
 Author: [acheong08](https://github.com/acheong08)
 
-Stars: 1329
+Stars: 1326
 
 Forks: 321
 
@@ -12881,7 +12888,7 @@ Repository: [acheong08/obi-sync](https://github.com/acheong08/obi-sync)
 
 Author: [acheong08](https://github.com/acheong08)
 
-Stars: 1037
+Stars: 1036
 
 Forks: 53
 
@@ -12898,7 +12905,7 @@ Repository: [achetronic/parakeet](https://github.com/achetronic/parakeet)
 
 Author: [achetronic](https://github.com/achetronic)
 
-Stars: 389
+Stars: 396
 
 Forks: 29
 
@@ -12932,7 +12939,7 @@ Repository: [aclements/go-misc](https://github.com/aclements/go-misc)
 
 Author: [aclements](https://github.com/aclements)
 
-Stars: 249
+Stars: 250
 
 Forks: 21
 
@@ -12983,9 +12990,9 @@ Repository: [actions/actions-runner-controller](https://github.com/actions/actio
 
 Author: [actions](https://github.com/actions)
 
-Stars: 6687
+Stars: 6695
 
-Forks: 1509
+Forks: 1508
 
 License: Apache License 2.0
 
@@ -13036,7 +13043,7 @@ Author: [adhocore](https://github.com/adhocore)
 
 Stars: 514
 
-Forks: 41
+Forks: 43
 
 License: MIT License
 
@@ -13138,7 +13145,7 @@ Author: [agones-dev](https://github.com/agones-dev)
 
 Stars: 7107
 
-Forks: 965
+Forks: 963
 
 License: Apache License 2.0
 
@@ -13170,9 +13177,9 @@ Repository: [air-verse/air](https://github.com/air-verse/air)
 
 Author: [air-verse](https://github.com/air-verse)
 
-Stars: 24153
+Stars: 24165
 
-Forks: 1026
+Forks: 1069
 
 License: GNU General Public License v3.0
 
@@ -13274,7 +13281,7 @@ Author: [ajvb](https://github.com/ajvb)
 
 Stars: 2156
 
-Forks: 189
+Forks: 188
 
 License: MIT License
 
@@ -13289,9 +13296,9 @@ Repository: [akavel/rsrc](https://github.com/akavel/rsrc)
 
 Author: [akavel](https://github.com/akavel)
 
-Stars: 1373
+Stars: 1374
 
-Forks: 124
+Forks: 122
 
 License: MIT License
 
@@ -13325,7 +13332,7 @@ Author: [akrylysov](https://github.com/akrylysov)
 
 Stars: 1355
 
-Forks: 96
+Forks: 97
 
 License: Apache License 2.0
 
@@ -13374,9 +13381,9 @@ Repository: [alecthomas/chroma](https://github.com/alecthomas/chroma)
 
 Author: [alecthomas](https://github.com/alecthomas)
 
-Stars: 5088
+Stars: 5089
 
-Forks: 568
+Forks: 572
 
 License: Other
 
@@ -13444,7 +13451,7 @@ Author: [alecthomas](https://github.com/alecthomas)
 
 Stars: 3906
 
-Forks: 227
+Forks: 229
 
 License: MIT License
 
@@ -13663,9 +13670,9 @@ Repository: [allegro/bigcache](https://github.com/allegro/bigcache)
 
 Author: [allegro](https://github.com/allegro)
 
-Stars: 8172
+Stars: 8173
 
-Forks: 621
+Forks: 622
 
 License: Apache License 2.0
 
@@ -13699,7 +13706,7 @@ Author: [alphadose](https://github.com/alphadose)
 
 Stars: 1036
 
-Forks: 52
+Forks: 53
 
 License: MIT License
 
@@ -13731,7 +13738,7 @@ Repository: [alpkeskin/mosint](https://github.com/alpkeskin/mosint)
 
 Author: [alpkeskin](https://github.com/alpkeskin)
 
-Stars: 6093
+Stars: 6106
 
 Forks: 669
 
@@ -13748,9 +13755,9 @@ Repository: [amacneil/dbmate](https://github.com/amacneil/dbmate)
 
 Author: [amacneil](https://github.com/amacneil)
 
-Stars: 7571
+Stars: 7577
 
-Forks: 391
+Forks: 393
 
 License: MIT License
 
@@ -13799,9 +13806,9 @@ Repository: [amitshekhariitbhu/go-backend-clean-architecture](https://github.com
 
 Author: [amitshekhariitbhu](https://github.com/amitshekhariitbhu)
 
-Stars: 6174
+Stars: 6175
 
-Forks: 686
+Forks: 692
 
 License: Apache License 2.0
 
@@ -13816,7 +13823,7 @@ Repository: [amlweems/xzbot](https://github.com/amlweems/xzbot)
 
 Author: [amlweems](https://github.com/amlweems)
 
-Stars: 3560
+Stars: 3561
 
 Forks: 233
 
@@ -13833,7 +13840,7 @@ Repository: [ampproject/amppackager](https://github.com/ampproject/amppackager)
 
 Author: [ampproject](https://github.com/ampproject)
 
-Stars: 141
+Stars: 142
 
 Forks: 46
 
@@ -13850,9 +13857,9 @@ Repository: [anchore/grype](https://github.com/anchore/grype)
 
 Author: [anchore](https://github.com/anchore)
 
-Stars: 13349
+Stars: 13383
 
-Forks: 961
+Forks: 968
 
 License: Apache License 2.0
 
@@ -13867,9 +13874,9 @@ Repository: [anchore/syft](https://github.com/anchore/syft)
 
 Author: [anchore](https://github.com/anchore)
 
-Stars: 9970
+Stars: 10005
 
-Forks: 1085
+Forks: 1097
 
 License: Apache License 2.0
 
@@ -14071,7 +14078,7 @@ Repository: [antlabs/timer](https://github.com/antlabs/timer)
 
 Author: [antlabs](https://github.com/antlabs)
 
-Stars: 281
+Stars: 282
 
 Forks: 40
 
@@ -14090,7 +14097,7 @@ Author: [antonmedv](https://github.com/antonmedv)
 
 Stars: 20726
 
-Forks: 505
+Forks: 507
 
 License: MIT License
 
@@ -14105,9 +14112,9 @@ Repository: [anyproto/any-sync](https://github.com/anyproto/any-sync)
 
 Author: [anyproto](https://github.com/anyproto)
 
-Stars: 1771
+Stars: 1773
 
-Forks: 119
+Forks: 121
 
 License: MIT License
 
@@ -14122,9 +14129,9 @@ Repository: [anywherelan/awl](https://github.com/anywherelan/awl)
 
 Author: [anywherelan](https://github.com/anywherelan)
 
-Stars: 810
+Stars: 816
 
-Forks: 56
+Forks: 57
 
 License: Mozilla Public License 2.0
 
@@ -14156,9 +14163,9 @@ Repository: [apache/answer](https://github.com/apache/answer)
 
 Author: [apache](https://github.com/apache)
 
-Stars: 15716
+Stars: 15717
 
-Forks: 1397
+Forks: 1394
 
 License: Apache License 2.0
 
@@ -14173,9 +14180,9 @@ Repository: [apache/casbin](https://github.com/apache/casbin)
 
 Author: [apache](https://github.com/apache)
 
-Stars: 20513
+Stars: 20522
 
-Forks: 1777
+Forks: 1775
 
 License: Apache License 2.0
 
@@ -14190,9 +14197,9 @@ Repository: [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
 
 Author: [aquasecurity](https://github.com/aquasecurity)
 
-Stars: 39757
+Stars: 39932
 
-Forks: 943
+Forks: 981
 
 License: Apache License 2.0
 
@@ -14207,9 +14214,9 @@ Repository: [argoproj/argo-cd](https://github.com/argoproj/argo-cd)
 
 Author: [argoproj](https://github.com/argoproj)
 
-Stars: 24697
+Stars: 24730
 
-Forks: 8126
+Forks: 8134
 
 License: Apache License 2.0
 
@@ -14224,9 +14231,9 @@ Repository: [ariga/atlas](https://github.com/ariga/atlas)
 
 Author: [ariga](https://github.com/ariga)
 
-Stars: 8842
+Stars: 8857
 
-Forks: 386
+Forks: 387
 
 License: Apache License 2.0
 
@@ -14377,7 +14384,7 @@ Repository: [arunsupe/semantic-grep](https://github.com/arunsupe/semantic-grep)
 
 Author: [arunsupe](https://github.com/arunsupe)
 
-Stars: 1319
+Stars: 1328
 
 Forks: 31
 
@@ -14411,9 +14418,9 @@ Repository: [asdf-vm/asdf](https://github.com/asdf-vm/asdf)
 
 Author: [asdf-vm](https://github.com/asdf-vm)
 
-Stars: 25629
+Stars: 25635
 
-Forks: 985
+Forks: 986
 
 License: MIT License
 
@@ -14428,7 +14435,7 @@ Repository: [ashanbrown/forbidigo](https://github.com/ashanbrown/forbidigo)
 
 Author: [ashanbrown](https://github.com/ashanbrown)
 
-Stars: 187
+Stars: 188
 
 Forks: 16
 
@@ -14479,9 +14486,9 @@ Repository: [ashleymcnamara/gophers](https://github.com/ashleymcnamara/gophers)
 
 Author: [ashleymcnamara](https://github.com/ashleymcnamara)
 
-Stars: 3078
+Stars: 3079
 
-Forks: 142
+Forks: 141
 
 License: Other
 
@@ -14513,7 +14520,7 @@ Repository: [asticode/go-astilectron](https://github.com/asticode/go-astilectron
 
 Author: [asticode](https://github.com/asticode)
 
-Stars: 4861
+Stars: 4860
 
 Forks: 336
 
@@ -14530,7 +14537,7 @@ Repository: [asynkron/protoactor-go](https://github.com/asynkron/protoactor-go)
 
 Author: [asynkron](https://github.com/asynkron)
 
-Stars: 5521
+Stars: 5524
 
 Forks: 569
 
@@ -14547,9 +14554,9 @@ Repository: [authelia/authelia](https://github.com/authelia/authelia)
 
 Author: [authelia](https://github.com/authelia)
 
-Stars: 29740
+Stars: 29784
 
-Forks: 1558
+Forks: 1561
 
 License: Apache License 2.0
 
@@ -14581,9 +14588,9 @@ Repository: [authzed/spicedb](https://github.com/authzed/spicedb)
 
 Author: [authzed](https://github.com/authzed)
 
-Stars: 7244
+Stars: 7251
 
-Forks: 459
+Forks: 468
 
 License: Apache License 2.0
 
@@ -14632,9 +14639,9 @@ Repository: [avelino/awesome-go](https://github.com/avelino/awesome-go)
 
 Author: [avelino](https://github.com/avelino)
 
-Stars: 196018
+Stars: 197005
 
-Forks: 13773
+Forks: 13790
 
 License: MIT License
 
@@ -14751,9 +14758,9 @@ Repository: [aws/aws-node-termination-handler](https://github.com/aws/aws-node-t
 
 Author: [aws](https://github.com/aws)
 
-Stars: 1764
+Stars: 1766
 
-Forks: 290
+Forks: 291
 
 License: Apache License 2.0
 
@@ -14768,9 +14775,9 @@ Repository: [aws/karpenter-provider-aws](https://github.com/aws/karpenter-provid
 
 Author: [aws](https://github.com/aws)
 
-Stars: 7736
+Stars: 7737
 
-Forks: 1358
+Forks: 1361
 
 License: Apache License 2.0
 
@@ -14836,9 +14843,9 @@ Repository: [ayn2op/discordo](https://github.com/ayn2op/discordo)
 
 Author: [ayn2op](https://github.com/ayn2op)
 
-Stars: 5898
+Stars: 5906
 
-Forks: 244
+Forks: 245
 
 License: GNU General Public License v3.0
 
@@ -14921,9 +14928,9 @@ Repository: [bbernhard/signal-cli-rest-api](https://github.com/bbernhard/signal-
 
 Author: [bbernhard](https://github.com/bbernhard)
 
-Stars: 2936
+Stars: 2941
 
-Forks: 319
+Forks: 320
 
 License: MIT License
 
@@ -14989,9 +14996,9 @@ Repository: [beego/beego](https://github.com/beego/beego)
 
 Author: [beego](https://github.com/beego)
 
-Stars: 32430
+Stars: 32428
 
-Forks: 5557
+Forks: 5558
 
 License: Other
 
@@ -15040,9 +15047,9 @@ Repository: [benbjohnson/litestream](https://github.com/benbjohnson/litestream)
 
 Author: [benbjohnson](https://github.com/benbjohnson)
 
-Stars: 14699
+Stars: 14746
 
-Forks: 465
+Forks: 468
 
 License: Apache License 2.0
 
@@ -15091,7 +15098,7 @@ Repository: [bigwhite/gopherdaily](https://github.com/bigwhite/gopherdaily)
 
 Author: [bigwhite](https://github.com/bigwhite)
 
-Stars: 1071
+Stars: 1070
 
 Forks: 84
 
@@ -15108,9 +15115,9 @@ Repository: [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy)
 
 Author: [binwiederhier](https://github.com/binwiederhier)
 
-Stars: 35764
+Stars: 35838
 
-Forks: 1751
+Forks: 1770
 
 License: Apache License 2.0
 
@@ -15144,7 +15151,7 @@ Author: [bitfield](https://github.com/bitfield)
 
 Stars: 71
 
-Forks: 19
+Forks: 18
 
 License: MIT License
 
@@ -15195,7 +15202,7 @@ Author: [bits-and-blooms](https://github.com/bits-and-blooms)
 
 Stars: 1514
 
-Forks: 197
+Forks: 195
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -15212,7 +15219,7 @@ Author: [bits-and-blooms](https://github.com/bits-and-blooms)
 
 Stars: 2838
 
-Forks: 262
+Forks: 263
 
 License: BSD 2-Clause "Simplified" License
 
@@ -15329,9 +15336,9 @@ Repository: [blevesearch/bleve](https://github.com/blevesearch/bleve)
 
 Author: [blevesearch](https://github.com/blevesearch)
 
-Stars: 11259
+Stars: 11261
 
-Forks: 726
+Forks: 725
 
 License: Apache License 2.0
 
@@ -15363,9 +15370,9 @@ Repository: [bluenviron/mediamtx](https://github.com/bluenviron/mediamtx)
 
 Author: [bluenviron](https://github.com/bluenviron)
 
-Stars: 20772
+Stars: 20816
 
-Forks: 2485
+Forks: 2497
 
 License: MIT License
 
@@ -15380,9 +15387,9 @@ Repository: [bluesky-social/indigo](https://github.com/bluesky-social/indigo)
 
 Author: [bluesky-social](https://github.com/bluesky-social)
 
-Stars: 1396
+Stars: 1397
 
-Forks: 272
+Forks: 271
 
 License: Apache License 2.0
 
@@ -15431,9 +15438,9 @@ Repository: [bogdanfinn/tls-client](https://github.com/bogdanfinn/tls-client)
 
 Author: [bogdanfinn](https://github.com/bogdanfinn)
 
-Stars: 1955
+Stars: 1959
 
-Forks: 320
+Forks: 322
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -15501,7 +15508,7 @@ Author: [boombuler](https://github.com/boombuler)
 
 Stars: 1566
 
-Forks: 189
+Forks: 190
 
 License: MIT License
 
@@ -15533,7 +15540,7 @@ Repository: [boyter/scc](https://github.com/boyter/scc)
 
 Author: [boyter](https://github.com/boyter)
 
-Stars: 8896
+Stars: 8910
 
 Forks: 367
 
@@ -15635,9 +15642,9 @@ Repository: [bufbuild/buf](https://github.com/bufbuild/buf)
 
 Author: [bufbuild](https://github.com/bufbuild)
 
-Stars: 11540
+Stars: 11552
 
-Forks: 375
+Forks: 378
 
 License: Apache License 2.0
 
@@ -15652,9 +15659,9 @@ Repository: [bufbuild/protoc-gen-validate](https://github.com/bufbuild/protoc-ge
 
 Author: [bufbuild](https://github.com/bufbuild)
 
-Stars: 4108
+Stars: 4109
 
-Forks: 604
+Forks: 603
 
 License: Apache License 2.0
 
@@ -15669,9 +15676,9 @@ Repository: [bufbuild/protocompile](https://github.com/bufbuild/protocompile)
 
 Author: [bufbuild](https://github.com/bufbuild)
 
-Stars: 348
+Stars: 349
 
-Forks: 42
+Forks: 45
 
 License: Apache License 2.0
 
@@ -15686,7 +15693,7 @@ Repository: [bufbuild/protovalidate-go](https://github.com/bufbuild/protovalidat
 
 Author: [bufbuild](https://github.com/bufbuild)
 
-Stars: 497
+Stars: 498
 
 Forks: 39
 
@@ -15703,9 +15710,9 @@ Repository: [buger/jsonparser](https://github.com/buger/jsonparser)
 
 Author: [buger](https://github.com/buger)
 
-Stars: 5667
+Stars: 5668
 
-Forks: 465
+Forks: 466
 
 License: MIT License
 
@@ -15722,7 +15729,7 @@ Author: [bugsnag](https://github.com/bugsnag)
 
 Stars: 200
 
-Forks: 74
+Forks: 73
 
 License: MIT License
 
@@ -15754,7 +15761,7 @@ Repository: [burrowers/garble](https://github.com/burrowers/garble)
 
 Author: [burrowers](https://github.com/burrowers)
 
-Stars: 5842
+Stars: 5847
 
 Forks: 397
 
@@ -15773,7 +15780,7 @@ Author: [bwplotka](https://github.com/bwplotka)
 
 Stars: 393
 
-Forks: 40
+Forks: 39
 
 License: Apache License 2.0
 
@@ -15790,7 +15797,7 @@ Author: [bxcodec](https://github.com/bxcodec)
 
 Stars: 10194
 
-Forks: 1316
+Forks: 1314
 
 License: MIT License
 
@@ -15805,9 +15812,9 @@ Repository: [bytecodealliance/wasmtime-go](https://github.com/bytecodealliance/w
 
 Author: [bytecodealliance](https://github.com/bytecodealliance)
 
-Stars: 923
+Stars: 924
 
-Forks: 103
+Forks: 102
 
 License: Apache License 2.0
 
@@ -15822,7 +15829,7 @@ Repository: [bytedance/Elkeid](https://github.com/bytedance/Elkeid)
 
 Author: [bytedance](https://github.com/bytedance)
 
-Stars: 2704
+Stars: 2707
 
 Forks: 476
 
@@ -15839,7 +15846,7 @@ Repository: [bytedance/go-tagexpr](https://github.com/bytedance/go-tagexpr)
 
 Author: [bytedance](https://github.com/bytedance)
 
-Stars: 1725
+Stars: 1724
 
 Forks: 139
 
@@ -15875,7 +15882,7 @@ Author: [bytedance](https://github.com/bytedance)
 
 Stars: 910
 
-Forks: 53
+Forks: 54
 
 License: Apache License 2.0
 
@@ -15890,9 +15897,9 @@ Repository: [bytedance/sonic](https://github.com/bytedance/sonic)
 
 Author: [bytedance](https://github.com/bytedance)
 
-Stars: 9662
+Stars: 9665
 
-Forks: 484
+Forks: 485
 
 License: Apache License 2.0
 
@@ -15907,9 +15914,9 @@ Repository: [caddyserver/caddy](https://github.com/caddyserver/caddy)
 
 Author: [caddyserver](https://github.com/caddyserver)
 
-Stars: 79561
+Stars: 79804
 
-Forks: 5342
+Forks: 5366
 
 License: Apache License 2.0
 
@@ -15924,9 +15931,9 @@ Repository: [cadence-workflow/cadence](https://github.com/cadence-workflow/caden
 
 Author: [cadence-workflow](https://github.com/cadence-workflow)
 
-Stars: 9572
+Stars: 9581
 
-Forks: 930
+Forks: 933
 
 License: Apache License 2.0
 
@@ -15941,9 +15948,9 @@ Repository: [canonical/lxd](https://github.com/canonical/lxd)
 
 Author: [canonical](https://github.com/canonical)
 
-Stars: 4855
+Stars: 4862
 
-Forks: 1078
+Forks: 1081
 
 License: GNU Affero General Public License v3.0
 
@@ -15958,7 +15965,7 @@ Repository: [capnproto/go-capnp](https://github.com/capnproto/go-capnp)
 
 Author: [capnproto](https://github.com/capnproto)
 
-Stars: 1415
+Stars: 1418
 
 Forks: 120
 
@@ -15975,9 +15982,9 @@ Repository: [casdoor/casdoor](https://github.com/casdoor/casdoor)
 
 Author: [casdoor](https://github.com/casdoor)
 
-Stars: 14957
+Stars: 14998
 
-Forks: 1934
+Forks: 1940
 
 License: Apache License 2.0
 
@@ -16011,7 +16018,7 @@ Author: [cbergoon](https://github.com/cbergoon)
 
 Stars: 543
 
-Forks: 135
+Forks: 136
 
 License: MIT License
 
@@ -16026,9 +16033,9 @@ Repository: [cbeuw/Cloak](https://github.com/cbeuw/Cloak)
 
 Author: [cbeuw](https://github.com/cbeuw)
 
-Stars: 4120
+Stars: 4116
 
-Forks: 357
+Forks: 364
 
 License: GNU General Public License v3.0
 
@@ -16060,9 +16067,9 @@ Repository: [ccfos/nightingale](https://github.com/ccfos/nightingale)
 
 Author: [ccfos](https://github.com/ccfos)
 
-Stars: 13522
+Stars: 13532
 
-Forks: 1804
+Forks: 1806
 
 License: Apache License 2.0
 
@@ -16111,9 +16118,9 @@ Repository: [cel-expr/cel-go](https://github.com/cel-expr/cel-go)
 
 Author: [cel-expr](https://github.com/cel-expr)
 
-Stars: 3163
+Stars: 3167
 
-Forks: 324
+Forks: 325
 
 License: Apache License 2.0
 
@@ -16128,7 +16135,7 @@ Repository: [cenkalti/rain](https://github.com/cenkalti/rain)
 
 Author: [cenkalti](https://github.com/cenkalti)
 
-Stars: 1149
+Stars: 1150
 
 Forks: 85
 
@@ -16147,7 +16154,7 @@ Author: [centrifugal](https://github.com/centrifugal)
 
 Stars: 1504
 
-Forks: 124
+Forks: 125
 
 License: MIT License
 
@@ -16179,9 +16186,9 @@ Repository: [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo)
 
 Author: [centrifugal](https://github.com/centrifugal)
 
-Stars: 11036
+Stars: 11057
 
-Forks: 759
+Forks: 762
 
 License: Apache License 2.0
 
@@ -16196,9 +16203,9 @@ Repository: [cerbos/cerbos](https://github.com/cerbos/cerbos)
 
 Author: [cerbos](https://github.com/cerbos)
 
-Stars: 4669
+Stars: 4678
 
-Forks: 222
+Forks: 227
 
 License: Apache License 2.0
 
@@ -16213,9 +16220,9 @@ Repository: [cespare/reflex](https://github.com/cespare/reflex)
 
 Author: [cespare](https://github.com/cespare)
 
-Stars: 3552
+Stars: 3551
 
-Forks: 145
+Forks: 144
 
 License: MIT License
 
@@ -16230,9 +16237,9 @@ Repository: [cespare/xxhash](https://github.com/cespare/xxhash)
 
 Author: [cespare](https://github.com/cespare)
 
-Stars: 2151
+Stars: 2153
 
-Forks: 148
+Forks: 152
 
 License: MIT License
 
@@ -16249,7 +16256,7 @@ Author: [cgzirim](https://github.com/cgzirim)
 
 Stars: 5605
 
-Forks: 607
+Forks: 606
 
 License: MIT License
 
@@ -16298,9 +16305,9 @@ Repository: [chaitin/SafeLine](https://github.com/chaitin/SafeLine)
 
 Author: [chaitin](https://github.com/chaitin)
 
-Stars: 23454
+Stars: 23504
 
-Forks: 1631
+Forks: 1639
 
 License: GNU General Public License v3.0
 
@@ -16317,7 +16324,7 @@ Author: [chanify](https://github.com/chanify)
 
 Stars: 1320
 
-Forks: 101
+Forks: 102
 
 License: MIT License
 
@@ -16332,9 +16339,9 @@ Repository: [chaos-mesh/chaos-mesh](https://github.com/chaos-mesh/chaos-mesh)
 
 Author: [chaos-mesh](https://github.com/chaos-mesh)
 
-Stars: 7998
+Stars: 8005
 
-Forks: 1058
+Forks: 1059
 
 License: Apache License 2.0
 
@@ -16349,7 +16356,7 @@ Repository: [charmbracelet/bubbles](https://github.com/charmbracelet/bubbles)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 9078
+Stars: 9085
 
 Forks: 494
 
@@ -16366,9 +16373,9 @@ Repository: [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 45881
+Stars: 45957
 
-Forks: 1888
+Forks: 1852
 
 License: MIT License
 
@@ -16400,9 +16407,9 @@ Repository: [charmbracelet/crush](https://github.com/charmbracelet/crush)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 29208
+Stars: 29257
 
-Forks: 2404
+Forks: 2414
 
 License: Other
 
@@ -16417,9 +16424,9 @@ Repository: [charmbracelet/fantasy](https://github.com/charmbracelet/fantasy)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 1073
+Stars: 1078
 
-Forks: 154
+Forks: 155
 
 License: Apache License 2.0
 
@@ -16434,7 +16441,7 @@ Repository: [charmbracelet/freeze](https://github.com/charmbracelet/freeze)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 4924
+Stars: 4928
 
 Forks: 112
 
@@ -16451,9 +16458,9 @@ Repository: [charmbracelet/glamour](https://github.com/charmbracelet/glamour)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 3765
+Stars: 3769
 
-Forks: 456
+Forks: 484
 
 License: MIT License
 
@@ -16468,9 +16475,9 @@ Repository: [charmbracelet/glow](https://github.com/charmbracelet/glow)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 28196
+Stars: 28280
 
-Forks: 827
+Forks: 833
 
 License: MIT License
 
@@ -16485,9 +16492,9 @@ Repository: [charmbracelet/gum](https://github.com/charmbracelet/gum)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 24684
+Stars: 24743
 
-Forks: 712
+Forks: 774
 
 License: MIT License
 
@@ -16502,9 +16509,9 @@ Repository: [charmbracelet/harmonica](https://github.com/charmbracelet/harmonica
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 1633
+Stars: 1636
 
-Forks: 46
+Forks: 45
 
 License: MIT License
 
@@ -16519,9 +16526,9 @@ Repository: [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 12061
+Stars: 12106
 
-Forks: 545
+Forks: 585
 
 License: MIT License
 
@@ -16536,9 +16543,9 @@ Repository: [charmbracelet/log](https://github.com/charmbracelet/log)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 3433
+Stars: 3431
 
-Forks: 105
+Forks: 106
 
 License: MIT License
 
@@ -16553,9 +16560,9 @@ Repository: [charmbracelet/mods](https://github.com/charmbracelet/mods)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 4522
+Stars: 4521
 
-Forks: 234
+Forks: 235
 
 License: MIT License
 
@@ -16570,7 +16577,7 @@ Repository: [charmbracelet/pop](https://github.com/charmbracelet/pop)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 2935
+Stars: 2936
 
 Forks: 79
 
@@ -16587,9 +16594,9 @@ Repository: [charmbracelet/soft-serve](https://github.com/charmbracelet/soft-ser
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 7268
+Stars: 7267
 
-Forks: 265
+Forks: 268
 
 License: MIT License
 
@@ -16604,9 +16611,9 @@ Repository: [charmbracelet/vhs](https://github.com/charmbracelet/vhs)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 21413
+Stars: 21476
 
-Forks: 496
+Forks: 500
 
 License: MIT License
 
@@ -16621,7 +16628,7 @@ Repository: [charmbracelet/wish](https://github.com/charmbracelet/wish)
 
 Author: [charmbracelet](https://github.com/charmbracelet)
 
-Stars: 5613
+Stars: 5620
 
 Forks: 128
 
@@ -16655,7 +16662,7 @@ Repository: [chasefleming/elem-go](https://github.com/chasefleming/elem-go)
 
 Author: [chasefleming](https://github.com/chasefleming)
 
-Stars: 365
+Stars: 366
 
 Forks: 35
 
@@ -16672,7 +16679,7 @@ Repository: [cheat/cheat](https://github.com/cheat/cheat)
 
 Author: [cheat](https://github.com/cheat)
 
-Stars: 13509
+Stars: 13515
 
 Forks: 850
 
@@ -16706,7 +16713,7 @@ Repository: [chen3feng/stl4go](https://github.com/chen3feng/stl4go)
 
 Author: [chen3feng](https://github.com/chen3feng)
 
-Stars: 343
+Stars: 342
 
 Forks: 53
 
@@ -16740,7 +16747,7 @@ Repository: [chrislusf/gleam](https://github.com/chrislusf/gleam)
 
 Author: [chrislusf](https://github.com/chrislusf)
 
-Stars: 3567
+Stars: 3568
 
 Forks: 291
 
@@ -16774,13 +16781,13 @@ Repository: [chromedp/chromedp](https://github.com/chromedp/chromedp)
 
 Author: [chromedp](https://github.com/chromedp)
 
-Stars: 13382
+Stars: 13391
 
-Forks: 895
+Forks: 894
 
 License: MIT License
 
-A faster, simpler way to drive browsers supporting the Chrome DevTools Protocol.
+Drive Chrome from Go over the Chrome DevTools Protocol: browser automation, web scraping, testing, screenshots and PDFs. No Node, Selenium or WebDriver.
 
 [✅ Return to Go](#go)
 
@@ -16808,9 +16815,9 @@ Repository: [cilium/cilium](https://github.com/cilium/cilium)
 
 Author: [cilium](https://github.com/cilium)
 
-Stars: 25916
+Stars: 25949
 
-Forks: 4258
+Forks: 4267
 
 License: Apache License 2.0
 
@@ -16825,9 +16832,9 @@ Repository: [cilium/ebpf](https://github.com/cilium/ebpf)
 
 Author: [cilium](https://github.com/cilium)
 
-Stars: 8047
+Stars: 8053
 
-Forks: 904
+Forks: 905
 
 License: MIT License
 
@@ -16876,9 +16883,9 @@ Repository: [cli/cli](https://github.com/cli/cli)
 
 Author: [cli](https://github.com/cli)
 
-Stars: 47216
+Stars: 47376
 
-Forks: 9458
+Forks: 9515
 
 License: MIT License
 
@@ -16893,9 +16900,9 @@ Repository: [clidey/whodb](https://github.com/clidey/whodb)
 
 Author: [clidey](https://github.com/clidey)
 
-Stars: 5070
+Stars: 5073
 
-Forks: 243
+Forks: 257
 
 License: Apache License 2.0
 
@@ -16910,9 +16917,9 @@ Repository: [client9/misspell](https://github.com/client9/misspell)
 
 Author: [client9](https://github.com/client9)
 
-Stars: 1404
+Stars: 1403
 
-Forks: 145
+Forks: 143
 
 License: MIT License
 
@@ -16944,7 +16951,7 @@ Repository: [cloudflare/ahocorasick](https://github.com/cloudflare/ahocorasick)
 
 Author: [cloudflare](https://github.com/cloudflare)
 
-Stars: 729
+Stars: 730
 
 Forks: 106
 
@@ -16978,9 +16985,9 @@ Repository: [cloudflare/circl](https://github.com/cloudflare/circl)
 
 Author: [cloudflare](https://github.com/cloudflare)
 
-Stars: 1751
+Stars: 1755
 
-Forks: 240
+Forks: 242
 
 License: Other
 
@@ -16995,9 +17002,9 @@ Repository: [cloudflare/cloudflare-go](https://github.com/cloudflare/cloudflare-
 
 Author: [cloudflare](https://github.com/cloudflare)
 
-Stars: 2126
+Stars: 2128
 
-Forks: 779
+Forks: 781
 
 License: Apache License 2.0
 
@@ -17014,7 +17021,7 @@ Author: [cloudflare](https://github.com/cloudflare)
 
 Stars: 366
 
-Forks: 53
+Forks: 52
 
 License: Apache License 2.0
 
@@ -17029,7 +17036,7 @@ Repository: [cloudflare/go](https://github.com/cloudflare/go)
 
 Author: [cloudflare](https://github.com/cloudflare)
 
-Stars: 370
+Stars: 371
 
 Forks: 64
 
@@ -17048,7 +17055,7 @@ Author: [cloudflare](https://github.com/cloudflare)
 
 Stars: 2438
 
-Forks: 110
+Forks: 111
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -17097,9 +17104,9 @@ Repository: [cloudflare/tableflip](https://github.com/cloudflare/tableflip)
 
 Author: [cloudflare](https://github.com/cloudflare)
 
-Stars: 3225
+Stars: 3226
 
-Forks: 158
+Forks: 159
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -17148,7 +17155,7 @@ Repository: [cloudnative-pg/cloudnative-pg](https://github.com/cloudnative-pg/cl
 
 Author: [cloudnative-pg](https://github.com/cloudnative-pg)
 
-Stars: 9664
+Stars: 9688
 
 Forks: 826
 
@@ -17165,7 +17172,7 @@ Repository: [cloudquery/cloudquery](https://github.com/cloudquery/cloudquery)
 
 Author: [cloudquery](https://github.com/cloudquery)
 
-Stars: 6566
+Stars: 6567
 
 Forks: 566
 
@@ -17201,7 +17208,7 @@ Author: [cloudwego](https://github.com/cloudwego)
 
 Stars: 7413
 
-Forks: 651
+Forks: 653
 
 License: Apache License 2.0
 
@@ -17216,9 +17223,9 @@ Repository: [cloudwego/kitex](https://github.com/cloudwego/kitex)
 
 Author: [cloudwego](https://github.com/cloudwego)
 
-Stars: 8076
+Stars: 8078
 
-Forks: 922
+Forks: 925
 
 License: Apache License 2.0
 
@@ -17235,7 +17242,7 @@ Author: [cloudwego](https://github.com/cloudwego)
 
 Stars: 4618
 
-Forks: 504
+Forks: 501
 
 License: Apache License 2.0
 
@@ -17318,9 +17325,9 @@ Repository: [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach)
 
 Author: [cockroachdb](https://github.com/cockroachdb)
 
-Stars: 32640
+Stars: 32649
 
-Forks: 4173
+Forks: 4178
 
 License: Other
 
@@ -17386,9 +17393,9 @@ Repository: [cockroachdb/pebble](https://github.com/cockroachdb/pebble)
 
 Author: [cockroachdb](https://github.com/cockroachdb)
 
-Stars: 6127
+Stars: 6164
 
-Forks: 611
+Forks: 615
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -17403,7 +17410,7 @@ Repository: [cockroachdb/swiss](https://github.com/cockroachdb/swiss)
 
 Author: [cockroachdb](https://github.com/cockroachdb)
 
-Stars: 479
+Stars: 480
 
 Forks: 21
 
@@ -17420,9 +17427,9 @@ Repository: [codenotary/immudb](https://github.com/codenotary/immudb)
 
 Author: [codenotary](https://github.com/codenotary)
 
-Stars: 9054
+Stars: 9056
 
-Forks: 385
+Forks: 384
 
 License: Other
 
@@ -17437,9 +17444,9 @@ Repository: [coder/coder](https://github.com/coder/coder)
 
 Author: [coder](https://github.com/coder)
 
-Stars: 17478
+Stars: 17521
 
-Forks: 1687
+Forks: 1692
 
 License: GNU Affero General Public License v3.0
 
@@ -17471,7 +17478,7 @@ Repository: [coder/websocket](https://github.com/coder/websocket)
 
 Author: [coder](https://github.com/coder)
 
-Stars: 5591
+Stars: 5599
 
 Forks: 396
 
@@ -17488,7 +17495,7 @@ Repository: [codesenberg/bombardier](https://github.com/codesenberg/bombardier)
 
 Author: [codesenberg](https://github.com/codesenberg)
 
-Stars: 6859
+Stars: 6858
 
 Forks: 332
 
@@ -17522,7 +17529,7 @@ Repository: [cogentcore/core](https://github.com/cogentcore/core)
 
 Author: [cogentcore](https://github.com/cogentcore)
 
-Stars: 2359
+Stars: 2358
 
 Forks: 106
 
@@ -17573,9 +17580,9 @@ Repository: [cometbft/cometbft](https://github.com/cometbft/cometbft)
 
 Author: [cometbft](https://github.com/cometbft)
 
-Stars: 938
+Stars: 941
 
-Forks: 854
+Forks: 855
 
 License: Apache License 2.0
 
@@ -17624,9 +17631,9 @@ Repository: [connectrpc/connect-go](https://github.com/connectrpc/connect-go)
 
 Author: [connectrpc](https://github.com/connectrpc)
 
-Stars: 4161
+Stars: 4168
 
-Forks: 167
+Forks: 169
 
 License: Apache License 2.0
 
@@ -17658,9 +17665,9 @@ Repository: [coredns/coredns](https://github.com/coredns/coredns)
 
 Author: [coredns](https://github.com/coredns)
 
-Stars: 14455
+Stars: 14473
 
-Forks: 2575
+Forks: 2579
 
 License: Apache License 2.0
 
@@ -17675,7 +17682,7 @@ Repository: [cornelk/hashmap](https://github.com/cornelk/hashmap)
 
 Author: [cornelk](https://github.com/cornelk)
 
-Stars: 1877
+Stars: 1876
 
 Forks: 123
 
@@ -17692,9 +17699,9 @@ Repository: [cosmos/cosmos-sdk](https://github.com/cosmos/cosmos-sdk)
 
 Author: [cosmos](https://github.com/cosmos)
 
-Stars: 7095
+Stars: 7096
 
-Forks: 4238
+Forks: 4241
 
 License: Apache License 2.0
 
@@ -17760,9 +17767,9 @@ Repository: [creack/pty](https://github.com/creack/pty)
 
 Author: [creack](https://github.com/creack)
 
-Stars: 2125
+Stars: 2126
 
-Forks: 267
+Forks: 266
 
 License: MIT License
 
@@ -17777,7 +17784,7 @@ Repository: [create-go-app/cli](https://github.com/create-go-app/cli)
 
 Author: [create-go-app](https://github.com/create-go-app)
 
-Stars: 2774
+Stars: 2773
 
 Forks: 263
 
@@ -17796,7 +17803,7 @@ Author: [cretz](https://github.com/cretz)
 
 Stars: 826
 
-Forks: 75
+Forks: 76
 
 License: MIT License
 
@@ -17847,7 +17854,7 @@ Author: [cri-o](https://github.com/cri-o)
 
 Stars: 5694
 
-Forks: 1232
+Forks: 1231
 
 License: Apache License 2.0
 
@@ -17864,7 +17871,7 @@ Author: [cristalhq](https://github.com/cristalhq)
 
 Stars: 184
 
-Forks: 10
+Forks: 9
 
 License: MIT License
 
@@ -17896,9 +17903,9 @@ Repository: [crossplane/crossplane](https://github.com/crossplane/crossplane)
 
 Author: [crossplane](https://github.com/crossplane)
 
-Stars: 12268
+Stars: 12287
 
-Forks: 1306
+Forks: 1309
 
 License: Apache License 2.0
 
@@ -17913,9 +17920,9 @@ Repository: [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec)
 
 Author: [crowdsecurity](https://github.com/crowdsecurity)
 
-Stars: 15801
+Stars: 15878
 
-Forks: 782
+Forks: 788
 
 License: MIT License
 
@@ -17947,7 +17954,7 @@ Repository: [cue-lang/cue](https://github.com/cue-lang/cue)
 
 Author: [cue-lang](https://github.com/cue-lang)
 
-Stars: 6345
+Stars: 6346
 
 Forks: 379
 
@@ -17981,9 +17988,9 @@ Repository: [cunnie/sslip.io](https://github.com/cunnie/sslip.io)
 
 Author: [cunnie](https://github.com/cunnie)
 
-Stars: 1241
+Stars: 1252
 
-Forks: 106
+Forks: 107
 
 License: Apache License 2.0
 
@@ -18032,7 +18039,7 @@ Repository: [cvilsmeier/sqinn-go](https://github.com/cvilsmeier/sqinn-go)
 
 Author: [cvilsmeier](https://github.com/cvilsmeier)
 
-Stars: 548
+Stars: 549
 
 Forks: 17
 
@@ -18049,9 +18056,9 @@ Repository: [d2lang/d2](https://github.com/d2lang/d2)
 
 Author: [d2lang](https://github.com/d2lang)
 
-Stars: 25917
+Stars: 26004
 
-Forks: 789
+Forks: 796
 
 License: Mozilla Public License 2.0
 
@@ -18083,7 +18090,7 @@ Repository: [d4l3k/go-pry](https://github.com/d4l3k/go-pry)
 
 Author: [d4l3k](https://github.com/d4l3k)
 
-Stars: 3001
+Stars: 3000
 
 Forks: 66
 
@@ -18185,9 +18192,9 @@ Repository: [dagucloud/dagu](https://github.com/dagucloud/dagu)
 
 Author: [dagucloud](https://github.com/dagucloud)
 
-Stars: 4685
+Stars: 4729
 
-Forks: 418
+Forks: 431
 
 License: GNU General Public License v3.0
 
@@ -18219,7 +18226,7 @@ Repository: [danderson/natlab](https://github.com/danderson/natlab)
 
 Author: [danderson](https://github.com/danderson)
 
-Stars: 85
+Stars: 86
 
 Forks: 5
 
@@ -18236,9 +18243,9 @@ Repository: [danielgtaylor/huma](https://github.com/danielgtaylor/huma)
 
 Author: [danielgtaylor](https://github.com/danielgtaylor)
 
-Stars: 4564
+Stars: 4573
 
-Forks: 303
+Forks: 307
 
 License: MIT License
 
@@ -18253,9 +18260,9 @@ Repository: [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric)
 
 Author: [danielmiessler](https://github.com/danielmiessler)
 
-Stars: 44772
+Stars: 44818
 
-Forks: 4374
+Forks: 4379
 
 License: MIT License
 
@@ -18287,7 +18294,7 @@ Repository: [danvergara/morphos](https://github.com/danvergara/morphos)
 
 Author: [danvergara](https://github.com/danvergara)
 
-Stars: 1289
+Stars: 1288
 
 Forks: 52
 
@@ -18304,9 +18311,9 @@ Repository: [dapr/dapr](https://github.com/dapr/dapr)
 
 Author: [dapr](https://github.com/dapr)
 
-Stars: 26221
+Stars: 26231
 
-Forks: 2189
+Forks: 2193
 
 License: Apache License 2.0
 
@@ -18355,7 +18362,7 @@ Repository: [ddddddO/gtree](https://github.com/ddddddO/gtree)
 
 Author: [ddddddO](https://github.com/ddddddO)
 
-Stars: 365
+Stars: 366
 
 Forks: 12
 
@@ -18440,7 +18447,7 @@ Repository: [deepnoodle-ai/risor](https://github.com/deepnoodle-ai/risor)
 
 Author: [deepnoodle-ai](https://github.com/deepnoodle-ai)
 
-Stars: 920
+Stars: 919
 
 Forks: 42
 
@@ -18491,7 +18498,7 @@ Repository: [destel/rill](https://github.com/destel/rill)
 
 Author: [destel](https://github.com/destel)
 
-Stars: 1897
+Stars: 1896
 
 Forks: 32
 
@@ -18525,9 +18532,9 @@ Repository: [df-mc/dragonfly](https://github.com/df-mc/dragonfly)
 
 Author: [df-mc](https://github.com/df-mc)
 
-Stars: 861
+Stars: 863
 
-Forks: 223
+Forks: 225
 
 License: MIT License
 
@@ -18559,9 +18566,9 @@ Repository: [dgraph-io/badger](https://github.com/dgraph-io/badger)
 
 Author: [dgraph-io](https://github.com/dgraph-io)
 
-Stars: 15836
+Stars: 15880
 
-Forks: 1350
+Forks: 1352
 
 License: Apache License 2.0
 
@@ -18576,9 +18583,9 @@ Repository: [dgraph-io/dgraph](https://github.com/dgraph-io/dgraph)
 
 Author: [dgraph-io](https://github.com/dgraph-io)
 
-Stars: 21841
+Stars: 21847
 
-Forks: 1614
+Forks: 1615
 
 License: Apache License 2.0
 
@@ -18593,7 +18600,7 @@ Repository: [dgraph-io/ristretto](https://github.com/dgraph-io/ristretto)
 
 Author: [dgraph-io](https://github.com/dgraph-io)
 
-Stars: 7015
+Stars: 7017
 
 Forks: 470
 
@@ -18612,7 +18619,7 @@ Author: [dgraph-io](https://github.com/dgraph-io)
 
 Stars: 277
 
-Forks: 47
+Forks: 48
 
 License: Apache License 2.0
 
@@ -18627,7 +18634,7 @@ Repository: [dgrr/http2](https://github.com/dgrr/http2)
 
 Author: [dgrr](https://github.com/dgrr)
 
-Stars: 243
+Stars: 244
 
 Forks: 46
 
@@ -19069,9 +19076,9 @@ Repository: [distribution/distribution](https://github.com/distribution/distribu
 
 Author: [distribution](https://github.com/distribution)
 
-Stars: 10708
+Stars: 10714
 
-Forks: 2824
+Forks: 2827
 
 License: Apache License 2.0
 
@@ -19120,7 +19127,7 @@ Repository: [dkron-io/dkron](https://github.com/dkron-io/dkron)
 
 Author: [dkron-io](https://github.com/dkron-io)
 
-Stars: 4743
+Stars: 4742
 
 Forks: 419
 
@@ -19137,9 +19144,9 @@ Repository: [dlclark/regexp2](https://github.com/dlclark/regexp2)
 
 Author: [dlclark](https://github.com/dlclark)
 
-Stars: 1204
+Stars: 1203
 
-Forks: 115
+Forks: 117
 
 License: MIT License
 
@@ -19154,7 +19161,7 @@ Repository: [dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash)
 
 Author: [dlvhdr](https://github.com/dlvhdr)
 
-Stars: 12774
+Stars: 12789
 
 Forks: 474
 
@@ -19171,9 +19178,9 @@ Repository: [dolthub/dolt](https://github.com/dolthub/dolt)
 
 Author: [dolthub](https://github.com/dolthub)
 
-Stars: 24986
+Stars: 25025
 
-Forks: 926
+Forks: 931
 
 License: Apache License 2.0
 
@@ -19188,9 +19195,9 @@ Repository: [dolthub/go-mysql-server](https://github.com/dolthub/go-mysql-server
 
 Author: [dolthub](https://github.com/dolthub)
 
-Stars: 2664
+Stars: 2663
 
-Forks: 308
+Forks: 312
 
 License: Apache License 2.0
 
@@ -19205,9 +19212,9 @@ Repository: [dolthub/swiss](https://github.com/dolthub/swiss)
 
 Author: [dolthub](https://github.com/dolthub)
 
-Stars: 820
+Stars: 821
 
-Forks: 43
+Forks: 44
 
 License: Apache License 2.0
 
@@ -19239,9 +19246,9 @@ Repository: [dominikh/go-tools](https://github.com/dominikh/go-tools)
 
 Author: [dominikh](https://github.com/dominikh)
 
-Stars: 6942
+Stars: 6944
 
-Forks: 435
+Forks: 436
 
 License: MIT License
 
@@ -19273,9 +19280,9 @@ Repository: [dop251/goja](https://github.com/dop251/goja)
 
 Author: [dop251](https://github.com/dop251)
 
-Stars: 7207
+Stars: 7212
 
-Forks: 520
+Forks: 525
 
 License: MIT License
 
@@ -19290,7 +19297,7 @@ Repository: [dosco/deeporg](https://github.com/dosco/deeporg)
 
 Author: [dosco](https://github.com/dosco)
 
-Stars: 3238
+Stars: 3253
 
 Forks: 207
 
@@ -19324,7 +19331,7 @@ Repository: [drand/tlock](https://github.com/drand/tlock)
 
 Author: [drand](https://github.com/drand)
 
-Stars: 697
+Stars: 701
 
 Forks: 35
 
@@ -19409,9 +19416,9 @@ Repository: [dstotijn/hetty](https://github.com/dstotijn/hetty)
 
 Author: [dstotijn](https://github.com/dstotijn)
 
-Stars: 12562
+Stars: 12557
 
-Forks: 823
+Forks: 824
 
 License: MIT License
 
@@ -19426,9 +19433,9 @@ Repository: [dtm-labs/dtm](https://github.com/dtm-labs/dtm)
 
 Author: [dtm-labs](https://github.com/dtm-labs)
 
-Stars: 10934
+Stars: 10933
 
-Forks: 997
+Forks: 996
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -19443,7 +19450,7 @@ Repository: [duke-git/lancet](https://github.com/duke-git/lancet)
 
 Author: [duke-git](https://github.com/duke-git)
 
-Stars: 5303
+Stars: 5301
 
 Forks: 527
 
@@ -19511,9 +19518,9 @@ Repository: [dutchcoders/transfer.sh](https://github.com/dutchcoders/transfer.sh
 
 Author: [dutchcoders](https://github.com/dutchcoders)
 
-Stars: 15908
+Stars: 15911
 
-Forks: 1581
+Forks: 1579
 
 License: MIT License
 
@@ -19579,7 +19586,7 @@ Repository: [earthly/earthly](https://github.com/earthly/earthly)
 
 Author: [earthly](https://github.com/earthly)
 
-Stars: 12054
+Stars: 12053
 
 Forks: 467
 
@@ -19630,7 +19637,7 @@ Repository: [ebitengine/oto](https://github.com/ebitengine/oto)
 
 Author: [ebitengine](https://github.com/ebitengine)
 
-Stars: 1985
+Stars: 1989
 
 Forks: 173
 
@@ -19766,7 +19773,7 @@ Repository: [efficient/gobin-codegen](https://github.com/efficient/gobin-codegen
 
 Author: [efficient](https://github.com/efficient)
 
-Stars: 16
+Stars: 17
 
 Forks: 4
 
@@ -19800,7 +19807,7 @@ Repository: [egonelbre/gophers](https://github.com/egonelbre/gophers)
 
 Author: [egonelbre](https://github.com/egonelbre)
 
-Stars: 3851
+Stars: 3852
 
 Forks: 182
 
@@ -19868,7 +19875,7 @@ Repository: [eliben/raft](https://github.com/eliben/raft)
 
 Author: [eliben](https://github.com/eliben)
 
-Stars: 1438
+Stars: 1440
 
 Forks: 203
 
@@ -19885,7 +19892,7 @@ Repository: [elliotchance/c2go](https://github.com/elliotchance/c2go)
 
 Author: [elliotchance](https://github.com/elliotchance)
 
-Stars: 2190
+Stars: 2191
 
 Forks: 162
 
@@ -19902,7 +19909,7 @@ Repository: [elliotchance/pie](https://github.com/elliotchance/pie)
 
 Author: [elliotchance](https://github.com/elliotchance)
 
-Stars: 2032
+Stars: 2031
 
 Forks: 96
 
@@ -19919,7 +19926,7 @@ Repository: [embeddedgo/go](https://github.com/embeddedgo/go)
 
 Author: [embeddedgo](https://github.com/embeddedgo)
 
-Stars: 113
+Stars: 115
 
 Forks: 6
 
@@ -19953,7 +19960,7 @@ Repository: [emirpasic/gods](https://github.com/emirpasic/gods)
 
 Author: [emirpasic](https://github.com/emirpasic)
 
-Stars: 17452
+Stars: 17450
 
 Forks: 1814
 
@@ -19972,7 +19979,7 @@ Author: [emitter-io](https://github.com/emitter-io)
 
 Stars: 4010
 
-Forks: 360
+Forks: 359
 
 License: GNU Affero General Public License v3.0
 
@@ -20023,7 +20030,7 @@ Author: [eranyanay](https://github.com/eranyanay)
 
 Stars: 5987
 
-Forks: 633
+Forks: 631
 
 License: GNU Affero General Public License v3.0
 
@@ -20057,7 +20064,7 @@ Author: [ergochat](https://github.com/ergochat)
 
 Stars: 3372
 
-Forks: 251
+Forks: 252
 
 License: MIT License
 
@@ -20106,9 +20113,9 @@ Repository: [erigontech/erigon](https://github.com/erigontech/erigon)
 
 Author: [erigontech](https://github.com/erigontech)
 
-Stars: 3622
+Stars: 3626
 
-Forks: 1588
+Forks: 1599
 
 License: GNU Lesser General Public License v3.0
 
@@ -20225,7 +20232,7 @@ Repository: [esm-dev/esm.sh](https://github.com/esm-dev/esm.sh)
 
 Author: [esm-dev](https://github.com/esm-dev)
 
-Stars: 4201
+Stars: 4202
 
 Forks: 210
 
@@ -20242,9 +20249,9 @@ Repository: [etcd-io/bbolt](https://github.com/etcd-io/bbolt)
 
 Author: [etcd-io](https://github.com/etcd-io)
 
-Stars: 9864
+Stars: 9903
 
-Forks: 790
+Forks: 797
 
 License: MIT License
 
@@ -20259,9 +20266,9 @@ Repository: [etcd-io/etcd](https://github.com/etcd-io/etcd)
 
 Author: [etcd-io](https://github.com/etcd-io)
 
-Stars: 52654
+Stars: 52688
 
-Forks: 10632
+Forks: 10642
 
 License: Apache License 2.0
 
@@ -20327,9 +20334,9 @@ Repository: [evanw/esbuild](https://github.com/evanw/esbuild)
 
 Author: [evanw](https://github.com/evanw)
 
-Stars: 40183
+Stars: 40223
 
-Forks: 1500
+Forks: 1545
 
 License: MIT License
 
@@ -20344,9 +20351,9 @@ Repository: [evcc-io/evcc](https://github.com/evcc-io/evcc)
 
 Author: [evcc-io](https://github.com/evcc-io)
 
-Stars: 7659
+Stars: 7676
 
-Forks: 1657
+Forks: 1662
 
 License: MIT License
 
@@ -20361,9 +20368,9 @@ Repository: [evrone/go-clean-template](https://github.com/evrone/go-clean-templa
 
 Author: [evrone](https://github.com/evrone)
 
-Stars: 7727
+Stars: 7729
 
-Forks: 672
+Forks: 669
 
 License: MIT License
 
@@ -20378,9 +20385,9 @@ Repository: [expr-lang/expr](https://github.com/expr-lang/expr)
 
 Author: [expr-lang](https://github.com/expr-lang)
 
-Stars: 8070
+Stars: 8090
 
-Forks: 544
+Forks: 548
 
 License: MIT License
 
@@ -20431,7 +20438,7 @@ Author: [facebookincubator](https://github.com/facebookincubator)
 
 Stars: 219
 
-Forks: 23
+Forks: 24
 
 License: Apache License 2.0
 
@@ -20463,9 +20470,9 @@ Repository: [failsafe-go/failsafe-go](https://github.com/failsafe-go/failsafe-go
 
 Author: [failsafe-go](https://github.com/failsafe-go)
 
-Stars: 2265
+Stars: 2268
 
-Forks: 53
+Forks: 52
 
 License: MIT License
 
@@ -20514,7 +20521,7 @@ Repository: [fastschema/fastschema](https://github.com/fastschema/fastschema)
 
 Author: [fastschema](https://github.com/fastschema)
 
-Stars: 574
+Stars: 575
 
 Forks: 57
 
@@ -20531,9 +20538,9 @@ Repository: [fatedier/frp](https://github.com/fatedier/frp)
 
 Author: [fatedier](https://github.com/fatedier)
 
-Stars: 110807
+Stars: 110917
 
-Forks: 15330
+Forks: 15341
 
 License: Apache License 2.0
 
@@ -20548,9 +20555,9 @@ Repository: [fatih/color](https://github.com/fatih/color)
 
 Author: [fatih](https://github.com/fatih)
 
-Stars: 8013
+Stars: 8015
 
-Forks: 650
+Forks: 649
 
 License: MIT License
 
@@ -20565,7 +20572,7 @@ Repository: [felangga/chiko](https://github.com/felangga/chiko)
 
 Author: [felangga](https://github.com/felangga)
 
-Stars: 358
+Stars: 359
 
 Forks: 9
 
@@ -20582,9 +20589,9 @@ Repository: [felixge/fgprof](https://github.com/felixge/fgprof)
 
 Author: [felixge](https://github.com/felixge)
 
-Stars: 3118
+Stars: 3117
 
-Forks: 100
+Forks: 101
 
 License: MIT License
 
@@ -20650,7 +20657,7 @@ Repository: [felixge/httpsnoop](https://github.com/felixge/httpsnoop)
 
 Author: [felixge](https://github.com/felixge)
 
-Stars: 1179
+Stars: 1180
 
 Forks: 53
 
@@ -20701,7 +20708,7 @@ Repository: [fergusstrange/embedded-postgres](https://github.com/fergusstrange/e
 
 Author: [fergusstrange](https://github.com/fergusstrange)
 
-Stars: 1259
+Stars: 1262
 
 Forks: 106
 
@@ -20718,9 +20725,9 @@ Repository: [ffuf/ffuf](https://github.com/ffuf/ffuf)
 
 Author: [ffuf](https://github.com/ffuf)
 
-Stars: 17119
+Stars: 17144
 
-Forks: 1642
+Forks: 1647
 
 License: MIT License
 
@@ -20735,9 +20742,9 @@ Repository: [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser
 
 Author: [filebrowser](https://github.com/filebrowser)
 
-Stars: 35831
+Stars: 35819
 
-Forks: 4211
+Forks: 4214
 
 License: Apache License 2.0
 
@@ -20803,9 +20810,9 @@ Repository: [flannel-io/flannel](https://github.com/flannel-io/flannel)
 
 Author: [flannel-io](https://github.com/flannel-io)
 
-Stars: 9569
+Stars: 9571
 
-Forks: 2875
+Forks: 2873
 
 License: Apache License 2.0
 
@@ -20837,9 +20844,9 @@ Repository: [flipt-io/flipt](https://github.com/flipt-io/flipt)
 
 Author: [flipt-io](https://github.com/flipt-io)
 
-Stars: 4953
+Stars: 4955
 
-Forks: 323
+Forks: 325
 
 License: Other
 
@@ -20856,7 +20863,7 @@ Author: [flosch](https://github.com/flosch)
 
 Stars: 3085
 
-Forks: 293
+Forks: 306
 
 License: MIT License
 
@@ -20871,7 +20878,7 @@ Repository: [fluffle/goirc](https://github.com/fluffle/goirc)
 
 Author: [fluffle](https://github.com/fluffle)
 
-Stars: 516
+Stars: 517
 
 Forks: 74
 
@@ -20888,9 +20895,9 @@ Repository: [fluxcd/flux2](https://github.com/fluxcd/flux2)
 
 Author: [fluxcd](https://github.com/fluxcd)
 
-Stars: 8541
+Stars: 8568
 
-Forks: 828
+Forks: 833
 
 License: Apache License 2.0
 
@@ -20958,7 +20965,7 @@ Author: [fogleman](https://github.com/fogleman)
 
 Stars: 4803
 
-Forks: 389
+Forks: 388
 
 License: MIT License
 
@@ -20990,9 +20997,9 @@ Repository: [fortio/fortio](https://github.com/fortio/fortio)
 
 Author: [fortio](https://github.com/fortio)
 
-Stars: 3740
+Stars: 3739
 
-Forks: 285
+Forks: 300
 
 License: Apache License 2.0
 
@@ -21024,7 +21031,7 @@ Repository: [foxcpp/maddy](https://github.com/foxcpp/maddy)
 
 Author: [foxcpp](https://github.com/foxcpp)
 
-Stars: 6141
+Stars: 6146
 
 Forks: 346
 
@@ -21041,7 +21048,7 @@ Repository: [frain-dev/convoy](https://github.com/frain-dev/convoy)
 
 Author: [frain-dev](https://github.com/frain-dev)
 
-Stars: 2893
+Stars: 2894
 
 Forks: 190
 
@@ -21058,7 +21065,7 @@ Repository: [francoismichel/ssh3](https://github.com/francoismichel/ssh3)
 
 Author: [francoismichel](https://github.com/francoismichel)
 
-Stars: 5011
+Stars: 5012
 
 Forks: 121
 
@@ -21075,7 +21082,7 @@ Repository: [frankban/quicktest](https://github.com/frankban/quicktest)
 
 Author: [frankban](https://github.com/frankban)
 
-Stars: 526
+Stars: 525
 
 Forks: 29
 
@@ -21094,7 +21101,7 @@ Author: [fsnotify](https://github.com/fsnotify)
 
 Stars: 10814
 
-Forks: 1009
+Forks: 1010
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -21109,9 +21116,9 @@ Repository: [fullstorydev/grpcurl](https://github.com/fullstorydev/grpcurl)
 
 Author: [fullstorydev](https://github.com/fullstorydev)
 
-Stars: 12891
+Stars: 12894
 
-Forks: 587
+Forks: 588
 
 License: MIT License
 
@@ -21143,7 +21150,7 @@ Repository: [fxamacker/cbor](https://github.com/fxamacker/cbor)
 
 Author: [fxamacker](https://github.com/fxamacker)
 
-Stars: 1108
+Stars: 1112
 
 Forks: 92
 
@@ -21177,7 +21184,7 @@ Repository: [g3n/engine](https://github.com/g3n/engine)
 
 Author: [g3n](https://github.com/g3n)
 
-Stars: 3132
+Stars: 3136
 
 Forks: 312
 
@@ -21196,7 +21203,7 @@ Author: [gabriel-vasile](https://github.com/gabriel-vasile)
 
 Stars: 2031
 
-Forks: 214
+Forks: 216
 
 License: MIT License
 
@@ -21398,7 +21405,7 @@ Repository: [geohot/minikeyvalue](https://github.com/geohot/minikeyvalue)
 
 Author: [geohot](https://github.com/geohot)
 
-Stars: 3156
+Stars: 3159
 
 Forks: 265
 
@@ -21432,7 +21439,7 @@ Repository: [getanteon/anteon](https://github.com/getanteon/anteon)
 
 Author: [getanteon](https://github.com/getanteon)
 
-Stars: 8512
+Stars: 8510
 
 Forks: 380
 
@@ -21449,7 +21456,7 @@ Repository: [getanteon/go-faker](https://github.com/getanteon/go-faker)
 
 Author: [getanteon](https://github.com/getanteon)
 
-Stars: 177
+Stars: 176
 
 Forks: 5
 
@@ -21483,9 +21490,9 @@ Repository: [getkin/kin-openapi](https://github.com/getkin/kin-openapi)
 
 Author: [getkin](https://github.com/getkin)
 
-Stars: 3325
+Stars: 3328
 
-Forks: 558
+Forks: 560
 
 License: MIT License
 
@@ -21500,9 +21507,9 @@ Repository: [getporter/porter](https://github.com/getporter/porter)
 
 Author: [getporter](https://github.com/getporter)
 
-Stars: 1433
+Stars: 1434
 
-Forks: 228
+Forks: 231
 
 License: Apache License 2.0
 
@@ -21517,7 +21524,7 @@ Repository: [geziyor/geziyor](https://github.com/geziyor/geziyor)
 
 Author: [geziyor](https://github.com/geziyor)
 
-Stars: 2782
+Stars: 2785
 
 Forks: 154
 
@@ -21534,7 +21541,7 @@ Repository: [gfire-sigs/gvx](https://github.com/gfire-sigs/gvx)
 
 Author: [gfire-sigs](https://github.com/gfire-sigs)
 
-Stars: 25
+Stars: 26
 
 Forks: 10
 
@@ -21558,6 +21565,23 @@ Forks: 0
 License: MIT License
 
 Super Duper Overlay Network Engine
+
+[✅ Return to Go](#go)
+
+<a name="repo-movdesvfz77dqs237pqfupxx"></a>
+## gfire-sigs/supervsr
+
+Repository: [gfire-sigs/supervsr](https://github.com/gfire-sigs/supervsr)
+
+Author: [gfire-sigs](https://github.com/gfire-sigs)
+
+Stars: 2
+
+Forks: 0
+
+License: MIT License
+
+
 
 [✅ Return to Go](#go)
 
@@ -21585,9 +21609,9 @@ Repository: [ghostunnel/ghostunnel](https://github.com/ghostunnel/ghostunnel)
 
 Author: [ghostunnel](https://github.com/ghostunnel)
 
-Stars: 2332
+Stars: 2335
 
-Forks: 299
+Forks: 298
 
 License: Apache License 2.0
 
@@ -21602,9 +21626,9 @@ Repository: [git-bug/git-bug](https://github.com/git-bug/git-bug)
 
 Author: [git-bug](https://github.com/git-bug)
 
-Stars: 10889
+Stars: 10894
 
-Forks: 350
+Forks: 351
 
 License: GNU General Public License v3.0
 
@@ -21619,9 +21643,9 @@ Repository: [git-lfs/git-lfs](https://github.com/git-lfs/git-lfs)
 
 Author: [git-lfs](https://github.com/git-lfs)
 
-Stars: 14625
+Stars: 14635
 
-Forks: 2292
+Forks: 2290
 
 License: Other
 
@@ -21636,9 +21660,9 @@ Repository: [github/gh-ost](https://github.com/github/gh-ost)
 
 Author: [github](https://github.com/github)
 
-Stars: 13659
+Stars: 13663
 
-Forks: 1432
+Forks: 1434
 
 License: MIT License
 
@@ -21670,9 +21694,9 @@ Repository: [gizak/termui](https://github.com/gizak/termui)
 
 Author: [gizak](https://github.com/gizak)
 
-Stars: 13590
+Stars: 13591
 
-Forks: 817
+Forks: 816
 
 License: MIT License
 
@@ -21704,7 +21728,7 @@ Repository: [gjbae1212/hit-counter](https://github.com/gjbae1212/hit-counter)
 
 Author: [gjbae1212](https://github.com/gjbae1212)
 
-Stars: 1132
+Stars: 1131
 
 Forks: 103
 
@@ -21721,9 +21745,9 @@ Repository: [glanceapp/glance](https://github.com/glanceapp/glance)
 
 Author: [glanceapp](https://github.com/glanceapp)
 
-Stars: 38379
+Stars: 38444
 
-Forks: 1537
+Forks: 1538
 
 License: GNU Affero General Public License v3.0
 
@@ -21789,7 +21813,7 @@ Repository: [glycerine/offheap](https://github.com/glycerine/offheap)
 
 Author: [glycerine](https://github.com/glycerine)
 
-Stars: 389
+Stars: 390
 
 Forks: 35
 
@@ -21806,7 +21830,7 @@ Repository: [glycerine/rbuf](https://github.com/glycerine/rbuf)
 
 Author: [glycerine](https://github.com/glycerine)
 
-Stars: 189
+Stars: 190
 
 Forks: 24
 
@@ -21823,7 +21847,7 @@ Repository: [glycerine/zebrapack](https://github.com/glycerine/zebrapack)
 
 Author: [glycerine](https://github.com/glycerine)
 
-Stars: 171
+Stars: 172
 
 Forks: 8
 
@@ -21840,7 +21864,7 @@ Repository: [glycerine/zygomys](https://github.com/glycerine/zygomys)
 
 Author: [glycerine](https://github.com/glycerine)
 
-Stars: 1794
+Stars: 1796
 
 Forks: 84
 
@@ -21874,9 +21898,9 @@ Repository: [gnolang/gno](https://github.com/gnolang/gno)
 
 Author: [gnolang](https://github.com/gnolang)
 
-Stars: 1091
+Stars: 1095
 
-Forks: 469
+Forks: 471
 
 License: Other
 
@@ -21942,9 +21966,9 @@ Repository: [go-chi/chi](https://github.com/go-chi/chi)
 
 Author: [go-chi](https://github.com/go-chi)
 
-Stars: 23170
+Stars: 23221
 
-Forks: 1669
+Forks: 1667
 
 License: MIT License
 
@@ -21959,9 +21983,9 @@ Repository: [go-critic/go-critic](https://github.com/go-critic/go-critic)
 
 Author: [go-critic](https://github.com/go-critic)
 
-Stars: 2083
+Stars: 2082
 
-Forks: 146
+Forks: 147
 
 License: MIT License
 
@@ -21976,7 +22000,7 @@ Repository: [go-delve/delve](https://github.com/go-delve/delve)
 
 Author: [go-delve](https://github.com/go-delve)
 
-Stars: 24992
+Stars: 24991
 
 Forks: 2216
 
@@ -21993,7 +22017,7 @@ Repository: [go-dev-frame/sponge](https://github.com/go-dev-frame/sponge)
 
 Author: [go-dev-frame](https://github.com/go-dev-frame)
 
-Stars: 2864
+Stars: 2865
 
 Forks: 271
 
@@ -22044,7 +22068,7 @@ Repository: [go-echarts/go-echarts](https://github.com/go-echarts/go-echarts)
 
 Author: [go-echarts](https://github.com/go-echarts)
 
-Stars: 7658
+Stars: 7660
 
 Forks: 593
 
@@ -22061,9 +22085,9 @@ Repository: [go-flutter-desktop/go-flutter](https://github.com/go-flutter-deskto
 
 Author: [go-flutter-desktop](https://github.com/go-flutter-desktop)
 
-Stars: 5931
+Stars: 5929
 
-Forks: 277
+Forks: 275
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -22095,9 +22119,9 @@ Repository: [go-git/go-git](https://github.com/go-git/go-git)
 
 Author: [go-git](https://github.com/go-git)
 
-Stars: 7864
+Stars: 7868
 
-Forks: 1091
+Forks: 1103
 
 License: Apache License 2.0
 
@@ -22112,9 +22136,9 @@ Repository: [go-gitea/gitea](https://github.com/go-gitea/gitea)
 
 Author: [go-gitea](https://github.com/go-gitea)
 
-Stars: 59265
+Stars: 59395
 
-Forks: 7430
+Forks: 7460
 
 License: MIT License
 
@@ -22231,7 +22255,7 @@ Repository: [go-jet/jet](https://github.com/go-jet/jet)
 
 Author: [go-jet](https://github.com/go-jet)
 
-Stars: 3837
+Stars: 3842
 
 Forks: 198
 
@@ -22248,9 +22272,9 @@ Repository: [go-jose/go-jose](https://github.com/go-jose/go-jose)
 
 Author: [go-jose](https://github.com/go-jose)
 
-Stars: 551
+Stars: 553
 
-Forks: 163
+Forks: 164
 
 License: Apache License 2.0
 
@@ -22284,7 +22308,7 @@ Author: [go-kit](https://github.com/go-kit)
 
 Stars: 27400
 
-Forks: 2434
+Forks: 2431
 
 License: MIT License
 
@@ -22316,9 +22340,9 @@ Repository: [go-kratos/kratos](https://github.com/go-kratos/kratos)
 
 Author: [go-kratos](https://github.com/go-kratos)
 
-Stars: 26048
+Stars: 26050
 
-Forks: 4174
+Forks: 4172
 
 License: MIT License
 
@@ -22384,9 +22408,9 @@ Repository: [go-ole/go-ole](https://github.com/go-ole/go-ole)
 
 Author: [go-ole](https://github.com/go-ole)
 
-Stars: 1327
+Stars: 1328
 
-Forks: 214
+Forks: 215
 
 License: MIT License
 
@@ -22403,7 +22427,7 @@ Author: [go-pdf](https://github.com/go-pdf)
 
 Stars: 640
 
-Forks: 59
+Forks: 58
 
 License: MIT License
 
@@ -22452,9 +22476,9 @@ Repository: [go-pg/pg](https://github.com/go-pg/pg)
 
 Author: [go-pg](https://github.com/go-pg)
 
-Stars: 5779
+Stars: 5778
 
-Forks: 414
+Forks: 413
 
 License: BSD 2-Clause "Simplified" License
 
@@ -22503,9 +22527,9 @@ Repository: [go-playground/form](https://github.com/go-playground/form)
 
 Author: [go-playground](https://github.com/go-playground)
 
-Stars: 937
+Stars: 939
 
-Forks: 55
+Forks: 57
 
 License: MIT License
 
@@ -22520,9 +22544,9 @@ Repository: [go-playground/validator](https://github.com/go-playground/validator
 
 Author: [go-playground](https://github.com/go-playground)
 
-Stars: 20251
+Stars: 20245
 
-Forks: 1486
+Forks: 1488
 
 License: MIT License
 
@@ -22537,7 +22561,7 @@ Repository: [go-python/gopy](https://github.com/go-python/gopy)
 
 Author: [go-python](https://github.com/go-python)
 
-Stars: 2340
+Stars: 2341
 
 Forks: 138
 
@@ -22554,9 +22578,9 @@ Repository: [go-redsync/redsync](https://github.com/go-redsync/redsync)
 
 Author: [go-redsync](https://github.com/go-redsync)
 
-Stars: 4054
+Stars: 4056
 
-Forks: 351
+Forks: 352
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -22571,9 +22595,9 @@ Repository: [go-rod/rod](https://github.com/go-rod/rod)
 
 Author: [go-rod](https://github.com/go-rod)
 
-Stars: 7164
+Stars: 7162
 
-Forks: 489
+Forks: 490
 
 License: MIT License
 
@@ -22588,7 +22612,7 @@ Repository: [go-rod/stealth](https://github.com/go-rod/stealth)
 
 Author: [go-rod](https://github.com/go-rod)
 
-Stars: 339
+Stars: 340
 
 Forks: 35
 
@@ -22607,7 +22631,7 @@ Author: [go-sql-driver](https://github.com/go-sql-driver)
 
 Stars: 15297
 
-Forks: 2353
+Forks: 2351
 
 License: Mozilla Public License 2.0
 
@@ -22639,7 +22663,7 @@ Repository: [go-telegram-bot-api/telegram-bot-api](https://github.com/go-telegra
 
 Author: [go-telegram-bot-api](https://github.com/go-telegram-bot-api)
 
-Stars: 6409
+Stars: 6410
 
 Forks: 992
 
@@ -22690,9 +22714,9 @@ Repository: [go-webauthn/webauthn](https://github.com/go-webauthn/webauthn)
 
 Author: [go-webauthn](https://github.com/go-webauthn)
 
-Stars: 1369
+Stars: 1371
 
-Forks: 119
+Forks: 120
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -22877,9 +22901,9 @@ Repository: [goadesign/goa](https://github.com/goadesign/goa)
 
 Author: [goadesign](https://github.com/goadesign)
 
-Stars: 6123
+Stars: 6124
 
-Forks: 584
+Forks: 583
 
 License: MIT License
 
@@ -22894,7 +22918,7 @@ Repository: [gobuffalo/plush](https://github.com/gobuffalo/plush)
 
 Author: [gobuffalo](https://github.com/gobuffalo)
 
-Stars: 1027
+Stars: 1028
 
 Forks: 57
 
@@ -22913,7 +22937,7 @@ Author: [gobwas](https://github.com/gobwas)
 
 Stars: 1045
 
-Forks: 89
+Forks: 90
 
 License: MIT License
 
@@ -22928,9 +22952,9 @@ Repository: [gobwas/ws](https://github.com/gobwas/ws)
 
 Author: [gobwas](https://github.com/gobwas)
 
-Stars: 6493
+Stars: 6494
 
-Forks: 393
+Forks: 392
 
 License: MIT License
 
@@ -23032,7 +23056,7 @@ Author: [goccy](https://github.com/goccy)
 
 Stars: 3780
 
-Forks: 232
+Forks: 233
 
 License: MIT License
 
@@ -23047,7 +23071,7 @@ Repository: [goccy/go-reflect](https://github.com/goccy/go-reflect)
 
 Author: [goccy](https://github.com/goccy)
 
-Stars: 592
+Stars: 591
 
 Forks: 24
 
@@ -23081,9 +23105,9 @@ Repository: [goccy/go-yaml](https://github.com/goccy/go-yaml)
 
 Author: [goccy](https://github.com/goccy)
 
-Stars: 2247
+Stars: 2248
 
-Forks: 283
+Forks: 286
 
 License: MIT License
 
@@ -23149,7 +23173,7 @@ Repository: [goccy/wasm2go](https://github.com/goccy/wasm2go)
 
 Author: [goccy](https://github.com/goccy)
 
-Stars: 96
+Stars: 97
 
 Forks: 7
 
@@ -23183,9 +23207,9 @@ Repository: [gocolly/colly](https://github.com/gocolly/colly)
 
 Author: [gocolly](https://github.com/gocolly)
 
-Stars: 25608
+Stars: 25611
 
-Forks: 1861
+Forks: 1862
 
 License: Apache License 2.0
 
@@ -23200,7 +23224,7 @@ Repository: [godzie44/go-uring](https://github.com/godzie44/go-uring)
 
 Author: [godzie44](https://github.com/godzie44)
 
-Stars: 174
+Stars: 175
 
 Forks: 17
 
@@ -23234,9 +23258,9 @@ Repository: [gofiber/fiber](https://github.com/gofiber/fiber)
 
 Author: [gofiber](https://github.com/gofiber)
 
-Stars: 40328
+Stars: 40370
 
-Forks: 2175
+Forks: 2244
 
 License: MIT License
 
@@ -23270,7 +23294,7 @@ Author: [gofireflyio](https://github.com/gofireflyio)
 
 Stars: 3781
 
-Forks: 294
+Forks: 293
 
 License: Apache License 2.0
 
@@ -23302,7 +23326,7 @@ Repository: [goforj/wire](https://github.com/goforj/wire)
 
 Author: [goforj](https://github.com/goforj)
 
-Stars: 351
+Stars: 350
 
 Forks: 5
 
@@ -23319,9 +23343,9 @@ Repository: [gofr-dev/gofr](https://github.com/gofr-dev/gofr)
 
 Author: [gofr-dev](https://github.com/gofr-dev)
 
-Stars: 20784
+Stars: 20776
 
-Forks: 1791
+Forks: 1793
 
 License: Apache License 2.0
 
@@ -23336,7 +23360,7 @@ Repository: [gofrs/flock](https://github.com/gofrs/flock)
 
 Author: [gofrs](https://github.com/gofrs)
 
-Stars: 772
+Stars: 774
 
 Forks: 86
 
@@ -23353,7 +23377,7 @@ Repository: [gofrs/uuid](https://github.com/gofrs/uuid)
 
 Author: [gofrs](https://github.com/gofrs)
 
-Stars: 1810
+Stars: 1811
 
 Forks: 134
 
@@ -23387,9 +23411,9 @@ Repository: [gogf/gf](https://github.com/gogf/gf)
 
 Author: [gogf](https://github.com/gogf)
 
-Stars: 13316
+Stars: 13319
 
-Forks: 1735
+Forks: 1738
 
 License: MIT License
 
@@ -23423,7 +23447,7 @@ Author: [gogo](https://github.com/gogo)
 
 Stars: 5654
 
-Forks: 796
+Forks: 795
 
 License: Other
 
@@ -23438,9 +23462,9 @@ Repository: [goharbor/harbor](https://github.com/goharbor/harbor)
 
 Author: [goharbor](https://github.com/goharbor)
 
-Stars: 29802
+Stars: 29838
 
-Forks: 5435
+Forks: 5441
 
 License: Apache License 2.0
 
@@ -23455,9 +23479,9 @@ Repository: [gohugoio/hugo](https://github.com/gohugoio/hugo)
 
 Author: [gohugoio](https://github.com/gohugoio)
 
-Stars: 90569
+Stars: 90611
 
-Forks: 8533
+Forks: 8587
 
 License: Apache License 2.0
 
@@ -23508,7 +23532,7 @@ Author: [gokrazy](https://github.com/gokrazy)
 
 Stars: 881
 
-Forks: 76
+Forks: 77
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -23557,7 +23581,7 @@ Repository: [golang-design/clipboard](https://github.com/golang-design/clipboard
 
 Author: [golang-design](https://github.com/golang-design)
 
-Stars: 868
+Stars: 869
 
 Forks: 82
 
@@ -23625,9 +23649,9 @@ Repository: [golang-migrate/migrate](https://github.com/golang-migrate/migrate)
 
 Author: [golang-migrate](https://github.com/golang-migrate)
 
-Stars: 19076
+Stars: 19123
 
-Forks: 1732
+Forks: 1758
 
 License: Other
 
@@ -23644,7 +23668,7 @@ Author: [golang](https://github.com/golang)
 
 Stars: 746
 
-Forks: 173
+Forks: 174
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -23661,7 +23685,7 @@ Author: [golang](https://github.com/golang)
 
 Stars: 248
 
-Forks: 70
+Forks: 71
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -23678,7 +23702,7 @@ Author: [golang](https://github.com/golang)
 
 Stars: 819
 
-Forks: 184
+Forks: 185
 
 License: Other
 
@@ -23695,7 +23719,7 @@ Author: [golang](https://github.com/golang)
 
 Stars: 3595
 
-Forks: 920
+Forks: 921
 
 License: Apache License 2.0
 
@@ -23710,9 +23734,9 @@ Repository: [golang/go](https://github.com/golang/go)
 
 Author: [golang](https://github.com/golang)
 
-Stars: 140140
+Stars: 140019
 
-Forks: 20154
+Forks: 20086
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -23729,7 +23753,7 @@ Author: [golang](https://github.com/golang)
 
 Stars: 894
 
-Forks: 130
+Forks: 131
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -23744,9 +23768,9 @@ Repository: [golang/groupcache](https://github.com/golang/groupcache)
 
 Author: [golang](https://github.com/golang)
 
-Stars: 13340
+Stars: 13339
 
-Forks: 1392
+Forks: 1390
 
 License: Apache License 2.0
 
@@ -23761,7 +23785,7 @@ Repository: [golang/mock](https://github.com/golang/mock)
 
 Author: [golang](https://github.com/golang)
 
-Stars: 9317
+Stars: 9315
 
 Forks: 600
 
@@ -23778,9 +23802,9 @@ Repository: [golang/net](https://github.com/golang/net)
 
 Author: [golang](https://github.com/golang)
 
-Stars: 3044
+Stars: 3045
 
-Forks: 1597
+Forks: 1604
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -23797,7 +23821,7 @@ Author: [golang](https://github.com/golang)
 
 Stars: 399
 
-Forks: 54
+Forks: 55
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -23814,7 +23838,7 @@ Author: [golang](https://github.com/golang)
 
 Stars: 1330
 
-Forks: 206
+Forks: 207
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -23829,9 +23853,9 @@ Repository: [golang/sys](https://github.com/golang/sys)
 
 Author: [golang](https://github.com/golang)
 
-Stars: 1363
+Stars: 1364
 
-Forks: 639
+Forks: 640
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -23846,9 +23870,9 @@ Repository: [golangci/golangci-lint](https://github.com/golangci/golangci-lint)
 
 Author: [golangci](https://github.com/golangci)
 
-Stars: 19554
+Stars: 19563
 
-Forks: 1640
+Forks: 1643
 
 License: GNU General Public License v3.0
 
@@ -23863,7 +23887,7 @@ Repository: [golangkorea/gophercon-talks](https://github.com/golangkorea/gopherc
 
 Author: [golangkorea](https://github.com/golangkorea)
 
-Stars: 301
+Stars: 302
 
 Forks: 19
 
@@ -23880,9 +23904,9 @@ Repository: [gomarkdown/markdown](https://github.com/gomarkdown/markdown)
 
 Author: [gomarkdown](https://github.com/gomarkdown)
 
-Stars: 1741
+Stars: 1742
 
-Forks: 204
+Forks: 203
 
 License: Other
 
@@ -23897,9 +23921,9 @@ Repository: [gomlx/gomlx](https://github.com/gomlx/gomlx)
 
 Author: [gomlx](https://github.com/gomlx)
 
-Stars: 1691
+Stars: 1697
 
-Forks: 94
+Forks: 95
 
 License: Apache License 2.0
 
@@ -23914,9 +23938,9 @@ Repository: [gomods/athens](https://github.com/gomods/athens)
 
 Author: [gomods](https://github.com/gomods)
 
-Stars: 4829
+Stars: 4832
 
-Forks: 555
+Forks: 569
 
 License: MIT License
 
@@ -23982,7 +24006,7 @@ Repository: [google/addlicense](https://github.com/google/addlicense)
 
 Author: [google](https://github.com/google)
 
-Stars: 890
+Stars: 891
 
 Forks: 197
 
@@ -24001,7 +24025,7 @@ Author: [google](https://github.com/google)
 
 Stars: 1080
 
-Forks: 171
+Forks: 172
 
 License: Apache License 2.0
 
@@ -24016,7 +24040,7 @@ Repository: [google/btree](https://github.com/google/btree)
 
 Author: [google](https://github.com/google)
 
-Stars: 4157
+Stars: 4156
 
 Forks: 427
 
@@ -24033,7 +24057,7 @@ Repository: [google/cadvisor](https://github.com/google/cadvisor)
 
 Author: [google](https://github.com/google)
 
-Stars: 19557
+Stars: 19564
 
 Forks: 2512
 
@@ -24050,7 +24074,7 @@ Repository: [google/capslock](https://github.com/google/capslock)
 
 Author: [google](https://github.com/google)
 
-Stars: 1191
+Stars: 1192
 
 Forks: 54
 
@@ -24067,7 +24091,7 @@ Repository: [google/certificate-transparency-go](https://github.com/google/certi
 
 Author: [google](https://github.com/google)
 
-Stars: 1211
+Stars: 1213
 
 Forks: 334
 
@@ -24103,7 +24127,7 @@ Author: [google](https://github.com/google)
 
 Stars: 4035
 
-Forks: 405
+Forks: 404
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -24118,7 +24142,7 @@ Repository: [google/deps.dev](https://github.com/google/deps.dev)
 
 Author: [google](https://github.com/google)
 
-Stars: 466
+Stars: 468
 
 Forks: 62
 
@@ -24154,7 +24178,7 @@ Author: [google](https://github.com/google)
 
 Stars: 2238
 
-Forks: 329
+Forks: 328
 
 License: Apache License 2.0
 
@@ -24203,9 +24227,9 @@ Repository: [google/go-cloud](https://github.com/google/go-cloud)
 
 Author: [google](https://github.com/google)
 
-Stars: 9936
+Stars: 9937
 
-Forks: 865
+Forks: 866
 
 License: Apache License 2.0
 
@@ -24220,9 +24244,9 @@ Repository: [google/go-cmp](https://github.com/google/go-cmp)
 
 Author: [google](https://github.com/google)
 
-Stars: 4684
+Stars: 4686
 
-Forks: 254
+Forks: 255
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -24237,9 +24261,9 @@ Repository: [google/go-containerregistry](https://github.com/google/go-container
 
 Author: [google](https://github.com/google)
 
-Stars: 4147
+Stars: 4155
 
-Forks: 721
+Forks: 724
 
 License: Apache License 2.0
 
@@ -24254,9 +24278,9 @@ Repository: [google/go-jsonnet](https://github.com/google/go-jsonnet)
 
 Author: [google](https://github.com/google)
 
-Stars: 1860
+Stars: 1862
 
-Forks: 270
+Forks: 269
 
 License: Apache License 2.0
 
@@ -24271,9 +24295,9 @@ Repository: [google/go-licenses](https://github.com/google/go-licenses)
 
 Author: [google](https://github.com/google)
 
-Stars: 1022
+Stars: 1023
 
-Forks: 141
+Forks: 142
 
 License: Apache License 2.0
 
@@ -24373,7 +24397,7 @@ Repository: [google/gopacket](https://github.com/google/gopacket)
 
 Author: [google](https://github.com/google)
 
-Stars: 6802
+Stars: 6800
 
 Forks: 1157
 
@@ -24390,7 +24414,7 @@ Repository: [google/gops](https://github.com/google/gops)
 
 Author: [google](https://github.com/google)
 
-Stars: 7025
+Stars: 7026
 
 Forks: 333
 
@@ -24407,7 +24431,7 @@ Repository: [google/grumpy](https://github.com/google/grumpy)
 
 Author: [google](https://github.com/google)
 
-Stars: 10487
+Stars: 10489
 
 Forks: 630
 
@@ -24458,9 +24482,9 @@ Repository: [google/mtail](https://github.com/google/mtail)
 
 Author: [google](https://github.com/google)
 
-Stars: 4034
+Stars: 4033
 
-Forks: 395
+Forks: 394
 
 License: Apache License 2.0
 
@@ -24492,9 +24516,9 @@ Repository: [google/nftables](https://github.com/google/nftables)
 
 Author: [google](https://github.com/google)
 
-Stars: 1381
+Stars: 1382
 
-Forks: 189
+Forks: 190
 
 License: Apache License 2.0
 
@@ -24526,9 +24550,9 @@ Repository: [google/pprof](https://github.com/google/pprof)
 
 Author: [google](https://github.com/google)
 
-Stars: 9332
+Stars: 9336
 
-Forks: 687
+Forks: 686
 
 License: Apache License 2.0
 
@@ -24560,7 +24584,7 @@ Repository: [google/seesaw](https://github.com/google/seesaw)
 
 Author: [google](https://github.com/google)
 
-Stars: 5679
+Stars: 5680
 
 Forks: 503
 
@@ -24577,7 +24601,7 @@ Repository: [google/syzkaller](https://github.com/google/syzkaller)
 
 Author: [google](https://github.com/google)
 
-Stars: 6425
+Stars: 6424
 
 Forks: 1479
 
@@ -24594,7 +24618,7 @@ Repository: [google/trillian](https://github.com/google/trillian)
 
 Author: [google](https://github.com/google)
 
-Stars: 3766
+Stars: 3767
 
 Forks: 474
 
@@ -24628,9 +24652,9 @@ Repository: [google/wire](https://github.com/google/wire)
 
 Author: [google](https://github.com/google)
 
-Stars: 14373
+Stars: 14371
 
-Forks: 741
+Forks: 742
 
 License: Apache License 2.0
 
@@ -24662,9 +24686,9 @@ Repository: [google/yamlfmt](https://github.com/google/yamlfmt)
 
 Author: [google](https://github.com/google)
 
-Stars: 1852
+Stars: 1854
 
-Forks: 84
+Forks: 85
 
 License: Apache License 2.0
 
@@ -24696,9 +24720,9 @@ Repository: [googleforgames/open-match](https://github.com/googleforgames/open-m
 
 Author: [googleforgames](https://github.com/googleforgames)
 
-Stars: 3429
+Stars: 3430
 
-Forks: 361
+Forks: 360
 
 License: Apache License 2.0
 
@@ -24747,9 +24771,9 @@ Repository: [gookit/goutil](https://github.com/gookit/goutil)
 
 Author: [gookit](https://github.com/gookit)
 
-Stars: 2362
+Stars: 2365
 
-Forks: 214
+Forks: 215
 
 License: MIT License
 
@@ -24781,7 +24805,7 @@ Repository: [gopher-os/gopher-os](https://github.com/gopher-os/gopher-os)
 
 Author: [gopher-os](https://github.com/gopher-os)
 
-Stars: 2625
+Stars: 2626
 
 Forks: 175
 
@@ -24798,9 +24822,9 @@ Repository: [gopherdata/gophernotes](https://github.com/gopherdata/gophernotes)
 
 Author: [gopherdata](https://github.com/gopherdata)
 
-Stars: 3969
+Stars: 3968
 
-Forks: 264
+Forks: 274
 
 License: MIT License
 
@@ -24815,7 +24839,7 @@ Repository: [gopherjs/gopherjs](https://github.com/gopherjs/gopherjs)
 
 Author: [gopherjs](https://github.com/gopherjs)
 
-Stars: 13199
+Stars: 13200
 
 Forks: 578
 
@@ -24866,9 +24890,9 @@ Repository: [gophish/gophish](https://github.com/gophish/gophish)
 
 Author: [gophish](https://github.com/gophish)
 
-Stars: 14449
+Stars: 14469
 
-Forks: 3020
+Forks: 3022
 
 License: Other
 
@@ -24902,7 +24926,7 @@ Author: [goplus](https://github.com/goplus)
 
 Stars: 171
 
-Forks: 36
+Forks: 37
 
 License: Apache License 2.0
 
@@ -24934,9 +24958,9 @@ Repository: [goplus/xgo](https://github.com/goplus/xgo)
 
 Author: [goplus](https://github.com/goplus)
 
-Stars: 9493
+Stars: 9496
 
-Forks: 569
+Forks: 568
 
 License: Apache License 2.0
 
@@ -24970,7 +24994,7 @@ Author: [goravel](https://github.com/goravel)
 
 Stars: 531
 
-Forks: 124
+Forks: 125
 
 License: MIT License
 
@@ -25002,7 +25026,7 @@ Repository: [gorgonia/gorgonia](https://github.com/gorgonia/gorgonia)
 
 Author: [gorgonia](https://github.com/gorgonia)
 
-Stars: 5926
+Stars: 5927
 
 Forks: 450
 
@@ -25019,9 +25043,9 @@ Repository: [gorilla/websocket](https://github.com/gorilla/websocket)
 
 Author: [gorilla](https://github.com/gorilla)
 
-Stars: 24882
+Stars: 24887
 
-Forks: 3589
+Forks: 3594
 
 License: BSD 2-Clause "Simplified" License
 
@@ -25131,6 +25155,40 @@ Portable Chromium network engine for Go (mirror of //net/chromenet in gosuda/0)
 
 [✅ Return to Go](#go)
 
+<a name="repo-dy5tac2z42ywwbkqnkpt74ax"></a>
+## gosuda/flats
+
+Repository: [gosuda/flats](https://github.com/gosuda/flats)
+
+Author: [gosuda](https://github.com/gosuda)
+
+Stars: 51
+
+Forks: 4
+
+License: MIT License
+
+sites/artifacts alternative
+
+[✅ Return to Go](#go)
+
+<a name="repo-rgqkma4n7raun7vl6njcclp4"></a>
+## gosuda/go-ahp
+
+Repository: [gosuda/go-ahp](https://github.com/gosuda/go-ahp)
+
+Author: [gosuda](https://github.com/gosuda)
+
+Stars: 2
+
+Forks: 0
+
+License: MIT License
+
+Go server library for the Agent Host Protocol (AHP): multi-client state sync, replay and reconnect for agent hosts
+
+[✅ Return to Go](#go)
+
 <a name="repo-bba7ozzndcm3djgszpgrenhs"></a>
 ## gosuda/go-websocket-libraries
 
@@ -25189,13 +25247,30 @@ Repository: [gosuda/portal-tunnel](https://github.com/gosuda/portal-tunnel)
 
 Author: [gosuda](https://github.com/gosuda)
 
-Stars: 305
+Stars: 304
 
 Forks: 32
 
 License: MIT License
 
 Publishes localhost services to the agentic web through self-hostable, trustless relays.
+
+[✅ Return to Go](#go)
+
+<a name="repo-vudcew6nwgbuyboy5ywxglwy"></a>
+## gosuda/portalite
+
+Repository: [gosuda/portalite](https://github.com/gosuda/portalite)
+
+Author: [gosuda](https://github.com/gosuda)
+
+Stars: 3
+
+Forks: 0
+
+License: MIT License
+
+Lightweight portal client
 
 [✅ Return to Go](#go)
 
@@ -25230,6 +25305,23 @@ Forks: 0
 License: MIT License
 
 SecURL: A Secure URL Shortener That Respects User Privacy
+
+[✅ Return to Go](#go)
+
+<a name="repo-cvqfkj7sxpw65oia76373jo3"></a>
+## gosuda/webjjonku
+
+Repository: [gosuda/webjjonku](https://github.com/gosuda/webjjonku)
+
+Author: [gosuda](https://github.com/gosuda)
+
+Stars: 4
+
+Forks: 0
+
+License: MIT License
+
+Local Web MCP server in pure Go for attaching local directories to Gemini Web, ChatGPT Web, and HTTP MCP clients over one persistent endpoint
 
 [✅ Return to Go](#go)
 
@@ -25359,7 +25451,7 @@ Repository: [gotd/td](https://github.com/gotd/td)
 
 Author: [gotd](https://github.com/gotd)
 
-Stars: 2392
+Stars: 2397
 
 Forks: 228
 
@@ -25410,9 +25502,9 @@ Repository: [gotify/server](https://github.com/gotify/server)
 
 Author: [gotify](https://github.com/gotify)
 
-Stars: 16235
+Stars: 16246
 
-Forks: 901
+Forks: 903
 
 License: Other
 
@@ -25495,13 +25587,30 @@ Repository: [goyek/goyek](https://github.com/goyek/goyek)
 
 Author: [goyek](https://github.com/goyek)
 
-Stars: 701
+Stars: 702
 
 Forks: 38
 
 License: Other
 
 Task automation Go library
+
+[✅ Return to Go](#go)
+
+<a name="repo-35hzxhcfnnahiitjnkjo64zm"></a>
+## grafana/grafana
+
+Repository: [grafana/grafana](https://github.com/grafana/grafana)
+
+Author: [grafana](https://github.com/grafana)
+
+Stars: 78373
+
+Forks: 15058
+
+License: GNU Affero General Public License v3.0
+
+The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
 
 [✅ Return to Go](#go)
 
@@ -25512,9 +25621,9 @@ Repository: [grafana/k6](https://github.com/grafana/k6)
 
 Author: [grafana](https://github.com/grafana)
 
-Stars: 32412
+Stars: 32450
 
-Forks: 1736
+Forks: 1752
 
 License: GNU Affero General Public License v3.0
 
@@ -25529,9 +25638,9 @@ Repository: [grafana/loki](https://github.com/grafana/loki)
 
 Author: [grafana](https://github.com/grafana)
 
-Stars: 29254
+Stars: 29310
 
-Forks: 4208
+Forks: 4215
 
 License: GNU Affero General Public License v3.0
 
@@ -25546,9 +25655,9 @@ Repository: [grafana/mimir](https://github.com/grafana/mimir)
 
 Author: [grafana](https://github.com/grafana)
 
-Stars: 5290
+Stars: 5298
 
-Forks: 878
+Forks: 883
 
 License: GNU Affero General Public License v3.0
 
@@ -25563,9 +25672,9 @@ Repository: [grafana/pyroscope](https://github.com/grafana/pyroscope)
 
 Author: [grafana](https://github.com/grafana)
 
-Stars: 11740
+Stars: 11746
 
-Forks: 844
+Forks: 846
 
 License: GNU Affero General Public License v3.0
 
@@ -25597,7 +25706,7 @@ Repository: [grafana/sobek](https://github.com/grafana/sobek)
 
 Author: [grafana](https://github.com/grafana)
 
-Stars: 367
+Stars: 368
 
 Forks: 24
 
@@ -25631,9 +25740,9 @@ Repository: [gravitational/teleport](https://github.com/gravitational/teleport)
 
 Author: [gravitational](https://github.com/gravitational)
 
-Stars: 21146
+Stars: 21155
 
-Forks: 2201
+Forks: 2203
 
 License: GNU Affero General Public License v3.0
 
@@ -25650,7 +25759,7 @@ Author: [gravitl](https://github.com/gravitl)
 
 Stars: 11888
 
-Forks: 669
+Forks: 668
 
 License: Other
 
@@ -25665,9 +25774,9 @@ Repository: [gravityblast/fresh](https://github.com/gravityblast/fresh)
 
 Author: [gravityblast](https://github.com/gravityblast)
 
-Stars: 3851
+Stars: 3850
 
-Forks: 374
+Forks: 373
 
 License: MIT License
 
@@ -25716,9 +25825,9 @@ Repository: [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc
 
 Author: [grpc-ecosystem](https://github.com/grpc-ecosystem)
 
-Stars: 20018
+Stars: 20014
 
-Forks: 2416
+Forks: 2417
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -25733,9 +25842,9 @@ Repository: [grpc/grpc-go](https://github.com/grpc/grpc-go)
 
 Author: [grpc](https://github.com/grpc)
 
-Stars: 23130
+Stars: 23135
 
-Forks: 4836
+Forks: 4833
 
 License: Apache License 2.0
 
@@ -25750,9 +25859,9 @@ Repository: [gruntwork-io/terragrunt](https://github.com/gruntwork-io/terragrunt
 
 Author: [gruntwork-io](https://github.com/gruntwork-io)
 
-Stars: 9937
+Stars: 9944
 
-Forks: 1253
+Forks: 1254
 
 License: MIT License
 
@@ -25769,7 +25878,7 @@ Author: [gusaul](https://github.com/gusaul)
 
 Stars: 711
 
-Forks: 82
+Forks: 83
 
 License: MIT License
 
@@ -25818,9 +25927,9 @@ Repository: [gvisor/gvisor](https://github.com/gvisor/gvisor)
 
 Author: [gvisor](https://github.com/gvisor)
 
-Stars: 20127
+Stars: 20175
 
-Forks: 2119
+Forks: 2135
 
 License: Apache License 2.0
 
@@ -25835,9 +25944,9 @@ Repository: [gwuhaolin/livego](https://github.com/gwuhaolin/livego)
 
 Author: [gwuhaolin](https://github.com/gwuhaolin)
 
-Stars: 10180
+Stars: 10178
 
-Forks: 2006
+Forks: 2005
 
 License: MIT License
 
@@ -25852,7 +25961,7 @@ Repository: [h2non/bimg](https://github.com/h2non/bimg)
 
 Author: [h2non](https://github.com/h2non)
 
-Stars: 3041
+Stars: 3042
 
 Forks: 345
 
@@ -25869,13 +25978,30 @@ Repository: [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten)
 
 Author: [hajimehoshi](https://github.com/hajimehoshi)
 
-Stars: 13656
+Stars: 13676
 
-Forks: 811
+Forks: 813
 
 License: Apache License 2.0
 
 A dead simple 2D game engine for Go
+
+[✅ Return to Go](#go)
+
+<a name="repo-2udvpordv6wyhukm4ovsx3or"></a>
+## hajimehoshi/ekuma
+
+Repository: [hajimehoshi/ekuma](https://github.com/hajimehoshi/ekuma)
+
+Author: [hajimehoshi](https://github.com/hajimehoshi)
+
+Stars: 177
+
+Forks: 5
+
+License: BSD Zero Clause License
+
+A JavaScript engine in pure Go
 
 [✅ Return to Go](#go)
 
@@ -25920,9 +26046,9 @@ Repository: [halfrost/LeetCode-Go](https://github.com/halfrost/LeetCode-Go)
 
 Author: [halfrost](https://github.com/halfrost)
 
-Stars: 33805
+Stars: 33799
 
-Forks: 5677
+Forks: 5676
 
 License: MIT License
 
@@ -25939,7 +26065,7 @@ Author: [hangulize](https://github.com/hangulize)
 
 Stars: 251
 
-Forks: 16
+Forks: 15
 
 License: MIT License
 
@@ -25954,9 +26080,9 @@ Repository: [hanwen/go-fuse](https://github.com/hanwen/go-fuse)
 
 Author: [hanwen](https://github.com/hanwen)
 
-Stars: 2398
+Stars: 2400
 
-Forks: 439
+Forks: 440
 
 License: Other
 
@@ -25988,7 +26114,7 @@ Repository: [hashicorp/consul](https://github.com/hashicorp/consul)
 
 Author: [hashicorp](https://github.com/hashicorp)
 
-Stars: 30124
+Stars: 30133
 
 Forks: 4637
 
@@ -26007,7 +26133,7 @@ Author: [hashicorp](https://github.com/hashicorp)
 
 Stars: 6134
 
-Forks: 515
+Forks: 518
 
 License: Mozilla Public License 2.0
 
@@ -26022,9 +26148,9 @@ Repository: [hashicorp/golang-lru](https://github.com/hashicorp/golang-lru)
 
 Author: [hashicorp](https://github.com/hashicorp)
 
-Stars: 5142
+Stars: 5146
 
-Forks: 547
+Forks: 549
 
 License: Mozilla Public License 2.0
 
@@ -26039,9 +26165,9 @@ Repository: [hashicorp/hcl](https://github.com/hashicorp/hcl)
 
 Author: [hashicorp](https://github.com/hashicorp)
 
-Stars: 5844
+Stars: 5847
 
-Forks: 677
+Forks: 679
 
 License: Mozilla Public License 2.0
 
@@ -26075,7 +26201,7 @@ Author: [hashicorp](https://github.com/hashicorp)
 
 Stars: 4131
 
-Forks: 486
+Forks: 488
 
 License: Mozilla Public License 2.0
 
@@ -26090,9 +26216,9 @@ Repository: [hashicorp/nomad](https://github.com/hashicorp/nomad)
 
 Author: [hashicorp](https://github.com/hashicorp)
 
-Stars: 17121
+Stars: 17136
 
-Forks: 2174
+Forks: 2171
 
 License: Other
 
@@ -26107,7 +26233,7 @@ Repository: [hashicorp/packer](https://github.com/hashicorp/packer)
 
 Author: [hashicorp](https://github.com/hashicorp)
 
-Stars: 15831
+Stars: 15835
 
 Forks: 3362
 
@@ -26124,9 +26250,9 @@ Repository: [hashicorp/raft](https://github.com/hashicorp/raft)
 
 Author: [hashicorp](https://github.com/hashicorp)
 
-Stars: 9175
+Stars: 9182
 
-Forks: 1112
+Forks: 1120
 
 License: Mozilla Public License 2.0
 
@@ -26158,9 +26284,9 @@ Repository: [hashicorp/serf](https://github.com/hashicorp/serf)
 
 Author: [hashicorp](https://github.com/hashicorp)
 
-Stars: 6084
+Stars: 6085
 
-Forks: 612
+Forks: 613
 
 License: Mozilla Public License 2.0
 
@@ -26175,9 +26301,9 @@ Repository: [hashicorp/terraform](https://github.com/hashicorp/terraform)
 
 Author: [hashicorp](https://github.com/hashicorp)
 
-Stars: 50337
+Stars: 50426
 
-Forks: 10598
+Forks: 10600
 
 License: Other
 
@@ -26192,9 +26318,9 @@ Repository: [hashicorp/vault](https://github.com/hashicorp/vault)
 
 Author: [hashicorp](https://github.com/hashicorp)
 
-Stars: 36564
+Stars: 36578
 
-Forks: 4825
+Forks: 4833
 
 License: Other
 
@@ -26226,9 +26352,9 @@ Repository: [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)
 
 Author: [hatchet-dev](https://github.com/hatchet-dev)
 
-Stars: 8348
+Stars: 8375
 
-Forks: 545
+Forks: 550
 
 License: MIT License
 
@@ -26311,9 +26437,9 @@ Repository: [henrygd/beszel](https://github.com/henrygd/beszel)
 
 Author: [henrygd](https://github.com/henrygd)
 
-Stars: 27640
+Stars: 27771
 
-Forks: 1210
+Forks: 1226
 
 License: MIT License
 
@@ -26362,9 +26488,9 @@ Repository: [heroiclabs/nakama](https://github.com/heroiclabs/nakama)
 
 Author: [heroiclabs](https://github.com/heroiclabs)
 
-Stars: 13778
+Stars: 13797
 
-Forks: 1543
+Forks: 1542
 
 License: Apache License 2.0
 
@@ -26413,7 +26539,7 @@ Repository: [hibiken/asynq](https://github.com/hibiken/asynq)
 
 Author: [hibiken](https://github.com/hibiken)
 
-Stars: 13855
+Stars: 13857
 
 Forks: 999
 
@@ -26532,7 +26658,7 @@ Repository: [hybridgroup/go-haystack](https://github.com/hybridgroup/go-haystack
 
 Author: [hybridgroup](https://github.com/hybridgroup)
 
-Stars: 1548
+Stars: 1549
 
 Forks: 50
 
@@ -26585,7 +26711,7 @@ Author: [hyperledger](https://github.com/hyperledger)
 
 Stars: 16787
 
-Forks: 9090
+Forks: 9091
 
 License: Apache License 2.0
 
@@ -26600,7 +26726,7 @@ Repository: [i-love-flamingo/flamingo](https://github.com/i-love-flamingo/flamin
 
 Author: [i-love-flamingo](https://github.com/i-love-flamingo)
 
-Stars: 563
+Stars: 562
 
 Forks: 69
 
@@ -26651,7 +26777,7 @@ Repository: [iawia002/lux](https://github.com/iawia002/lux)
 
 Author: [iawia002](https://github.com/iawia002)
 
-Stars: 31858
+Stars: 31864
 
 Forks: 3337
 
@@ -26702,7 +26828,7 @@ Repository: [ignite/cli](https://github.com/ignite/cli)
 
 Author: [ignite](https://github.com/ignite)
 
-Stars: 1354
+Stars: 1355
 
 Forks: 564
 
@@ -26770,9 +26896,9 @@ Repository: [inancgumus/learngo](https://github.com/inancgumus/learngo)
 
 Author: [inancgumus](https://github.com/inancgumus)
 
-Stars: 20192
+Stars: 20197
 
-Forks: 2723
+Forks: 2725
 
 License: Other
 
@@ -26923,9 +27049,9 @@ Repository: [invopop/jsonschema](https://github.com/invopop/jsonschema)
 
 Author: [invopop](https://github.com/invopop)
 
-Stars: 966
+Stars: 964
 
-Forks: 139
+Forks: 140
 
 License: MIT License
 
@@ -26974,7 +27100,7 @@ Repository: [ipfs/boxo](https://github.com/ipfs/boxo)
 
 Author: [ipfs](https://github.com/ipfs)
 
-Stars: 324
+Stars: 325
 
 Forks: 168
 
@@ -26991,9 +27117,9 @@ Repository: [ipfs/kubo](https://github.com/ipfs/kubo)
 
 Author: [ipfs](https://github.com/ipfs)
 
-Stars: 17197
+Stars: 17193
 
-Forks: 3175
+Forks: 3172
 
 License: Other
 
@@ -27025,9 +27151,9 @@ Repository: [irbis-sh/zen-desktop](https://github.com/irbis-sh/zen-desktop)
 
 Author: [irbis-sh](https://github.com/irbis-sh)
 
-Stars: 4396
+Stars: 4572
 
-Forks: 150
+Forks: 154
 
 License: MIT License
 
@@ -27042,7 +27168,7 @@ Repository: [ironpark/acp-go](https://github.com/ironpark/acp-go)
 
 Author: [ironpark](https://github.com/ironpark)
 
-Stars: 36
+Stars: 37
 
 Forks: 6
 
@@ -27064,6 +27190,23 @@ Stars: 5
 Forks: 2
 
 License: Apache License 2.0
+
+Container Without VM. Docker Desktop Alternative
+
+[✅ Return to Go](#go)
+
+<a name="repo-ouzbe2qc4oy5xmchxlkt6tmz"></a>
+## ironpark/mako
+
+Repository: [ironpark/mako](https://github.com/ironpark/mako)
+
+Author: [ironpark](https://github.com/ironpark)
+
+Stars: 8
+
+Forks: 2
+
+License: Other
 
 
 
@@ -27110,9 +27253,9 @@ Repository: [istio/istio](https://github.com/istio/istio)
 
 Author: [istio](https://github.com/istio)
 
-Stars: 38537
+Stars: 38549
 
-Forks: 8465
+Forks: 8468
 
 License: Apache License 2.0
 
@@ -27231,7 +27374,7 @@ Author: [jackc](https://github.com/jackc)
 
 Stars: 553
 
-Forks: 85
+Forks: 86
 
 License: MIT License
 
@@ -27246,9 +27389,9 @@ Repository: [jackc/pgx](https://github.com/jackc/pgx)
 
 Author: [jackc](https://github.com/jackc)
 
-Stars: 14464
+Stars: 14500
 
-Forks: 1274
+Forks: 1324
 
 License: MIT License
 
@@ -27280,9 +27423,9 @@ Repository: [jackc/tern](https://github.com/jackc/tern)
 
 Author: [jackc](https://github.com/jackc)
 
-Stars: 1340
+Stars: 1342
 
-Forks: 86
+Forks: 87
 
 License: MIT License
 
@@ -27314,9 +27457,9 @@ Repository: [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger)
 
 Author: [jaegertracing](https://github.com/jaegertracing)
 
-Stars: 23447
+Stars: 23473
 
-Forks: 3277
+Forks: 3297
 
 License: Apache License 2.0
 
@@ -27348,7 +27491,7 @@ Repository: [janpfeifer/gonb](https://github.com/janpfeifer/gonb)
 
 Author: [janpfeifer](https://github.com/janpfeifer)
 
-Stars: 1055
+Stars: 1056
 
 Forks: 57
 
@@ -27382,9 +27525,9 @@ Repository: [jellydator/ttlcache](https://github.com/jellydator/ttlcache)
 
 Author: [jellydator](https://github.com/jellydator)
 
-Stars: 1318
+Stars: 1319
 
-Forks: 156
+Forks: 157
 
 License: MIT License
 
@@ -27399,7 +27542,7 @@ Repository: [jellyfish-p/cpa-plugin-antigravity-coding-filter](https://github.co
 
 Author: [jellyfish-p](https://github.com/jellyfish-p)
 
-Stars: 38
+Stars: 40
 
 Forks: 15
 
@@ -27435,7 +27578,7 @@ Author: [jeroenrinzema](https://github.com/jeroenrinzema)
 
 Stars: 241
 
-Forks: 46
+Forks: 45
 
 License: Apache License 2.0
 
@@ -27450,9 +27593,9 @@ Repository: [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydock
 
 Author: [jesseduffield](https://github.com/jesseduffield)
 
-Stars: 53448
+Stars: 53499
 
-Forks: 1769
+Forks: 1779
 
 License: MIT License
 
@@ -27467,9 +27610,9 @@ Repository: [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit)
 
 Author: [jesseduffield](https://github.com/jesseduffield)
 
-Stars: 84093
+Stars: 84219
 
-Forks: 3220
+Forks: 3233
 
 License: MIT License
 
@@ -27484,9 +27627,9 @@ Repository: [jetify-com/devbox](https://github.com/jetify-com/devbox)
 
 Author: [jetify-com](https://github.com/jetify-com)
 
-Stars: 12480
+Stars: 12493
 
-Forks: 370
+Forks: 373
 
 License: Apache License 2.0
 
@@ -27552,7 +27695,7 @@ Repository: [jinzhu/copier](https://github.com/jinzhu/copier)
 
 Author: [jinzhu](https://github.com/jinzhu)
 
-Stars: 6169
+Stars: 6167
 
 Forks: 503
 
@@ -27571,7 +27714,7 @@ Author: [jmoiron](https://github.com/jmoiron)
 
 Stars: 17749
 
-Forks: 1215
+Forks: 1269
 
 License: MIT License
 
@@ -27603,7 +27746,7 @@ Repository: [joewalnes/websocketd](https://github.com/joewalnes/websocketd)
 
 Author: [joewalnes](https://github.com/joewalnes)
 
-Stars: 17459
+Stars: 17461
 
 Forks: 1008
 
@@ -27620,9 +27763,9 @@ Repository: [johnkerl/miller](https://github.com/johnkerl/miller)
 
 Author: [johnkerl](https://github.com/johnkerl)
 
-Stars: 10071
+Stars: 10072
 
-Forks: 261
+Forks: 268
 
 License: Other
 
@@ -27639,7 +27782,7 @@ Author: [johnsiilver](https://github.com/johnsiilver)
 
 Stars: 76
 
-Forks: 10
+Forks: 9
 
 License: Other
 
@@ -27707,7 +27850,7 @@ Author: [jordan-wright](https://github.com/jordan-wright)
 
 Stars: 2796
 
-Forks: 338
+Forks: 336
 
 License: MIT License
 
@@ -27724,7 +27867,7 @@ Author: [jordanlewis](https://github.com/jordanlewis)
 
 Stars: 317
 
-Forks: 14
+Forks: 15
 
 License: MIT License
 
@@ -27773,9 +27916,9 @@ Repository: [jpillora/chisel](https://github.com/jpillora/chisel)
 
 Author: [jpillora](https://github.com/jpillora)
 
-Stars: 16827
+Stars: 16841
 
-Forks: 1631
+Forks: 1637
 
 License: MIT License
 
@@ -27877,7 +28020,7 @@ Author: [json-iterator](https://github.com/json-iterator)
 
 Stars: 13849
 
-Forks: 1052
+Forks: 1051
 
 License: MIT License
 
@@ -27909,9 +28052,9 @@ Repository: [juanfont/headscale](https://github.com/juanfont/headscale)
 
 Author: [juanfont](https://github.com/juanfont)
 
-Stars: 46104
+Stars: 46306
 
-Forks: 2670
+Forks: 2688
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -27926,9 +28069,9 @@ Repository: [juicedata/juicefs](https://github.com/juicedata/juicefs)
 
 Author: [juicedata](https://github.com/juicedata)
 
-Stars: 14783
+Stars: 14800
 
-Forks: 1378
+Forks: 1383
 
 License: Apache License 2.0
 
@@ -27945,7 +28088,7 @@ Author: [julienschmidt](https://github.com/julienschmidt)
 
 Stars: 1656
 
-Forks: 242
+Forks: 243
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -27960,7 +28103,7 @@ Repository: [julienschmidt/httprouter](https://github.com/julienschmidt/httprout
 
 Author: [julienschmidt](https://github.com/julienschmidt)
 
-Stars: 17143
+Stars: 17142
 
 Forks: 1469
 
@@ -27977,9 +28120,9 @@ Repository: [junegunn/fzf](https://github.com/junegunn/fzf)
 
 Author: [junegunn](https://github.com/junegunn)
 
-Stars: 84495
+Stars: 84696
 
-Forks: 3455
+Forks: 3470
 
 License: MIT License
 
@@ -28028,9 +28171,9 @@ Repository: [k3s-io/k3s](https://github.com/k3s-io/k3s)
 
 Author: [k3s-io](https://github.com/k3s-io)
 
-Stars: 34528
+Stars: 34590
 
-Forks: 2788
+Forks: 2798
 
 License: Apache License 2.0
 
@@ -28045,7 +28188,7 @@ Repository: [kahing/goofys](https://github.com/kahing/goofys)
 
 Author: [kahing](https://github.com/kahing)
 
-Stars: 5567
+Stars: 5568
 
 Forks: 531
 
@@ -28147,9 +28290,9 @@ Repository: [karanpratapsingh/learn-go](https://github.com/karanpratapsingh/lear
 
 Author: [karanpratapsingh](https://github.com/karanpratapsingh)
 
-Stars: 1382
+Stars: 1386
 
-Forks: 184
+Forks: 185
 
 License: Other
 
@@ -28198,7 +28341,7 @@ Repository: [karlseguin/ccache](https://github.com/karlseguin/ccache)
 
 Author: [karlseguin](https://github.com/karlseguin)
 
-Stars: 1395
+Stars: 1396
 
 Forks: 122
 
@@ -28302,7 +28445,7 @@ Author: [kelindar](https://github.com/kelindar)
 
 Stars: 1515
 
-Forks: 69
+Forks: 71
 
 License: MIT License
 
@@ -28351,7 +28494,7 @@ Repository: [kelseyhightower/envconfig](https://github.com/kelseyhightower/envco
 
 Author: [kelseyhightower](https://github.com/kelseyhightower)
 
-Stars: 5475
+Stars: 5474
 
 Forks: 398
 
@@ -28368,9 +28511,9 @@ Repository: [keploy/keploy](https://github.com/keploy/keploy)
 
 Author: [keploy](https://github.com/keploy)
 
-Stars: 19997
+Stars: 20049
 
-Forks: 2469
+Forks: 2479
 
 License: Apache License 2.0
 
@@ -28436,7 +28579,7 @@ Repository: [kevwan/tproxy](https://github.com/kevwan/tproxy)
 
 Author: [kevwan](https://github.com/kevwan)
 
-Stars: 3714
+Stars: 3712
 
 Forks: 256
 
@@ -28453,7 +28596,7 @@ Repository: [keybase/client](https://github.com/keybase/client)
 
 Author: [keybase](https://github.com/keybase)
 
-Stars: 9270
+Stars: 9271
 
 Forks: 1288
 
@@ -28487,7 +28630,7 @@ Repository: [keybase/go-keychain](https://github.com/keybase/go-keychain)
 
 Author: [keybase](https://github.com/keybase)
 
-Stars: 675
+Stars: 676
 
 Forks: 139
 
@@ -28606,9 +28749,9 @@ Repository: [klauspost/compress](https://github.com/klauspost/compress)
 
 Author: [klauspost](https://github.com/klauspost)
 
-Stars: 5734
+Stars: 5737
 
-Forks: 446
+Forks: 450
 
 License: Other
 
@@ -28640,7 +28783,7 @@ Repository: [klippa-app/go-pdfium](https://github.com/klippa-app/go-pdfium)
 
 Author: [klippa-app](https://github.com/klippa-app)
 
-Stars: 386
+Stars: 384
 
 Forks: 45
 
@@ -28691,9 +28834,9 @@ Repository: [knadh/listmonk](https://github.com/knadh/listmonk)
 
 Author: [knadh](https://github.com/knadh)
 
-Stars: 24465
+Stars: 24532
 
-Forks: 2833
+Forks: 2849
 
 License: GNU Affero General Public License v3.0
 
@@ -28708,9 +28851,9 @@ Repository: [knative/serving](https://github.com/knative/serving)
 
 Author: [knative](https://github.com/knative)
 
-Stars: 6135
+Stars: 6136
 
-Forks: 1251
+Forks: 1257
 
 License: Apache License 2.0
 
@@ -28727,7 +28870,7 @@ Author: [knqyf263](https://github.com/knqyf263)
 
 Stars: 735
 
-Forks: 39
+Forks: 40
 
 License: MIT License
 
@@ -28742,9 +28885,9 @@ Repository: [ko-build/ko](https://github.com/ko-build/ko)
 
 Author: [ko-build](https://github.com/ko-build)
 
-Stars: 8594
+Stars: 8596
 
-Forks: 455
+Forks: 460
 
 License: Apache License 2.0
 
@@ -28759,9 +28902,9 @@ Repository: [koki-develop/gat](https://github.com/koki-develop/gat)
 
 Author: [koki-develop](https://github.com/koki-develop)
 
-Stars: 237
+Stars: 239
 
-Forks: 8
+Forks: 9
 
 License: MIT License
 
@@ -28929,7 +29072,7 @@ Repository: [ksimka/go-is-not-good](https://github.com/ksimka/go-is-not-good)
 
 Author: [ksimka](https://github.com/ksimka)
 
-Stars: 3830
+Stars: 3829
 
 Forks: 125
 
@@ -28963,7 +29106,7 @@ Repository: [ktr0731/evans](https://github.com/ktr0731/evans)
 
 Author: [ktr0731](https://github.com/ktr0731)
 
-Stars: 4491
+Stars: 4490
 
 Forks: 193
 
@@ -28980,9 +29123,9 @@ Repository: [kubeai-project/kubeai](https://github.com/kubeai-project/kubeai)
 
 Author: [kubeai-project](https://github.com/kubeai-project)
 
-Stars: 1293
+Stars: 1294
 
-Forks: 151
+Forks: 152
 
 License: Apache License 2.0
 
@@ -29014,7 +29157,7 @@ Repository: [kubernetes-sigs/kubebuilder](https://github.com/kubernetes-sigs/kub
 
 Author: [kubernetes-sigs](https://github.com/kubernetes-sigs)
 
-Stars: 9382
+Stars: 9386
 
 Forks: 1722
 
@@ -29031,9 +29174,9 @@ Repository: [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)
 
 Author: [kubernetes](https://github.com/kubernetes)
 
-Stars: 129361
+Stars: 129446
 
-Forks: 45061
+Forks: 45040
 
 License: Apache License 2.0
 
@@ -29048,9 +29191,9 @@ Repository: [kubeshark/kubeshark](https://github.com/kubeshark/kubeshark)
 
 Author: [kubeshark](https://github.com/kubeshark)
 
-Stars: 12149
+Stars: 12150
 
-Forks: 559
+Forks: 560
 
 License: Apache License 2.0
 
@@ -29065,9 +29208,9 @@ Repository: [kubesphere/kubesphere](https://github.com/kubesphere/kubesphere)
 
 Author: [kubesphere](https://github.com/kubesphere)
 
-Stars: 17091
+Stars: 17090
 
-Forks: 2749
+Forks: 2747
 
 License: Other
 
@@ -29082,9 +29225,9 @@ Repository: [kubevela/kubevela](https://github.com/kubevela/kubevela)
 
 Author: [kubevela](https://github.com/kubevela)
 
-Stars: 7929
+Stars: 7933
 
-Forks: 1081
+Forks: 1089
 
 License: Apache License 2.0
 
@@ -29099,9 +29242,9 @@ Repository: [kudrykv/latex-yearly-planner](https://github.com/kudrykv/latex-year
 
 Author: [kudrykv](https://github.com/kudrykv)
 
-Stars: 1541
+Stars: 1542
 
-Forks: 245
+Forks: 246
 
 License: MIT License
 
@@ -29116,7 +29259,7 @@ Repository: [kumahq/kuma](https://github.com/kumahq/kuma)
 
 Author: [kumahq](https://github.com/kumahq)
 
-Stars: 4023
+Stars: 4024
 
 Forks: 384
 
@@ -29167,9 +29310,9 @@ Repository: [kyverno/kyverno](https://github.com/kyverno/kyverno)
 
 Author: [kyverno](https://github.com/kyverno)
 
-Stars: 8380
+Stars: 8399
 
-Forks: 1759
+Forks: 1777
 
 License: Apache License 2.0
 
@@ -29184,9 +29327,9 @@ Repository: [labring/sealos](https://github.com/labring/sealos)
 
 Author: [labring](https://github.com/labring)
 
-Stars: 18408
+Stars: 18414
 
-Forks: 2479
+Forks: 2481
 
 License: Other
 
@@ -29269,7 +29412,7 @@ Repository: [laravel/zeropod](https://github.com/laravel/zeropod)
 
 Author: [laravel](https://github.com/laravel)
 
-Stars: 971
+Stars: 972
 
 Forks: 41
 
@@ -30255,7 +30398,7 @@ Repository: [lesismal/nbio](https://github.com/lesismal/nbio)
 
 Author: [lesismal](https://github.com/lesismal)
 
-Stars: 2755
+Stars: 2756
 
 Forks: 187
 
@@ -30323,7 +30466,7 @@ Repository: [liamg/traitor](https://github.com/liamg/traitor)
 
 Author: [liamg](https://github.com/liamg)
 
-Stars: 7161
+Stars: 7160
 
 Forks: 688
 
@@ -30340,9 +30483,9 @@ Repository: [lib/pq](https://github.com/lib/pq)
 
 Author: [lib](https://github.com/lib)
 
-Stars: 9979
+Stars: 9980
 
-Forks: 972
+Forks: 971
 
 License: Other
 
@@ -30357,9 +30500,9 @@ Repository: [libp2p/go-libp2p](https://github.com/libp2p/go-libp2p)
 
 Author: [libp2p](https://github.com/libp2p)
 
-Stars: 6906
+Stars: 6911
 
-Forks: 1308
+Forks: 1307
 
 License: MIT License
 
@@ -30391,13 +30534,13 @@ Repository: [liftbridge-io/liftbridge](https://github.com/liftbridge-io/liftbrid
 
 Author: [liftbridge-io](https://github.com/liftbridge-io)
 
-Stars: 2805
+Stars: 2806
 
-Forks: 117
+Forks: 120
 
 License: Apache License 2.0
 
-Kafka-style message streaming in Go. Built on NATS. Single binary,  no JVM, no ZooKeeper.
+Open source streaming and pipeline engine: durable, replicated streams with native pipelines and connectors, every one free. Single binary, written in Go.
 
 [✅ Return to Go](#go)
 
@@ -30408,9 +30551,9 @@ Repository: [lightningnetwork/lnd](https://github.com/lightningnetwork/lnd)
 
 Author: [lightningnetwork](https://github.com/lightningnetwork)
 
-Stars: 8219
+Stars: 8218
 
-Forks: 2322
+Forks: 2324
 
 License: MIT License
 
@@ -30425,9 +30568,9 @@ Repository: [lima-vm/lima](https://github.com/lima-vm/lima)
 
 Author: [lima-vm](https://github.com/lima-vm)
 
-Stars: 22478
+Stars: 22531
 
-Forks: 1011
+Forks: 1018
 
 License: Apache License 2.0
 
@@ -30476,9 +30619,9 @@ Repository: [linkerd/linkerd2](https://github.com/linkerd/linkerd2)
 
 Author: [linkerd](https://github.com/linkerd)
 
-Stars: 11545
+Stars: 11553
 
-Forks: 1402
+Forks: 1408
 
 License: Apache License 2.0
 
@@ -30495,7 +30638,7 @@ Author: [linweiyuan](https://github.com/linweiyuan)
 
 Stars: 1373
 
-Forks: 402
+Forks: 403
 
 License: MIT License
 
@@ -30510,9 +30653,9 @@ Repository: [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flint
 
 Author: [liquidmetal-dev](https://github.com/liquidmetal-dev)
 
-Stars: 1535
+Stars: 1537
 
-Forks: 78
+Forks: 79
 
 License: Mozilla Public License 2.0
 
@@ -30544,7 +30687,7 @@ Repository: [lithammer/shortuuid](https://github.com/lithammer/shortuuid)
 
 Author: [lithammer](https://github.com/lithammer)
 
-Stars: 1432
+Stars: 1433
 
 Forks: 66
 
@@ -30561,9 +30704,9 @@ Repository: [livekit/livekit](https://github.com/livekit/livekit)
 
 Author: [livekit](https://github.com/livekit)
 
-Stars: 22405
+Stars: 22463
 
-Forks: 2606
+Forks: 2631
 
 License: Apache License 2.0
 
@@ -30595,7 +30738,7 @@ Repository: [llir/llvm](https://github.com/llir/llvm)
 
 Author: [llir](https://github.com/llir)
 
-Stars: 1286
+Stars: 1285
 
 Forks: 85
 
@@ -30612,9 +30755,9 @@ Repository: [lni/dragonboat](https://github.com/lni/dragonboat)
 
 Author: [lni](https://github.com/lni)
 
-Stars: 5330
+Stars: 5331
 
-Forks: 576
+Forks: 577
 
 License: Apache License 2.0
 
@@ -30697,7 +30840,7 @@ Repository: [loov/goda](https://github.com/loov/goda)
 
 Author: [loov](https://github.com/loov)
 
-Stars: 1754
+Stars: 1757
 
 Forks: 51
 
@@ -30782,9 +30925,9 @@ Repository: [loxilb-io/loxilb](https://github.com/loxilb-io/loxilb)
 
 Author: [loxilb-io](https://github.com/loxilb-io)
 
-Stars: 1887
+Stars: 1889
 
-Forks: 159
+Forks: 158
 
 License: Apache License 2.0
 
@@ -30935,9 +31078,9 @@ Repository: [lxc/incus](https://github.com/lxc/incus)
 
 Author: [lxc](https://github.com/lxc)
 
-Stars: 6723
+Stars: 6795
 
-Forks: 533
+Forks: 538
 
 License: Apache License 2.0
 
@@ -30952,9 +31095,9 @@ Repository: [lxzan/gws](https://github.com/lxzan/gws)
 
 Author: [lxzan](https://github.com/lxzan)
 
-Stars: 1813
+Stars: 1812
 
-Forks: 122
+Forks: 124
 
 License: Apache License 2.0
 
@@ -30986,9 +31129,9 @@ Repository: [m1k1o/neko](https://github.com/m1k1o/neko)
 
 Author: [m1k1o](https://github.com/m1k1o)
 
-Stars: 22726
+Stars: 22740
 
-Forks: 1665
+Forks: 1674
 
 License: Apache License 2.0
 
@@ -31037,7 +31180,7 @@ Repository: [maddalax/htmgo](https://github.com/maddalax/htmgo)
 
 Author: [maddalax](https://github.com/maddalax)
 
-Stars: 940
+Stars: 939
 
 Forks: 23
 
@@ -31071,7 +31214,7 @@ Repository: [mailru/easyjson](https://github.com/mailru/easyjson)
 
 Author: [mailru](https://github.com/mailru)
 
-Stars: 4919
+Stars: 4917
 
 Forks: 471
 
@@ -31088,9 +31231,9 @@ Repository: [mandiant/GoReSym](https://github.com/mandiant/GoReSym)
 
 Author: [mandiant](https://github.com/mandiant)
 
-Stars: 1142
+Stars: 1146
 
-Forks: 118
+Forks: 119
 
 License: MIT License
 
@@ -31139,7 +31282,7 @@ Repository: [maragudk/gomponents](https://github.com/maragudk/gomponents)
 
 Author: [maragudk](https://github.com/maragudk)
 
-Stars: 1924
+Stars: 1925
 
 Forks: 60
 
@@ -31173,9 +31316,9 @@ Repository: [markbates/goth](https://github.com/markbates/goth)
 
 Author: [markbates](https://github.com/markbates)
 
-Stars: 6624
+Stars: 6627
 
-Forks: 630
+Forks: 631
 
 License: MIT License
 
@@ -31207,7 +31350,7 @@ Repository: [matrix-org/dendrite](https://github.com/matrix-org/dendrite)
 
 Author: [matrix-org](https://github.com/matrix-org)
 
-Stars: 5613
+Stars: 5611
 
 Forks: 650
 
@@ -31224,7 +31367,7 @@ Repository: [matryer/moq](https://github.com/matryer/moq)
 
 Author: [matryer](https://github.com/matryer)
 
-Stars: 2208
+Stars: 2207
 
 Forks: 140
 
@@ -31309,9 +31452,9 @@ Repository: [mattn/go-runewidth](https://github.com/mattn/go-runewidth)
 
 Author: [mattn](https://github.com/mattn)
 
-Stars: 726
+Stars: 729
 
-Forks: 111
+Forks: 113
 
 License: MIT License
 
@@ -31411,7 +31554,7 @@ Repository: [maxbrunsfeld/counterfeiter](https://github.com/maxbrunsfeld/counter
 
 Author: [maxbrunsfeld](https://github.com/maxbrunsfeld)
 
-Stars: 1149
+Stars: 1148
 
 Forks: 103
 
@@ -31428,7 +31571,7 @@ Repository: [maxence-charriere/go-app](https://github.com/maxence-charriere/go-a
 
 Author: [maxence-charriere](https://github.com/maxence-charriere)
 
-Stars: 8985
+Stars: 8987
 
 Forks: 406
 
@@ -31445,7 +31588,7 @@ Repository: [maxpert/marmot](https://github.com/maxpert/marmot)
 
 Author: [maxpert](https://github.com/maxpert)
 
-Stars: 2832
+Stars: 2834
 
 Forks: 82
 
@@ -31462,7 +31605,7 @@ Repository: [maypok86/otter](https://github.com/maypok86/otter)
 
 Author: [maypok86](https://github.com/maypok86)
 
-Stars: 2711
+Stars: 2715
 
 Forks: 74
 
@@ -31496,7 +31639,7 @@ Repository: [mdempsky/unconvert](https://github.com/mdempsky/unconvert)
 
 Author: [mdempsky](https://github.com/mdempsky)
 
-Stars: 389
+Stars: 390
 
 Forks: 28
 
@@ -31513,7 +31656,7 @@ Repository: [mdlayher/netlink](https://github.com/mdlayher/netlink)
 
 Author: [mdlayher](https://github.com/mdlayher)
 
-Stars: 1087
+Stars: 1092
 
 Forks: 113
 
@@ -31549,7 +31692,7 @@ Author: [meilisearch](https://github.com/meilisearch)
 
 Stars: 684
 
-Forks: 127
+Forks: 128
 
 License: MIT License
 
@@ -31598,9 +31741,9 @@ Repository: [meshery/meshery](https://github.com/meshery/meshery)
 
 Author: [meshery](https://github.com/meshery)
 
-Stars: 12336
+Stars: 12388
 
-Forks: 4277
+Forks: 4342
 
 License: Apache License 2.0
 
@@ -31615,9 +31758,9 @@ Repository: [meta/time](https://github.com/meta/time)
 
 Author: [meta](https://github.com/meta)
 
-Stars: 689
+Stars: 690
 
-Forks: 97
+Forks: 98
 
 License: Apache License 2.0
 
@@ -31649,9 +31792,9 @@ Repository: [metallb/metallb](https://github.com/metallb/metallb)
 
 Author: [metallb](https://github.com/metallb)
 
-Stars: 8415
+Stars: 8424
 
-Forks: 1095
+Forks: 1097
 
 License: Apache License 2.0
 
@@ -31700,7 +31843,7 @@ Repository: [mickael-kerjean/filestash](https://github.com/mickael-kerjean/files
 
 Author: [mickael-kerjean](https://github.com/mickael-kerjean)
 
-Stars: 14928
+Stars: 14943
 
 Forks: 1016
 
@@ -31717,9 +31860,9 @@ Repository: [micro-editor/micro](https://github.com/micro-editor/micro)
 
 Author: [micro-editor](https://github.com/micro-editor)
 
-Stars: 29972
+Stars: 30041
 
-Forks: 1408
+Forks: 1413
 
 License: MIT License
 
@@ -31734,9 +31877,9 @@ Repository: [micro/go-micro](https://github.com/micro/go-micro)
 
 Author: [micro](https://github.com/micro)
 
-Stars: 23076
+Stars: 23073
 
-Forks: 2432
+Forks: 2429
 
 License: Apache License 2.0
 
@@ -31751,7 +31894,7 @@ Repository: [microcosm-cc/bluemonday](https://github.com/microcosm-cc/bluemonday
 
 Author: [microcosm-cc](https://github.com/microcosm-cc)
 
-Stars: 3734
+Stars: 3733
 
 Forks: 204
 
@@ -31770,7 +31913,7 @@ Author: [microsoft](https://github.com/microsoft)
 
 Stars: 434
 
-Forks: 46
+Forks: 47
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -31787,7 +31930,7 @@ Author: [microsoft](https://github.com/microsoft)
 
 Stars: 45
 
-Forks: 6
+Forks: 7
 
 License: MIT License
 
@@ -31802,7 +31945,7 @@ Repository: [microsoft/go-sqlcmd](https://github.com/microsoft/go-sqlcmd)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 620
+Stars: 621
 
 Forks: 98
 
@@ -31819,9 +31962,9 @@ Repository: [microsoft/go-winio](https://github.com/microsoft/go-winio)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 1091
+Stars: 1092
 
-Forks: 219
+Forks: 220
 
 License: MIT License
 
@@ -31836,9 +31979,9 @@ Repository: [miekg/dns](https://github.com/miekg/dns)
 
 Author: [miekg](https://github.com/miekg)
 
-Stars: 8824
+Stars: 8826
 
-Forks: 1238
+Forks: 1242
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -31872,7 +32015,7 @@ Author: [miguelmota](https://github.com/miguelmota)
 
 Stars: 4749
 
-Forks: 526
+Forks: 525
 
 License: MIT License
 
@@ -31921,7 +32064,7 @@ Repository: [miku/zek](https://github.com/miku/zek)
 
 Author: [miku](https://github.com/miku)
 
-Stars: 822
+Stars: 820
 
 Forks: 63
 
@@ -31972,9 +32115,9 @@ Repository: [milvus-io/milvus](https://github.com/milvus-io/milvus)
 
 Author: [milvus-io](https://github.com/milvus-io)
 
-Stars: 46745
+Stars: 46777
 
-Forks: 4344
+Forks: 4352
 
 License: Apache License 2.0
 
@@ -32040,9 +32183,9 @@ Repository: [miniflux/v2](https://github.com/miniflux/v2)
 
 Author: [miniflux](https://github.com/miniflux)
 
-Stars: 9981
+Stars: 9994
 
-Forks: 977
+Forks: 980
 
 License: Apache License 2.0
 
@@ -32076,7 +32219,7 @@ Author: [minio](https://github.com/minio)
 
 Stars: 499
 
-Forks: 132
+Forks: 133
 
 License: GNU Affero General Public License v3.0
 
@@ -32091,9 +32234,9 @@ Repository: [minio/minio](https://github.com/minio/minio)
 
 Author: [minio](https://github.com/minio)
 
-Stars: 61245
+Stars: 61280
 
-Forks: 8366
+Forks: 8394
 
 License: GNU Affero General Public License v3.0
 
@@ -32159,9 +32302,9 @@ Repository: [mislav/hub](https://github.com/mislav/hub)
 
 Author: [mislav](https://github.com/mislav)
 
-Stars: 22959
+Stars: 22957
 
-Forks: 2219
+Forks: 2221
 
 License: MIT License
 
@@ -32176,7 +32319,7 @@ Repository: [mitchellh/go-server-timing](https://github.com/mitchellh/go-server-
 
 Author: [mitchellh](https://github.com/mitchellh)
 
-Stars: 859
+Stars: 860
 
 Forks: 37
 
@@ -32227,7 +32370,7 @@ Repository: [mitchellh/gox](https://github.com/mitchellh/gox)
 
 Author: [mitchellh](https://github.com/mitchellh)
 
-Stars: 4565
+Stars: 4564
 
 Forks: 343
 
@@ -32346,9 +32489,9 @@ Repository: [mjl-/mox](https://github.com/mjl-/mox)
 
 Author: [mjl-](https://github.com/mjl-)
 
-Stars: 5964
+Stars: 5988
 
-Forks: 244
+Forks: 248
 
 License: MIT License
 
@@ -32397,7 +32540,7 @@ Repository: [mmcloughlin/avo](https://github.com/mmcloughlin/avo)
 
 Author: [mmcloughlin](https://github.com/mmcloughlin)
 
-Stars: 2996
+Stars: 2995
 
 Forks: 98
 
@@ -32448,9 +32591,9 @@ Repository: [moby/buildkit](https://github.com/moby/buildkit)
 
 Author: [moby](https://github.com/moby)
 
-Stars: 10442
+Stars: 10451
 
-Forks: 1589
+Forks: 1588
 
 License: Apache License 2.0
 
@@ -32465,9 +32608,9 @@ Repository: [moby/moby](https://github.com/moby/moby)
 
 Author: [moby](https://github.com/moby)
 
-Stars: 72321
+Stars: 72340
 
-Forks: 19342
+Forks: 19394
 
 License: Apache License 2.0
 
@@ -32482,7 +32625,7 @@ Repository: [mochi-mqtt/server](https://github.com/mochi-mqtt/server)
 
 Author: [mochi-mqtt](https://github.com/mochi-mqtt)
 
-Stars: 1969
+Stars: 1970
 
 Forks: 336
 
@@ -32567,7 +32710,7 @@ Repository: [moov-io/iso8583](https://github.com/moov-io/iso8583)
 
 Author: [moov-io](https://github.com/moov-io)
 
-Stars: 540
+Stars: 541
 
 Forks: 169
 
@@ -32601,9 +32744,9 @@ Repository: [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap)
 
 Author: [mostlygeek](https://github.com/mostlygeek)
 
-Stars: 6323
+Stars: 6361
 
-Forks: 552
+Forks: 561
 
 License: MIT License
 
@@ -32618,7 +32761,7 @@ Repository: [moul/quicssh](https://github.com/moul/quicssh)
 
 Author: [moul](https://github.com/moul)
 
-Stars: 867
+Stars: 866
 
 Forks: 47
 
@@ -32686,7 +32829,7 @@ Repository: [mrusme/superhighway84](https://github.com/mrusme/superhighway84)
 
 Author: [mrusme](https://github.com/mrusme)
 
-Stars: 790
+Stars: 791
 
 Forks: 27
 
@@ -32720,9 +32863,9 @@ Repository: [mudler/LocalAI](https://github.com/mudler/LocalAI)
 
 Author: [mudler](https://github.com/mudler)
 
-Stars: 50553
+Stars: 50640
 
-Forks: 4655
+Forks: 4668
 
 License: MIT License
 
@@ -32737,7 +32880,7 @@ Repository: [mudler/edgevpn](https://github.com/mudler/edgevpn)
 
 Author: [mudler](https://github.com/mudler)
 
-Stars: 2095
+Stars: 2098
 
 Forks: 215
 
@@ -32788,9 +32931,9 @@ Repository: [muesli/duf](https://github.com/muesli/duf)
 
 Author: [muesli](https://github.com/muesli)
 
-Stars: 15410
+Stars: 15409
 
-Forks: 479
+Forks: 481
 
 License: Other
 
@@ -32824,7 +32967,7 @@ Author: [muesli](https://github.com/muesli)
 
 Stars: 2032
 
-Forks: 108
+Forks: 109
 
 License: MIT License
 
@@ -32841,7 +32984,7 @@ Author: [multiversx](https://github.com/multiversx)
 
 Stars: 953
 
-Forks: 230
+Forks: 229
 
 License: GNU General Public License v3.0
 
@@ -32890,7 +33033,7 @@ Repository: [mvdan/gofumpt](https://github.com/mvdan/gofumpt)
 
 Author: [mvdan](https://github.com/mvdan)
 
-Stars: 4112
+Stars: 4113
 
 Forks: 137
 
@@ -32907,9 +33050,9 @@ Repository: [mvdan/sh](https://github.com/mvdan/sh)
 
 Author: [mvdan](https://github.com/mvdan)
 
-Stars: 9226
+Stars: 9232
 
-Forks: 465
+Forks: 466
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -32924,7 +33067,7 @@ Repository: [mxschmitt/playwright-go](https://github.com/mxschmitt/playwright-go
 
 Author: [mxschmitt](https://github.com/mxschmitt)
 
-Stars: 3548
+Stars: 3551
 
 Forks: 250
 
@@ -32975,7 +33118,7 @@ Repository: [mytechnotalent/Go-Hacking](https://github.com/mytechnotalent/Go-Hac
 
 Author: [mytechnotalent](https://github.com/mytechnotalent)
 
-Stars: 384
+Stars: 385
 
 Forks: 48
 
@@ -33026,9 +33169,9 @@ Repository: [nakabonne/tstorage](https://github.com/nakabonne/tstorage)
 
 Author: [nakabonne](https://github.com/nakabonne)
 
-Stars: 1257
+Stars: 1256
 
-Forks: 89
+Forks: 90
 
 License: Apache License 2.0
 
@@ -33043,7 +33186,7 @@ Repository: [nalgeon/codapi](https://github.com/nalgeon/codapi)
 
 Author: [nalgeon](https://github.com/nalgeon)
 
-Stars: 2145
+Stars: 2144
 
 Forks: 101
 
@@ -33062,7 +33205,7 @@ Author: [nalgeon](https://github.com/nalgeon)
 
 Stars: 4567
 
-Forks: 135
+Forks: 137
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -33113,7 +33256,7 @@ Author: [nats-io](https://github.com/nats-io)
 
 Stars: 190
 
-Forks: 42
+Forks: 41
 
 License: Apache License 2.0
 
@@ -33128,9 +33271,9 @@ Repository: [nats-io/nats-server](https://github.com/nats-io/nats-server)
 
 Author: [nats-io](https://github.com/nats-io)
 
-Stars: 21153
+Stars: 21265
 
-Forks: 2063
+Forks: 2078
 
 License: Apache License 2.0
 
@@ -33196,9 +33339,9 @@ Repository: [navidrome/navidrome](https://github.com/navidrome/navidrome)
 
 Author: [navidrome](https://github.com/navidrome)
 
-Stars: 24964
+Stars: 25102
 
-Forks: 1843
+Forks: 1859
 
 License: GNU General Public License v3.0
 
@@ -33213,7 +33356,7 @@ Repository: [ncruces/go-sqlite3](https://github.com/ncruces/go-sqlite3)
 
 Author: [ncruces](https://github.com/ncruces)
 
-Stars: 1147
+Stars: 1151
 
 Forks: 44
 
@@ -33230,7 +33373,7 @@ Repository: [ncruces/wasm2go](https://github.com/ncruces/wasm2go)
 
 Author: [ncruces](https://github.com/ncruces)
 
-Stars: 245
+Stars: 246
 
 Forks: 14
 
@@ -33247,7 +33390,7 @@ Repository: [ncruces/zenity](https://github.com/ncruces/zenity)
 
 Author: [ncruces](https://github.com/ncruces)
 
-Stars: 933
+Stars: 936
 
 Forks: 43
 
@@ -33281,9 +33424,9 @@ Repository: [neilotoole/sq](https://github.com/neilotoole/sq)
 
 Author: [neilotoole](https://github.com/neilotoole)
 
-Stars: 2576
+Stars: 2575
 
-Forks: 47
+Forks: 48
 
 License: MIT License
 
@@ -33298,9 +33441,9 @@ Repository: [nektos/act](https://github.com/nektos/act)
 
 Author: [nektos](https://github.com/nektos)
 
-Stars: 72797
+Stars: 72848
 
-Forks: 2122
+Forks: 2128
 
 License: MIT License
 
@@ -33332,9 +33475,9 @@ Repository: [netbirdio/netbird](https://github.com/netbirdio/netbird)
 
 Author: [netbirdio](https://github.com/netbirdio)
 
-Stars: 31287
+Stars: 31432
 
-Forks: 1888
+Forks: 1900
 
 License: Other
 
@@ -33417,7 +33560,7 @@ Repository: [nginx/kubernetes-ingress](https://github.com/nginx/kubernetes-ingre
 
 Author: [nginx](https://github.com/nginx)
 
-Stars: 5110
+Stars: 5111
 
 Forks: 2061
 
@@ -33451,9 +33594,9 @@ Repository: [ngoduykhanh/wireguard-ui](https://github.com/ngoduykhanh/wireguard-
 
 Author: [ngoduykhanh](https://github.com/ngoduykhanh)
 
-Stars: 5163
+Stars: 5162
 
-Forks: 643
+Forks: 642
 
 License: MIT License
 
@@ -33485,7 +33628,7 @@ Repository: [ngrok/ngrok-go](https://github.com/ngrok/ngrok-go)
 
 Author: [ngrok](https://github.com/ngrok)
 
-Stars: 885
+Stars: 884
 
 Forks: 110
 
@@ -33502,7 +33645,7 @@ Repository: [nicholas-fedor/watchtower](https://github.com/nicholas-fedor/watcht
 
 Author: [nicholas-fedor](https://github.com/nicholas-fedor)
 
-Stars: 4892
+Stars: 4924
 
 Forks: 90
 
@@ -33519,7 +33662,7 @@ Repository: [nicksnyder/go-i18n](https://github.com/nicksnyder/go-i18n)
 
 Author: [nicksnyder](https://github.com/nicksnyder)
 
-Stars: 3556
+Stars: 3557
 
 Forks: 287
 
@@ -33553,7 +33696,7 @@ Repository: [nikoksr/notify](https://github.com/nikoksr/notify)
 
 Author: [nikoksr](https://github.com/nikoksr)
 
-Stars: 3935
+Stars: 3934
 
 Forks: 298
 
@@ -33570,7 +33713,7 @@ Repository: [nikolaydubina/go-recipes](https://github.com/nikolaydubina/go-recip
 
 Author: [nikolaydubina](https://github.com/nikolaydubina)
 
-Stars: 4814
+Stars: 4812
 
 Forks: 188
 
@@ -33706,7 +33849,7 @@ Repository: [noborus/ov](https://github.com/noborus/ov)
 
 Author: [noborus](https://github.com/noborus)
 
-Stars: 2054
+Stars: 2055
 
 Forks: 53
 
@@ -33759,7 +33902,7 @@ Author: [nsqio](https://github.com/nsqio)
 
 Stars: 505
 
-Forks: 116
+Forks: 117
 
 License: MIT License
 
@@ -33774,9 +33917,9 @@ Repository: [nsqio/nsq](https://github.com/nsqio/nsq)
 
 Author: [nsqio](https://github.com/nsqio)
 
-Stars: 25781
+Stars: 25782
 
-Forks: 2882
+Forks: 2879
 
 License: MIT License
 
@@ -33791,7 +33934,7 @@ Repository: [nucleuscloud/neosync](https://github.com/nucleuscloud/neosync)
 
 Author: [nucleuscloud](https://github.com/nucleuscloud)
 
-Stars: 4126
+Stars: 4125
 
 Forks: 238
 
@@ -33825,9 +33968,9 @@ Repository: [nutsdb/nutsdb](https://github.com/nutsdb/nutsdb)
 
 Author: [nutsdb](https://github.com/nutsdb)
 
-Stars: 3587
+Stars: 3588
 
-Forks: 351
+Forks: 354
 
 License: Apache License 2.0
 
@@ -33859,9 +34002,9 @@ Repository: [nyaruka/phonenumbers](https://github.com/nyaruka/phonenumbers)
 
 Author: [nyaruka](https://github.com/nyaruka)
 
-Stars: 1613
+Stars: 1614
 
-Forks: 185
+Forks: 184
 
 License: MIT License
 
@@ -33893,9 +34036,9 @@ Repository: [oapi-codegen/oapi-codegen](https://github.com/oapi-codegen/oapi-cod
 
 Author: [oapi-codegen](https://github.com/oapi-codegen)
 
-Stars: 8675
+Stars: 8676
 
-Forks: 1070
+Forks: 1072
 
 License: Apache License 2.0
 
@@ -33910,7 +34053,7 @@ Repository: [oasdiff/oasdiff](https://github.com/oasdiff/oasdiff)
 
 Author: [oasdiff](https://github.com/oasdiff)
 
-Stars: 1478
+Stars: 1485
 
 Forks: 119
 
@@ -33927,9 +34070,9 @@ Repository: [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-p
 
 Author: [oauth2-proxy](https://github.com/oauth2-proxy)
 
-Stars: 15408
+Stars: 15423
 
-Forks: 2272
+Forks: 2278
 
 License: MIT License
 
@@ -33944,7 +34087,7 @@ Repository: [objectbox/objectbox-go](https://github.com/objectbox/objectbox-go)
 
 Author: [objectbox](https://github.com/objectbox)
 
-Stars: 1274
+Stars: 1273
 
 Forks: 51
 
@@ -33961,9 +34104,9 @@ Repository: [ochinchina/supervisord](https://github.com/ochinchina/supervisord)
 
 Author: [ochinchina](https://github.com/ochinchina)
 
-Stars: 4289
+Stars: 4294
 
-Forks: 628
+Forks: 627
 
 License: MIT License
 
@@ -33978,7 +34121,7 @@ Repository: [olahol/melody](https://github.com/olahol/melody)
 
 Author: [olahol](https://github.com/olahol)
 
-Stars: 4077
+Stars: 4076
 
 Forks: 370
 
@@ -33995,7 +34138,7 @@ Repository: [olebedev/when](https://github.com/olebedev/when)
 
 Author: [olebedev](https://github.com/olebedev)
 
-Stars: 1465
+Stars: 1466
 
 Forks: 99
 
@@ -34029,13 +34172,13 @@ Repository: [ollama/ollama](https://github.com/ollama/ollama)
 
 Author: [ollama](https://github.com/ollama)
 
-Stars: 188163
+Stars: 188721
 
-Forks: 19210
+Forks: 19318
 
 License: MIT License
 
-Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
 [✅ Return to Go](#go)
 
@@ -34046,9 +34189,9 @@ Repository: [olric-data/olric](https://github.com/olric-data/olric)
 
 Author: [olric-data](https://github.com/olric-data)
 
-Stars: 3503
+Stars: 3502
 
-Forks: 156
+Forks: 157
 
 License: Apache License 2.0
 
@@ -34065,7 +34208,7 @@ Author: [omissis](https://github.com/omissis)
 
 Stars: 812
 
-Forks: 136
+Forks: 135
 
 License: MIT License
 
@@ -34114,7 +34257,7 @@ Repository: [onflow/flow-go](https://github.com/onflow/flow-go)
 
 Author: [onflow](https://github.com/onflow)
 
-Stars: 576
+Stars: 575
 
 Forks: 217
 
@@ -34131,9 +34274,9 @@ Repository: [open-policy-agent/gatekeeper](https://github.com/open-policy-agent/
 
 Author: [open-policy-agent](https://github.com/open-policy-agent)
 
-Stars: 4303
+Stars: 4305
 
-Forks: 899
+Forks: 902
 
 License: Apache License 2.0
 
@@ -34148,9 +34291,9 @@ Repository: [open-policy-agent/opa](https://github.com/open-policy-agent/opa)
 
 Author: [open-policy-agent](https://github.com/open-policy-agent)
 
-Stars: 12525
+Stars: 12554
 
-Forks: 1840
+Forks: 1815
 
 License: Apache License 2.0
 
@@ -34165,9 +34308,9 @@ Repository: [open-telemetry/opentelemetry-go](https://github.com/open-telemetry/
 
 Author: [open-telemetry](https://github.com/open-telemetry)
 
-Stars: 6617
+Stars: 6621
 
-Forks: 1559
+Forks: 1579
 
 License: Apache License 2.0
 
@@ -34182,9 +34325,9 @@ Repository: [open2b/scriggo](https://github.com/open2b/scriggo)
 
 Author: [open2b](https://github.com/open2b)
 
-Stars: 579
+Stars: 578
 
-Forks: 31
+Forks: 32
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -34199,9 +34342,9 @@ Repository: [opencontainers/runc](https://github.com/opencontainers/runc)
 
 Author: [opencontainers](https://github.com/opencontainers)
 
-Stars: 13584
+Stars: 13598
 
-Forks: 2359
+Forks: 2360
 
 License: Apache License 2.0
 
@@ -34216,9 +34359,9 @@ Repository: [openfga/openfga](https://github.com/openfga/openfga)
 
 Author: [openfga](https://github.com/openfga)
 
-Stars: 6198
+Stars: 6225
 
-Forks: 580
+Forks: 593
 
 License: Apache License 2.0
 
@@ -34267,9 +34410,9 @@ Repository: [openrundev/openrun](https://github.com/openrundev/openrun)
 
 Author: [openrundev](https://github.com/openrundev)
 
-Stars: 1004
+Stars: 1008
 
-Forks: 34
+Forks: 35
 
 License: Apache License 2.0
 
@@ -34318,9 +34461,9 @@ Repository: [openziti/ziti](https://github.com/openziti/ziti)
 
 Author: [openziti](https://github.com/openziti)
 
-Stars: 4509
+Stars: 4522
 
-Forks: 286
+Forks: 287
 
 License: Apache License 2.0
 
@@ -34335,7 +34478,7 @@ Repository: [openziti/zrok](https://github.com/openziti/zrok)
 
 Author: [openziti](https://github.com/openziti)
 
-Stars: 4830
+Stars: 4840
 
 Forks: 233
 
@@ -34352,7 +34495,7 @@ Repository: [operator-framework/operator-sdk](https://github.com/operator-framew
 
 Author: [operator-framework](https://github.com/operator-framework)
 
-Stars: 7694
+Stars: 7697
 
 Forks: 1780
 
@@ -34369,7 +34512,7 @@ Repository: [oramasearch/onnx-go](https://github.com/oramasearch/onnx-go)
 
 Author: [oramasearch](https://github.com/oramasearch)
 
-Stars: 909
+Stars: 908
 
 Forks: 84
 
@@ -34386,9 +34529,9 @@ Repository: [orcaman/concurrent-map](https://github.com/orcaman/concurrent-map)
 
 Author: [orcaman](https://github.com/orcaman)
 
-Stars: 4520
+Stars: 4518
 
-Forks: 557
+Forks: 558
 
 License: MIT License
 
@@ -34437,7 +34580,7 @@ Repository: [ortuman/jackal](https://github.com/ortuman/jackal)
 
 Author: [ortuman](https://github.com/ortuman)
 
-Stars: 1424
+Stars: 1425
 
 Forks: 138
 
@@ -34471,9 +34614,9 @@ Repository: [ory/hydra](https://github.com/ory/hydra)
 
 Author: [ory](https://github.com/ory)
 
-Stars: 17677
+Stars: 17691
 
-Forks: 1634
+Forks: 1633
 
 License: Apache License 2.0
 
@@ -34488,9 +34631,9 @@ Repository: [ory/kratos](https://github.com/ory/kratos)
 
 Author: [ory](https://github.com/ory)
 
-Stars: 13978
+Stars: 14013
 
-Forks: 1223
+Forks: 1226
 
 License: Apache License 2.0
 
@@ -34539,9 +34682,9 @@ Repository: [osrg/gobgp](https://github.com/osrg/gobgp)
 
 Author: [osrg](https://github.com/osrg)
 
-Stars: 4121
+Stars: 4123
 
-Forks: 840
+Forks: 846
 
 License: Apache License 2.0
 
@@ -34607,9 +34750,9 @@ Repository: [owncast/owncast](https://github.com/owncast/owncast)
 
 Author: [owncast](https://github.com/owncast)
 
-Stars: 11705
+Stars: 11711
 
-Forks: 1206
+Forks: 1207
 
 License: MIT License
 
@@ -34624,9 +34767,9 @@ Repository: [oxynote/oxynote](https://github.com/oxynote/oxynote)
 
 Author: [oxynote](https://github.com/oxynote)
 
-Stars: 699
+Stars: 717
 
-Forks: 67
+Forks: 76
 
 License: Apache License 2.0
 
@@ -34658,9 +34801,9 @@ Repository: [panjf2000/gnet](https://github.com/panjf2000/gnet)
 
 Author: [panjf2000](https://github.com/panjf2000)
 
-Stars: 11274
+Stars: 11276
 
-Forks: 1122
+Forks: 1123
 
 License: Apache License 2.0
 
@@ -34677,7 +34820,7 @@ Author: [parca-dev](https://github.com/parca-dev)
 
 Stars: 750
 
-Forks: 93
+Forks: 94
 
 License: Apache License 2.0
 
@@ -34692,9 +34835,9 @@ Repository: [passteque/gluetun](https://github.com/passteque/gluetun)
 
 Author: [passteque](https://github.com/passteque)
 
-Stars: 16200
+Stars: 16258
 
-Forks: 657
+Forks: 659
 
 License: MIT License
 
@@ -34760,7 +34903,7 @@ Repository: [paypal/junodb](https://github.com/paypal/junodb)
 
 Author: [paypal](https://github.com/paypal)
 
-Stars: 2636
+Stars: 2638
 
 Forks: 182
 
@@ -34777,9 +34920,9 @@ Repository: [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu)
 
 Author: [pdfcpu](https://github.com/pdfcpu)
 
-Stars: 8922
+Stars: 8928
 
-Forks: 654
+Forks: 656
 
 License: Apache License 2.0
 
@@ -34828,7 +34971,7 @@ Repository: [pemistahl/lingua-go](https://github.com/pemistahl/lingua-go)
 
 Author: [pemistahl](https://github.com/pemistahl)
 
-Stars: 1371
+Stars: 1372
 
 Forks: 81
 
@@ -34862,7 +35005,7 @@ Repository: [perkeep/perkeep](https://github.com/perkeep/perkeep)
 
 Author: [perkeep](https://github.com/perkeep)
 
-Stars: 7279
+Stars: 7284
 
 Forks: 491
 
@@ -34879,7 +35022,7 @@ Repository: [peterbourgon/diskv](https://github.com/peterbourgon/diskv)
 
 Author: [peterbourgon](https://github.com/peterbourgon)
 
-Stars: 1456
+Stars: 1455
 
 Forks: 115
 
@@ -34964,7 +35107,7 @@ Repository: [pgvector/pgvector-go](https://github.com/pgvector/pgvector-go)
 
 Author: [pgvector](https://github.com/pgvector)
 
-Stars: 357
+Stars: 359
 
 Forks: 16
 
@@ -35032,9 +35175,9 @@ Repository: [photoprism/photoprism](https://github.com/photoprism/photoprism)
 
 Author: [photoprism](https://github.com/photoprism)
 
-Stars: 40481
+Stars: 40502
 
-Forks: 2344
+Forks: 2346
 
 License: Other
 
@@ -35049,9 +35192,9 @@ Repository: [php/frankenphp](https://github.com/php/frankenphp)
 
 Author: [php](https://github.com/php)
 
-Stars: 11560
+Stars: 11570
 
-Forks: 518
+Forks: 522
 
 License: MIT License
 
@@ -35100,9 +35243,9 @@ Repository: [pierrec/lz4](https://github.com/pierrec/lz4)
 
 Author: [pierrec](https://github.com/pierrec)
 
-Stars: 974
+Stars: 975
 
-Forks: 164
+Forks: 165
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -35168,9 +35311,9 @@ Repository: [pingcap/tidb](https://github.com/pingcap/tidb)
 
 Author: [pingcap](https://github.com/pingcap)
 
-Stars: 40778
+Stars: 40795
 
-Forks: 6308
+Forks: 6321
 
 License: Apache License 2.0
 
@@ -35185,9 +35328,9 @@ Repository: [pion/ice](https://github.com/pion/ice)
 
 Author: [pion](https://github.com/pion)
 
-Stars: 631
+Stars: 632
 
-Forks: 245
+Forks: 247
 
 License: MIT License
 
@@ -35202,7 +35345,7 @@ Repository: [pion/opus](https://github.com/pion/opus)
 
 Author: [pion](https://github.com/pion)
 
-Stars: 562
+Stars: 563
 
 Forks: 38
 
@@ -35219,7 +35362,7 @@ Repository: [pion/stun](https://github.com/pion/stun)
 
 Author: [pion](https://github.com/pion)
 
-Stars: 867
+Stars: 870
 
 Forks: 125
 
@@ -35253,9 +35396,9 @@ Repository: [pion/webrtc](https://github.com/pion/webrtc)
 
 Author: [pion](https://github.com/pion)
 
-Stars: 16927
+Stars: 16935
 
-Forks: 1932
+Forks: 1931
 
 License: MIT License
 
@@ -35287,7 +35430,7 @@ Repository: [piqoni/cast-text](https://github.com/piqoni/cast-text)
 
 Author: [piqoni](https://github.com/piqoni)
 
-Stars: 163
+Stars: 162
 
 Forks: 5
 
@@ -35391,7 +35534,7 @@ Author: [pkoukk](https://github.com/pkoukk)
 
 Stars: 959
 
-Forks: 107
+Forks: 108
 
 License: MIT License
 
@@ -35408,7 +35551,7 @@ Author: [pkujhd](https://github.com/pkujhd)
 
 Stars: 581
 
-Forks: 68
+Forks: 69
 
 License: Apache License 2.0
 
@@ -35423,9 +35566,9 @@ Repository: [planetscale/vtprotobuf](https://github.com/planetscale/vtprotobuf)
 
 Author: [planetscale](https://github.com/planetscale)
 
-Stars: 1133
+Stars: 1134
 
-Forks: 114
+Forks: 113
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -35491,9 +35634,9 @@ Repository: [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase)
 
 Author: [pocketbase](https://github.com/pocketbase)
 
-Stars: 61573
+Stars: 61611
 
-Forks: 3757
+Forks: 3767
 
 License: MIT License
 
@@ -35508,9 +35651,9 @@ Repository: [podman-container-tools/buildah](https://github.com/podman-container
 
 Author: [podman-container-tools](https://github.com/podman-container-tools)
 
-Stars: 9202
+Stars: 9210
 
-Forks: 951
+Forks: 954
 
 License: Apache License 2.0
 
@@ -35525,9 +35668,9 @@ Repository: [podman-container-tools/podman](https://github.com/podman-container-
 
 Author: [podman-container-tools](https://github.com/podman-container-tools)
 
-Stars: 33396
+Stars: 33437
 
-Forks: 3489
+Forks: 3493
 
 License: Apache License 2.0
 
@@ -35593,7 +35736,7 @@ Repository: [pojntfx/weron](https://github.com/pojntfx/weron)
 
 Author: [pojntfx](https://github.com/pojntfx)
 
-Stars: 2117
+Stars: 2116
 
 Forks: 81
 
@@ -35610,9 +35753,9 @@ Repository: [polarsignals/frostdb](https://github.com/polarsignals/frostdb)
 
 Author: [polarsignals](https://github.com/polarsignals)
 
-Stars: 1552
+Stars: 1553
 
-Forks: 82
+Forks: 83
 
 License: Apache License 2.0
 
@@ -35712,7 +35855,7 @@ Repository: [prathyushnallamothu/swarmgo](https://github.com/prathyushnallamothu
 
 Author: [prathyushnallamothu](https://github.com/prathyushnallamothu)
 
-Stars: 359
+Stars: 360
 
 Forks: 42
 
@@ -35729,9 +35872,9 @@ Repository: [pressly/goose](https://github.com/pressly/goose)
 
 Author: [pressly](https://github.com/pressly)
 
-Stars: 11770
+Stars: 11811
 
-Forks: 836
+Forks: 874
 
 License: Other
 
@@ -35746,9 +35889,9 @@ Repository: [prest/prest](https://github.com/prest/prest)
 
 Author: [prest](https://github.com/prest)
 
-Stars: 4642
+Stars: 4638
 
-Forks: 327
+Forks: 328
 
 License: MIT License
 
@@ -35780,7 +35923,7 @@ Repository: [progrium/darwinkit](https://github.com/progrium/darwinkit)
 
 Author: [progrium](https://github.com/progrium)
 
-Stars: 5441
+Stars: 5443
 
 Forks: 179
 
@@ -35797,7 +35940,7 @@ Repository: [projectcalico/calico](https://github.com/projectcalico/calico)
 
 Author: [projectcalico](https://github.com/projectcalico)
 
-Stars: 7433
+Stars: 7440
 
 Forks: 1626
 
@@ -35814,9 +35957,9 @@ Repository: [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx)
 
 Author: [projectdiscovery](https://github.com/projectdiscovery)
 
-Stars: 10660
+Stars: 10681
 
-Forks: 1137
+Forks: 1145
 
 License: MIT License
 
@@ -35831,9 +35974,9 @@ Repository: [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei
 
 Author: [projectdiscovery](https://github.com/projectdiscovery)
 
-Stars: 33301
+Stars: 33482
 
-Forks: 4073
+Forks: 4098
 
 License: MIT License
 
@@ -35850,7 +35993,7 @@ Author: [protocolbuffers](https://github.com/protocolbuffers)
 
 Stars: 3368
 
-Forks: 483
+Forks: 484
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -35899,7 +36042,7 @@ Repository: [pseudomuto/protoc-gen-doc](https://github.com/pseudomuto/protoc-gen
 
 Author: [pseudomuto](https://github.com/pseudomuto)
 
-Stars: 2845
+Stars: 2846
 
 Forks: 489
 
@@ -35969,7 +36112,7 @@ Author: [puzpuzpuz](https://github.com/puzpuzpuz)
 
 Stars: 1739
 
-Forks: 76
+Forks: 77
 
 License: Apache License 2.0
 
@@ -36001,7 +36144,7 @@ Repository: [qax-os/excelize](https://github.com/qax-os/excelize)
 
 Author: [qax-os](https://github.com/qax-os)
 
-Stars: 21156
+Stars: 21160
 
 Forks: 2005
 
@@ -36069,7 +36212,7 @@ Repository: [quasilyte/go-ruleguard](https://github.com/quasilyte/go-ruleguard)
 
 Author: [quasilyte](https://github.com/quasilyte)
 
-Stars: 880
+Stars: 882
 
 Forks: 42
 
@@ -36086,9 +36229,9 @@ Repository: [quic-go/quic-go](https://github.com/quic-go/quic-go)
 
 Author: [quic-go](https://github.com/quic-go)
 
-Stars: 11853
+Stars: 11865
 
-Forks: 1720
+Forks: 1725
 
 License: MIT License
 
@@ -36103,9 +36246,9 @@ Repository: [quic-go/webtransport-go](https://github.com/quic-go/webtransport-go
 
 Author: [quic-go](https://github.com/quic-go)
 
-Stars: 519
+Stars: 520
 
-Forks: 91
+Forks: 92
 
 License: MIT License
 
@@ -36137,9 +36280,9 @@ Repository: [rabbitmq/amqp091-go](https://github.com/rabbitmq/amqp091-go)
 
 Author: [rabbitmq](https://github.com/rabbitmq)
 
-Stars: 2047
+Stars: 2046
 
-Forks: 188
+Forks: 189
 
 License: Other
 
@@ -36205,7 +36348,7 @@ Repository: [rakyll/hey](https://github.com/rakyll/hey)
 
 Author: [rakyll](https://github.com/rakyll)
 
-Stars: 20809
+Stars: 20816
 
 Forks: 1326
 
@@ -36222,9 +36365,9 @@ Repository: [rancher/rancher](https://github.com/rancher/rancher)
 
 Author: [rancher](https://github.com/rancher)
 
-Stars: 26081
+Stars: 26098
 
-Forks: 3233
+Forks: 3239
 
 License: Apache License 2.0
 
@@ -36256,9 +36399,9 @@ Repository: [rclone/rclone](https://github.com/rclone/rclone)
 
 Author: [rclone](https://github.com/rclone)
 
-Stars: 61281
+Stars: 61427
 
-Forks: 5744
+Forks: 5784
 
 License: MIT License
 
@@ -36273,9 +36416,9 @@ Repository: [rcrowley/go-metrics](https://github.com/rcrowley/go-metrics)
 
 Author: [rcrowley](https://github.com/rcrowley)
 
-Stars: 3457
+Stars: 3461
 
-Forks: 491
+Forks: 493
 
 License: Other
 
@@ -36358,9 +36501,9 @@ Repository: [redis/go-redis](https://github.com/redis/go-redis)
 
 Author: [redis](https://github.com/redis)
 
-Stars: 22288
+Stars: 22295
 
-Forks: 2653
+Forks: 2656
 
 License: BSD 2-Clause "Simplified" License
 
@@ -36375,9 +36518,9 @@ Repository: [redis/rueidis](https://github.com/redis/rueidis)
 
 Author: [redis](https://github.com/redis)
 
-Stars: 2994
+Stars: 2995
 
-Forks: 280
+Forks: 281
 
 License: Apache License 2.0
 
@@ -36392,9 +36535,9 @@ Repository: [redpanda-data/connect](https://github.com/redpanda-data/connect)
 
 Author: [redpanda-data](https://github.com/redpanda-data)
 
-Stars: 8810
+Stars: 8817
 
-Forks: 985
+Forks: 984
 
 License: Other
 
@@ -36409,7 +36552,7 @@ Repository: [refaktor/rye](https://github.com/refaktor/rye)
 
 Author: [refaktor](https://github.com/refaktor)
 
-Stars: 711
+Stars: 712
 
 Forks: 33
 
@@ -36426,9 +36569,9 @@ Repository: [refraction-networking/uquic](https://github.com/refraction-networki
 
 Author: [refraction-networking](https://github.com/refraction-networking)
 
-Stars: 80
+Stars: 81
 
-Forks: 15
+Forks: 16
 
 License: MIT License
 
@@ -36443,9 +36586,9 @@ Repository: [refraction-networking/utls](https://github.com/refraction-networkin
 
 Author: [refraction-networking](https://github.com/refraction-networking)
 
-Stars: 2655
+Stars: 2661
 
-Forks: 413
+Forks: 415
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -36494,9 +36637,9 @@ Repository: [restic/restic](https://github.com/restic/restic)
 
 Author: [restic](https://github.com/restic)
 
-Stars: 37462
+Stars: 37606
 
-Forks: 2000
+Forks: 2011
 
 License: BSD 2-Clause "Simplified" License
 
@@ -36530,7 +36673,7 @@ Author: [reugn](https://github.com/reugn)
 
 Stars: 2015
 
-Forks: 102
+Forks: 103
 
 License: MIT License
 
@@ -36545,9 +36688,9 @@ Repository: [reviewdog/reviewdog](https://github.com/reviewdog/reviewdog)
 
 Author: [reviewdog](https://github.com/reviewdog)
 
-Stars: 9765
+Stars: 9781
 
-Forks: 518
+Forks: 519
 
 License: MIT License
 
@@ -36562,9 +36705,9 @@ Repository: [revive-lint/revive](https://github.com/revive-lint/revive)
 
 Author: [revive-lint](https://github.com/revive-lint)
 
-Stars: 5571
+Stars: 5575
 
-Forks: 336
+Forks: 335
 
 License: MIT License
 
@@ -36579,9 +36722,9 @@ Repository: [rfjakob/gocryptfs](https://github.com/rfjakob/gocryptfs)
 
 Author: [rfjakob](https://github.com/rfjakob)
 
-Stars: 4796
+Stars: 4811
 
-Forks: 313
+Forks: 314
 
 License: MIT License
 
@@ -36613,7 +36756,7 @@ Repository: [rh12503/triangula](https://github.com/rh12503/triangula)
 
 Author: [rh12503](https://github.com/rh12503)
 
-Stars: 3877
+Stars: 3879
 
 Forks: 120
 
@@ -36647,7 +36790,7 @@ Repository: [richardwilkes/unison](https://github.com/richardwilkes/unison)
 
 Author: [richardwilkes](https://github.com/richardwilkes)
 
-Stars: 353
+Stars: 355
 
 Forks: 20
 
@@ -36664,9 +36807,9 @@ Repository: [riverqueue/river](https://github.com/riverqueue/river)
 
 Author: [riverqueue](https://github.com/riverqueue)
 
-Stars: 5945
+Stars: 5965
 
-Forks: 207
+Forks: 210
 
 License: Mozilla Public License 2.0
 
@@ -36681,9 +36824,9 @@ Repository: [rivo/tview](https://github.com/rivo/tview)
 
 Author: [rivo](https://github.com/rivo)
 
-Stars: 14163
+Stars: 14165
 
-Forks: 700
+Forks: 701
 
 License: MIT License
 
@@ -36766,9 +36909,9 @@ Repository: [roadrunner-server/roadrunner](https://github.com/roadrunner-server/
 
 Author: [roadrunner-server](https://github.com/roadrunner-server)
 
-Stars: 8527
+Stars: 8523
 
-Forks: 427
+Forks: 428
 
 License: MIT License
 
@@ -36851,7 +36994,7 @@ Repository: [robpike/lisp](https://github.com/robpike/lisp)
 
 Author: [robpike](https://github.com/robpike)
 
-Stars: 1006
+Stars: 1005
 
 Forks: 52
 
@@ -36919,9 +37062,9 @@ Repository: [rodrigo-brito/ninjabot](https://github.com/rodrigo-brito/ninjabot)
 
 Author: [rodrigo-brito](https://github.com/rodrigo-brito)
 
-Stars: 1636
+Stars: 1637
 
-Forks: 200
+Forks: 201
 
 License: MIT License
 
@@ -36936,7 +37079,7 @@ Repository: [rogpeppe/go-internal](https://github.com/rogpeppe/go-internal)
 
 Author: [rogpeppe](https://github.com/rogpeppe)
 
-Stars: 1000
+Stars: 1001
 
 Forks: 97
 
@@ -36987,9 +37130,9 @@ Repository: [rook/rook](https://github.com/rook/rook)
 
 Author: [rook](https://github.com/rook)
 
-Stars: 13718
+Stars: 13726
 
-Forks: 2881
+Forks: 2885
 
 License: Apache License 2.0
 
@@ -37021,9 +37164,9 @@ Repository: [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProx
 
 Author: [router-for-me](https://github.com/router-for-me)
 
-Stars: 59499
+Stars: 59825
 
-Forks: 9142
+Forks: 9183
 
 License: MIT License
 
@@ -37038,9 +37181,9 @@ Repository: [rqlite/rqlite](https://github.com/rqlite/rqlite)
 
 Author: [rqlite](https://github.com/rqlite)
 
-Stars: 17976
+Stars: 17984
 
-Forks: 830
+Forks: 832
 
 License: MIT License
 
@@ -37072,9 +37215,9 @@ Repository: [rs/zerolog](https://github.com/rs/zerolog)
 
 Author: [rs](https://github.com/rs)
 
-Stars: 12539
+Stars: 12535
 
-Forks: 755
+Forks: 821
 
 License: MIT License
 
@@ -37091,7 +37234,7 @@ Author: [rsc](https://github.com/rsc)
 
 Stars: 1984
 
-Forks: 180
+Forks: 179
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -37208,9 +37351,9 @@ Repository: [rsxdalv/TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI)
 
 Author: [rsxdalv](https://github.com/rsxdalv)
 
-Stars: 3318
+Stars: 3320
 
-Forks: 338
+Forks: 337
 
 License: MIT License
 
@@ -37261,7 +37404,7 @@ Author: [runfinch](https://github.com/runfinch)
 
 Stars: 4085
 
-Forks: 117
+Forks: 118
 
 License: Apache License 2.0
 
@@ -37293,7 +37436,7 @@ Repository: [rzane/docker2exe](https://github.com/rzane/docker2exe)
 
 Author: [rzane](https://github.com/rzane)
 
-Stars: 2292
+Stars: 2291
 
 Forks: 108
 
@@ -37344,7 +37487,7 @@ Repository: [sablierapp/sablier](https://github.com/sablierapp/sablier)
 
 Author: [sablierapp](https://github.com/sablierapp)
 
-Stars: 3154
+Stars: 3160
 
 Forks: 109
 
@@ -37412,7 +37555,7 @@ Repository: [samber/do](https://github.com/samber/do)
 
 Author: [samber](https://github.com/samber)
 
-Stars: 2840
+Stars: 2842
 
 Forks: 113
 
@@ -37431,7 +37574,7 @@ Author: [samber](https://github.com/samber)
 
 Stars: 21455
 
-Forks: 971
+Forks: 974
 
 License: MIT License
 
@@ -37463,7 +37606,7 @@ Repository: [sandialabs/wiretap](https://github.com/sandialabs/wiretap)
 
 Author: [sandialabs](https://github.com/sandialabs)
 
-Stars: 1126
+Stars: 1136
 
 Forks: 47
 
@@ -37497,9 +37640,9 @@ Repository: [sardanioss/httpcloak](https://github.com/sardanioss/httpcloak)
 
 Author: [sardanioss](https://github.com/sardanioss)
 
-Stars: 1393
+Stars: 1398
 
-Forks: 103
+Forks: 105
 
 License: MIT License
 
@@ -37514,9 +37657,9 @@ Repository: [savedra1/clipse](https://github.com/savedra1/clipse)
 
 Author: [savedra1](https://github.com/savedra1)
 
-Stars: 1062
+Stars: 1063
 
-Forks: 60
+Forks: 61
 
 License: MIT License
 
@@ -37599,9 +37742,9 @@ Repository: [schollz/croc](https://github.com/schollz/croc)
 
 Author: [schollz](https://github.com/schollz)
 
-Stars: 41055
+Stars: 41090
 
-Forks: 1665
+Forks: 1669
 
 License: MIT License
 
@@ -37633,7 +37776,7 @@ Repository: [schollz/progressbar](https://github.com/schollz/progressbar)
 
 Author: [schollz](https://github.com/schollz)
 
-Stars: 4704
+Stars: 4703
 
 Forks: 267
 
@@ -37650,7 +37793,7 @@ Repository: [sclevine/yj](https://github.com/sclevine/yj)
 
 Author: [sclevine](https://github.com/sclevine)
 
-Stars: 1059
+Stars: 1060
 
 Forks: 62
 
@@ -37667,7 +37810,7 @@ Repository: [scylladb/gocqlx](https://github.com/scylladb/gocqlx)
 
 Author: [scylladb](https://github.com/scylladb)
 
-Stars: 1034
+Stars: 1033
 
 Forks: 133
 
@@ -37735,9 +37878,9 @@ Repository: [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs)
 
 Author: [seaweedfs](https://github.com/seaweedfs)
 
-Stars: 36264
+Stars: 36349
 
-Forks: 3139
+Forks: 3150
 
 License: Apache License 2.0
 
@@ -37752,9 +37895,9 @@ Repository: [securego/gosec](https://github.com/securego/gosec)
 
 Author: [securego](https://github.com/securego)
 
-Stars: 9024
+Stars: 9031
 
-Forks: 747
+Forks: 752
 
 License: Apache License 2.0
 
@@ -37769,7 +37912,7 @@ Repository: [securitybunker/databunker](https://github.com/securitybunker/databu
 
 Author: [securitybunker](https://github.com/securitybunker)
 
-Stars: 1499
+Stars: 1500
 
 Forks: 104
 
@@ -37805,7 +37948,7 @@ Author: [segmentio](https://github.com/segmentio)
 
 Stars: 1055
 
-Forks: 69
+Forks: 70
 
 License: MIT License
 
@@ -37837,9 +37980,9 @@ Repository: [segmentio/kafka-go](https://github.com/segmentio/kafka-go)
 
 Author: [segmentio](https://github.com/segmentio)
 
-Stars: 8645
+Stars: 8644
 
-Forks: 880
+Forks: 881
 
 License: MIT License
 
@@ -37854,9 +37997,9 @@ Repository: [sensepost/gowitness](https://github.com/sensepost/gowitness)
 
 Author: [sensepost](https://github.com/sensepost)
 
-Stars: 4569
+Stars: 4571
 
-Forks: 456
+Forks: 458
 
 License: GNU General Public License v3.0
 
@@ -37905,9 +38048,9 @@ Repository: [shamaton/msgpack](https://github.com/shamaton/msgpack)
 
 Author: [shamaton](https://github.com/shamaton)
 
-Stars: 191
+Stars: 192
 
-Forks: 23
+Forks: 22
 
 License: MIT License
 
@@ -38024,9 +38167,9 @@ Repository: [shirou/gopsutil](https://github.com/shirou/gopsutil)
 
 Author: [shirou](https://github.com/shirou)
 
-Stars: 11945
+Stars: 11943
 
-Forks: 1697
+Forks: 1698
 
 License: Other
 
@@ -38058,7 +38201,7 @@ Repository: [shizunge/endlessh-go](https://github.com/shizunge/endlessh-go)
 
 Author: [shizunge](https://github.com/shizunge)
 
-Stars: 1468
+Stars: 1472
 
 Forks: 57
 
@@ -38092,9 +38235,9 @@ Repository: [shopspring/decimal](https://github.com/shopspring/decimal)
 
 Author: [shopspring](https://github.com/shopspring)
 
-Stars: 7529
+Stars: 7533
 
-Forks: 698
+Forks: 699
 
 License: Other
 
@@ -38160,9 +38303,9 @@ Repository: [siderolabs/talos](https://github.com/siderolabs/talos)
 
 Author: [siderolabs](https://github.com/siderolabs)
 
-Stars: 11596
+Stars: 11618
 
-Forks: 957
+Forks: 959
 
 License: Mozilla Public License 2.0
 
@@ -38177,9 +38320,9 @@ Repository: [sigstore/cosign](https://github.com/sigstore/cosign)
 
 Author: [sigstore](https://github.com/sigstore)
 
-Stars: 6476
+Stars: 6495
 
-Forks: 851
+Forks: 860
 
 License: Apache License 2.0
 
@@ -38194,9 +38337,9 @@ Repository: [sigstore/fulcio](https://github.com/sigstore/fulcio)
 
 Author: [sigstore](https://github.com/sigstore)
 
-Stars: 901
+Stars: 904
 
-Forks: 198
+Forks: 201
 
 License: Apache License 2.0
 
@@ -38211,9 +38354,9 @@ Repository: [sigstore/rekor](https://github.com/sigstore/rekor)
 
 Author: [sigstore](https://github.com/sigstore)
 
-Stars: 1238
+Stars: 1240
 
-Forks: 236
+Forks: 238
 
 License: Apache License 2.0
 
@@ -38262,9 +38405,9 @@ Repository: [sipeed/picoclaw](https://github.com/sipeed/picoclaw)
 
 Author: [sipeed](https://github.com/sipeed)
 
-Stars: 30169
+Stars: 30181
 
-Forks: 4400
+Forks: 4393
 
 License: MIT License
 
@@ -38347,7 +38490,7 @@ Repository: [skatkov/devtui](https://github.com/skatkov/devtui)
 
 Author: [skatkov](https://github.com/skatkov)
 
-Stars: 557
+Stars: 558
 
 Forks: 30
 
@@ -38364,9 +38507,9 @@ Repository: [skip2/go-qrcode](https://github.com/skip2/go-qrcode)
 
 Author: [skip2](https://github.com/skip2)
 
-Stars: 3019
+Stars: 3018
 
-Forks: 369
+Forks: 368
 
 License: MIT License
 
@@ -38398,9 +38541,9 @@ Repository: [slackhq/nebula](https://github.com/slackhq/nebula)
 
 Author: [slackhq](https://github.com/slackhq)
 
-Stars: 18559
+Stars: 18587
 
-Forks: 1208
+Forks: 1209
 
 License: MIT License
 
@@ -38468,7 +38611,7 @@ Author: [smallnest](https://github.com/smallnest)
 
 Stars: 651
 
-Forks: 73
+Forks: 71
 
 License: MIT License
 
@@ -38483,9 +38626,9 @@ Repository: [smallnest/rpcx](https://github.com/smallnest/rpcx)
 
 Author: [smallnest](https://github.com/smallnest)
 
-Stars: 8315
+Stars: 8314
 
-Forks: 1173
+Forks: 1170
 
 License: Other
 
@@ -38500,7 +38643,7 @@ Repository: [smartcontractkit/chainlink](https://github.com/smartcontractkit/cha
 
 Author: [smartcontractkit](https://github.com/smartcontractkit)
 
-Stars: 8251
+Stars: 8249
 
 Forks: 1989
 
@@ -38534,7 +38677,7 @@ Repository: [smartystreets/goconvey](https://github.com/smartystreets/goconvey)
 
 Author: [smartystreets](https://github.com/smartystreets)
 
-Stars: 8396
+Stars: 8395
 
 Forks: 557
 
@@ -38551,9 +38694,9 @@ Repository: [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad)
 
 Author: [smtg-ai](https://github.com/smtg-ai)
 
-Stars: 8870
+Stars: 8900
 
-Forks: 641
+Forks: 640
 
 License: GNU Affero General Public License v3.0
 
@@ -38568,9 +38711,9 @@ Repository: [snail007/goproxy](https://github.com/snail007/goproxy)
 
 Author: [snail007](https://github.com/snail007)
 
-Stars: 17159
+Stars: 17155
 
-Forks: 3084
+Forks: 3083
 
 License: GNU General Public License v3.0
 
@@ -38893,7 +39036,7 @@ Author: [songgao](https://github.com/songgao)
 
 Stars: 2167
 
-Forks: 325
+Forks: 324
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -38925,7 +39068,7 @@ Repository: [sony/sonyflake](https://github.com/sony/sonyflake)
 
 Author: [sony](https://github.com/sony)
 
-Stars: 4422
+Stars: 4423
 
 Forks: 332
 
@@ -38959,9 +39102,9 @@ Repository: [soundcloud/roshi](https://github.com/soundcloud/roshi)
 
 Author: [soundcloud](https://github.com/soundcloud)
 
-Stars: 3174
+Stars: 3173
 
-Forks: 153
+Forks: 154
 
 License: BSD 2-Clause "Simplified" License
 
@@ -38976,9 +39119,9 @@ Repository: [sourcegraph/conc](https://github.com/sourcegraph/conc)
 
 Author: [sourcegraph](https://github.com/sourcegraph)
 
-Stars: 10437
+Stars: 10433
 
-Forks: 365
+Forks: 367
 
 License: MIT License
 
@@ -38993,7 +39136,7 @@ Repository: [sourcegraph/sourcegraph-public-snapshot](https://github.com/sourceg
 
 Author: [sourcegraph](https://github.com/sourcegraph)
 
-Stars: 10276
+Stars: 10274
 
 Forks: 1377
 
@@ -39010,9 +39153,9 @@ Repository: [sourcegraph/zoekt](https://github.com/sourcegraph/zoekt)
 
 Author: [sourcegraph](https://github.com/sourcegraph)
 
-Stars: 2097
+Stars: 2105
 
-Forks: 269
+Forks: 270
 
 License: Apache License 2.0
 
@@ -39044,7 +39187,7 @@ Repository: [soypat/gopherlings](https://github.com/soypat/gopherlings)
 
 Author: [soypat](https://github.com/soypat)
 
-Stars: 737
+Stars: 736
 
 Forks: 47
 
@@ -39146,9 +39289,9 @@ Repository: [spf13/afero](https://github.com/spf13/afero)
 
 Author: [spf13](https://github.com/spf13)
 
-Stars: 6730
+Stars: 6729
 
-Forks: 611
+Forks: 610
 
 License: Apache License 2.0
 
@@ -39163,9 +39306,9 @@ Repository: [spf13/pflag](https://github.com/spf13/pflag)
 
 Author: [spf13](https://github.com/spf13)
 
-Stars: 2788
+Stars: 2789
 
-Forks: 508
+Forks: 557
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -39180,9 +39323,9 @@ Repository: [spf13/viper](https://github.com/spf13/viper)
 
 Author: [spf13](https://github.com/spf13)
 
-Stars: 30552
+Stars: 30581
 
-Forks: 2296
+Forks: 2358
 
 License: MIT License
 
@@ -39214,9 +39357,9 @@ Repository: [sqlc-dev/sqlc](https://github.com/sqlc-dev/sqlc)
 
 Author: [sqlc-dev](https://github.com/sqlc-dev)
 
-Stars: 18501
+Stars: 18549
 
-Forks: 1213
+Forks: 1286
 
 License: MIT License
 
@@ -39231,7 +39374,7 @@ Repository: [sqshq/sampler](https://github.com/sqshq/sampler)
 
 Author: [sqshq](https://github.com/sqshq)
 
-Stars: 14822
+Stars: 14823
 
 Forks: 671
 
@@ -39299,7 +39442,7 @@ Repository: [srwiley/oksvg](https://github.com/srwiley/oksvg)
 
 Author: [srwiley](https://github.com/srwiley)
 
-Stars: 185
+Stars: 186
 
 Forks: 53
 
@@ -39316,7 +39459,7 @@ Repository: [srwiley/rasterx](https://github.com/srwiley/rasterx)
 
 Author: [srwiley](https://github.com/srwiley)
 
-Stars: 150
+Stars: 151
 
 Forks: 18
 
@@ -39350,9 +39493,9 @@ Repository: [stakater/Reloader](https://github.com/stakater/Reloader)
 
 Author: [stakater](https://github.com/stakater)
 
-Stars: 10598
+Stars: 10609
 
-Forks: 686
+Forks: 688
 
 License: Apache License 2.0
 
@@ -39367,7 +39510,7 @@ Repository: [staticbackendhq/core](https://github.com/staticbackendhq/core)
 
 Author: [staticbackendhq](https://github.com/staticbackendhq)
 
-Stars: 744
+Stars: 745
 
 Forks: 71
 
@@ -39384,7 +39527,7 @@ Repository: [statping-ng/statping-ng](https://github.com/statping-ng/statping-ng
 
 Author: [statping-ng](https://github.com/statping-ng)
 
-Stars: 1994
+Stars: 1995
 
 Forks: 181
 
@@ -39401,7 +39544,7 @@ Repository: [steebchen/prisma-client-go](https://github.com/steebchen/prisma-cli
 
 Author: [steebchen](https://github.com/steebchen)
 
-Stars: 2269
+Stars: 2268
 
 Forks: 102
 
@@ -39418,9 +39561,9 @@ Repository: [stefanprodan/podinfo](https://github.com/stefanprodan/podinfo)
 
 Author: [stefanprodan](https://github.com/stefanprodan)
 
-Stars: 6050
+Stars: 6056
 
-Forks: 1908
+Forks: 1912
 
 License: Apache License 2.0
 
@@ -39435,9 +39578,9 @@ Repository: [stephenafamo/bob](https://github.com/stephenafamo/bob)
 
 Author: [stephenafamo](https://github.com/stephenafamo)
 
-Stars: 1806
+Stars: 1808
 
-Forks: 120
+Forks: 121
 
 License: MIT License
 
@@ -39452,9 +39595,9 @@ Repository: [stianeikeland/go-rpio](https://github.com/stianeikeland/go-rpio)
 
 Author: [stianeikeland](https://github.com/stianeikeland)
 
-Stars: 2290
+Stars: 2289
 
-Forks: 221
+Forks: 220
 
 License: MIT License
 
@@ -39488,7 +39631,7 @@ Author: [streamer45](https://github.com/streamer45)
 
 Stars: 89
 
-Forks: 47
+Forks: 49
 
 License: MIT License
 
@@ -39520,9 +39663,9 @@ Repository: [stretchr/testify](https://github.com/stretchr/testify)
 
 Author: [stretchr](https://github.com/stretchr)
 
-Stars: 26264
+Stars: 26270
 
-Forks: 1871
+Forks: 1863
 
 License: MIT License
 
@@ -39539,7 +39682,7 @@ Author: [stripe](https://github.com/stripe)
 
 Stars: 676
 
-Forks: 60
+Forks: 59
 
 License: Apache License 2.0
 
@@ -39724,9 +39867,9 @@ Repository: [supabase/auth](https://github.com/supabase/auth)
 
 Author: [supabase](https://github.com/supabase)
 
-Stars: 2609
+Stars: 2615
 
-Forks: 817
+Forks: 822
 
 License: MIT License
 
@@ -39741,7 +39884,7 @@ Repository: [superfly/litefs](https://github.com/superfly/litefs)
 
 Author: [superfly](https://github.com/superfly)
 
-Stars: 4923
+Stars: 4927
 
 Forks: 134
 
@@ -39758,7 +39901,7 @@ Repository: [supersonic-app/supersonic](https://github.com/supersonic-app/supers
 
 Author: [supersonic-app](https://github.com/supersonic-app)
 
-Stars: 2437
+Stars: 2440
 
 Forks: 128
 
@@ -39792,9 +39935,9 @@ Repository: [swaggo/swag](https://github.com/swaggo/swag)
 
 Author: [swaggo](https://github.com/swaggo)
 
-Stars: 13051
+Stars: 13047
 
-Forks: 1482
+Forks: 1473
 
 License: MIT License
 
@@ -39809,7 +39952,7 @@ Repository: [swiftcarrot/queryx](https://github.com/swiftcarrot/queryx)
 
 Author: [swiftcarrot](https://github.com/swiftcarrot)
 
-Stars: 198
+Stars: 197
 
 Forks: 7
 
@@ -39877,9 +40020,9 @@ Repository: [syncthing/syncthing](https://github.com/syncthing/syncthing)
 
 Author: [syncthing](https://github.com/syncthing)
 
-Stars: 90844
+Stars: 91104
 
-Forks: 5611
+Forks: 5627
 
 License: Mozilla Public License 2.0
 
@@ -39996,9 +40139,9 @@ Repository: [tailscale/golink](https://github.com/tailscale/golink)
 
 Author: [tailscale](https://github.com/tailscale)
 
-Stars: 1990
+Stars: 1992
 
-Forks: 154
+Forks: 155
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -40013,9 +40156,9 @@ Repository: [tailscale/hujson](https://github.com/tailscale/hujson)
 
 Author: [tailscale](https://github.com/tailscale)
 
-Stars: 909
+Stars: 919
 
-Forks: 40
+Forks: 44
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -40030,9 +40173,9 @@ Repository: [tailscale/tailscale](https://github.com/tailscale/tailscale)
 
 Author: [tailscale](https://github.com/tailscale)
 
-Stars: 39634
+Stars: 39990
 
-Forks: 3555
+Forks: 3601
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -40081,7 +40224,7 @@ Repository: [taubyte/tau](https://github.com/taubyte/tau)
 
 Author: [taubyte](https://github.com/taubyte)
 
-Stars: 5176
+Stars: 5177
 
 Forks: 220
 
@@ -40115,9 +40258,9 @@ Repository: [teamgram/teamgram-server](https://github.com/teamgram/teamgram-serv
 
 Author: [teamgram](https://github.com/teamgram)
 
-Stars: 2298
+Stars: 2300
 
-Forks: 444
+Forks: 445
 
 License: Apache License 2.0
 
@@ -40132,9 +40275,9 @@ Repository: [teamhanko/hanko](https://github.com/teamhanko/hanko)
 
 Author: [teamhanko](https://github.com/teamhanko)
 
-Stars: 9077
+Stars: 9081
 
-Forks: 1058
+Forks: 1060
 
 License: GNU Affero General Public License v3.0
 
@@ -40151,7 +40294,7 @@ Author: [techschool](https://github.com/techschool)
 
 Stars: 6585
 
-Forks: 1103
+Forks: 1102
 
 License: MIT License
 
@@ -40183,7 +40326,7 @@ Repository: [teh-cmc/go-internals](https://github.com/teh-cmc/go-internals)
 
 Author: [teh-cmc](https://github.com/teh-cmc)
 
-Stars: 7933
+Stars: 7936
 
 Forks: 350
 
@@ -40202,7 +40345,7 @@ Author: [teilomillet](https://github.com/teilomillet)
 
 Stars: 674
 
-Forks: 66
+Forks: 67
 
 License: Apache License 2.0
 
@@ -40217,9 +40360,9 @@ Repository: [teivah/100-go-mistakes](https://github.com/teivah/100-go-mistakes)
 
 Author: [teivah](https://github.com/teivah)
 
-Stars: 8002
+Stars: 8003
 
-Forks: 519
+Forks: 520
 
 License: Other
 
@@ -40319,9 +40462,9 @@ Repository: [temporalio/temporal](https://github.com/temporalio/temporal)
 
 Author: [temporalio](https://github.com/temporalio)
 
-Stars: 24607
+Stars: 24811
 
-Forks: 2158
+Forks: 2186
 
 License: MIT License
 
@@ -40336,9 +40479,9 @@ Repository: [tenable/terrascan](https://github.com/tenable/terrascan)
 
 Author: [tenable](https://github.com/tenable)
 
-Stars: 5212
+Stars: 5211
 
-Forks: 553
+Forks: 552
 
 License: Apache License 2.0
 
@@ -40353,7 +40496,7 @@ Repository: [tendermint/tendermint](https://github.com/tendermint/tendermint)
 
 Author: [tendermint](https://github.com/tendermint)
 
-Stars: 5867
+Stars: 5868
 
 Forks: 2097
 
@@ -40370,9 +40513,9 @@ Repository: [terraform-linters/tflint](https://github.com/terraform-linters/tfli
 
 Author: [terraform-linters](https://github.com/terraform-linters)
 
-Stars: 5862
+Stars: 5868
 
-Forks: 425
+Forks: 427
 
 License: Mozilla Public License 2.0
 
@@ -40404,9 +40547,9 @@ Repository: [thangchung/go-coffeeshop](https://github.com/thangchung/go-coffeesh
 
 Author: [thangchung](https://github.com/thangchung)
 
-Stars: 4360
+Stars: 4361
 
-Forks: 455
+Forks: 456
 
 License: MIT License
 
@@ -40421,9 +40564,9 @@ Repository: [thanos-io/thanos](https://github.com/thanos-io/thanos)
 
 Author: [thanos-io](https://github.com/thanos-io)
 
-Stars: 14291
+Stars: 14298
 
-Forks: 2419
+Forks: 2429
 
 License: Apache License 2.0
 
@@ -40438,7 +40581,7 @@ Repository: [thejerf/suture](https://github.com/thejerf/suture)
 
 Author: [thejerf](https://github.com/thejerf)
 
-Stars: 1416
+Stars: 1417
 
 Forks: 77
 
@@ -40557,7 +40700,7 @@ Repository: [thomiceli/opengist](https://github.com/thomiceli/opengist)
 
 Author: [thomiceli](https://github.com/thomiceli)
 
-Stars: 3420
+Stars: 3422
 
 Forks: 211
 
@@ -40593,7 +40736,7 @@ Author: [tidwall](https://github.com/tidwall)
 
 Stars: 1239
 
-Forks: 114
+Forks: 113
 
 License: MIT License
 
@@ -40642,9 +40785,9 @@ Repository: [tidwall/gjson](https://github.com/tidwall/gjson)
 
 Author: [tidwall](https://github.com/tidwall)
 
-Stars: 15581
+Stars: 15582
 
-Forks: 1553
+Forks: 1547
 
 License: MIT License
 
@@ -40661,7 +40804,7 @@ Author: [tidwall](https://github.com/tidwall)
 
 Stars: 226
 
-Forks: 10
+Forks: 11
 
 License: ISC License
 
@@ -40727,7 +40870,7 @@ Repository: [tidwall/tile38](https://github.com/tidwall/tile38)
 
 Author: [tidwall](https://github.com/tidwall)
 
-Stars: 9758
+Stars: 9760
 
 Forks: 626
 
@@ -40812,9 +40955,9 @@ Repository: [tiktoken-go/tokenizer](https://github.com/tiktoken-go/tokenizer)
 
 Author: [tiktoken-go](https://github.com/tiktoken-go)
 
-Stars: 462
+Stars: 463
 
-Forks: 41
+Forks: 42
 
 License: MIT License
 
@@ -40914,9 +41057,9 @@ Repository: [tinode/chat](https://github.com/tinode/chat)
 
 Author: [tinode](https://github.com/tinode)
 
-Stars: 13583
+Stars: 13585
 
-Forks: 2099
+Forks: 2098
 
 License: GNU General Public License v3.0
 
@@ -40982,9 +41125,9 @@ Repository: [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)
 
 Author: [tinygo-org](https://github.com/tinygo-org)
 
-Stars: 17939
+Stars: 17960
 
-Forks: 1117
+Forks: 1133
 
 License: Other
 
@@ -41001,7 +41144,7 @@ Author: [tinylib](https://github.com/tinylib)
 
 Stars: 1961
 
-Forks: 213
+Forks: 211
 
 License: MIT License
 
@@ -41050,9 +41193,9 @@ Repository: [tmc/langchaingo](https://github.com/tmc/langchaingo)
 
 Author: [tmc](https://github.com/tmc)
 
-Stars: 9791
+Stars: 9800
 
-Forks: 1171
+Forks: 1174
 
 License: MIT License
 
@@ -41067,9 +41210,9 @@ Repository: [tmrts/go-patterns](https://github.com/tmrts/go-patterns)
 
 Author: [tmrts](https://github.com/tmrts)
 
-Stars: 28350
+Stars: 28357
 
-Forks: 2329
+Forks: 2330
 
 License: Apache License 2.0
 
@@ -41152,9 +41295,9 @@ Repository: [tomnomnom/gron](https://github.com/tomnomnom/gron)
 
 Author: [tomnomnom](https://github.com/tomnomnom)
 
-Stars: 14538
+Stars: 14540
 
-Forks: 350
+Forks: 349
 
 License: MIT License
 
@@ -41186,9 +41329,9 @@ Repository: [traefik/traefik](https://github.com/traefik/traefik)
 
 Author: [traefik](https://github.com/traefik)
 
-Stars: 65710
+Stars: 65873
 
-Forks: 6322
+Forks: 6329
 
 License: MIT License
 
@@ -41203,7 +41346,7 @@ Repository: [traefik/whoami](https://github.com/traefik/whoami)
 
 Author: [traefik](https://github.com/traefik)
 
-Stars: 1438
+Stars: 1439
 
 Forks: 266
 
@@ -41220,9 +41363,9 @@ Repository: [traefik/yaegi](https://github.com/traefik/yaegi)
 
 Author: [traefik](https://github.com/traefik)
 
-Stars: 8469
+Stars: 8496
 
-Forks: 435
+Forks: 437
 
 License: Apache License 2.0
 
@@ -41239,7 +41382,7 @@ Author: [trailofbits](https://github.com/trailofbits)
 
 Stars: 14
 
-Forks: 5
+Forks: 6
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -41288,9 +41431,9 @@ Repository: [trufflesecurity/trufflehog](https://github.com/trufflesecurity/truf
 
 Author: [trufflesecurity](https://github.com/trufflesecurity)
 
-Stars: 29680
+Stars: 29824
 
-Forks: 2806
+Forks: 2829
 
 License: GNU Affero General Public License v3.0
 
@@ -41305,7 +41448,7 @@ Repository: [tsenart/vegeta](https://github.com/tsenart/vegeta)
 
 Author: [tsenart](https://github.com/tsenart)
 
-Stars: 25258
+Stars: 25263
 
 Forks: 1430
 
@@ -41322,7 +41465,7 @@ Repository: [tsliwowicz/go-wrk](https://github.com/tsliwowicz/go-wrk)
 
 Author: [tsliwowicz](https://github.com/tsliwowicz)
 
-Stars: 1059
+Stars: 1060
 
 Forks: 128
 
@@ -41373,9 +41516,9 @@ Repository: [turbot/steampipe](https://github.com/turbot/steampipe)
 
 Author: [turbot](https://github.com/turbot)
 
-Stars: 8022
+Stars: 8025
 
-Forks: 349
+Forks: 351
 
 License: GNU Affero General Public License v3.0
 
@@ -41390,9 +41533,9 @@ Repository: [twitchtv/twirp](https://github.com/twitchtv/twirp)
 
 Author: [twitchtv](https://github.com/twitchtv)
 
-Stars: 7530
+Stars: 7532
 
-Forks: 327
+Forks: 326
 
 License: Apache License 2.0
 
@@ -41441,9 +41584,9 @@ Repository: [twitchyliquid64/subnet](https://github.com/twitchyliquid64/subnet)
 
 Author: [twitchyliquid64](https://github.com/twitchyliquid64)
 
-Stars: 1054
+Stars: 1053
 
-Forks: 68
+Forks: 67
 
 License: MIT License
 
@@ -41458,9 +41601,9 @@ Repository: [twmb/franz-go](https://github.com/twmb/franz-go)
 
 Author: [twmb](https://github.com/twmb)
 
-Stars: 3158
+Stars: 3169
 
-Forks: 338
+Forks: 341
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -41475,9 +41618,9 @@ Repository: [twpayne/chezmoi](https://github.com/twpayne/chezmoi)
 
 Author: [twpayne](https://github.com/twpayne)
 
-Stars: 22369
+Stars: 22418
 
-Forks: 698
+Forks: 704
 
 License: MIT License
 
@@ -41509,9 +41652,9 @@ Repository: [u-root/u-root](https://github.com/u-root/u-root)
 
 Author: [u-root](https://github.com/u-root)
 
-Stars: 3092
+Stars: 3097
 
-Forks: 471
+Forks: 470
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -41543,7 +41686,7 @@ Repository: [uber-go/automaxprocs](https://github.com/uber-go/automaxprocs)
 
 Author: [uber-go](https://github.com/uber-go)
 
-Stars: 4855
+Stars: 4857
 
 Forks: 174
 
@@ -41594,7 +41737,7 @@ Repository: [uber-go/gopatch](https://github.com/uber-go/gopatch)
 
 Author: [uber-go](https://github.com/uber-go)
 
-Stars: 1038
+Stars: 1037
 
 Forks: 44
 
@@ -41611,7 +41754,7 @@ Repository: [uber-go/mock](https://github.com/uber-go/mock)
 
 Author: [uber-go](https://github.com/uber-go)
 
-Stars: 3435
+Stars: 3436
 
 Forks: 185
 
@@ -41628,7 +41771,7 @@ Repository: [uber-go/multierr](https://github.com/uber-go/multierr)
 
 Author: [uber-go](https://github.com/uber-go)
 
-Stars: 1215
+Stars: 1214
 
 Forks: 50
 
@@ -41662,9 +41805,9 @@ Repository: [uber-go/zap](https://github.com/uber-go/zap)
 
 Author: [uber-go](https://github.com/uber-go)
 
-Stars: 24698
+Stars: 24710
 
-Forks: 1583
+Forks: 1590
 
 License: MIT License
 
@@ -41713,7 +41856,7 @@ Repository: [uber/kraken](https://github.com/uber/kraken)
 
 Author: [uber](https://github.com/uber)
 
-Stars: 6787
+Stars: 6789
 
 Forks: 515
 
@@ -41764,7 +41907,7 @@ Repository: [uber/tchannel-go](https://github.com/uber/tchannel-go)
 
 Author: [uber](https://github.com/uber)
 
-Stars: 513
+Stars: 512
 
 Forks: 97
 
@@ -41800,7 +41943,7 @@ Author: [ugorji](https://github.com/ugorji)
 
 Stars: 1969
 
-Forks: 318
+Forks: 319
 
 License: MIT License
 
@@ -41815,9 +41958,9 @@ Repository: [umputun/remark42](https://github.com/umputun/remark42)
 
 Author: [umputun](https://github.com/umputun)
 
-Stars: 5655
+Stars: 5657
 
-Forks: 463
+Forks: 462
 
 License: MIT License
 
@@ -41900,7 +42043,7 @@ Repository: [unixpickle/gobfuscate](https://github.com/unixpickle/gobfuscate)
 
 Author: [unixpickle](https://github.com/unixpickle)
 
-Stars: 1574
+Stars: 1573
 
 Forks: 163
 
@@ -41934,7 +42077,7 @@ Repository: [unkn0wn-root/resterm](https://github.com/unkn0wn-root/resterm)
 
 Author: [unkn0wn-root](https://github.com/unkn0wn-root)
 
-Stars: 2016
+Stars: 2017
 
 Forks: 61
 
@@ -42172,7 +42315,7 @@ Repository: [upspin/upspin](https://github.com/upspin/upspin)
 
 Author: [upspin](https://github.com/upspin)
 
-Stars: 6402
+Stars: 6401
 
 Forks: 311
 
@@ -42189,7 +42332,7 @@ Repository: [uptrace/bun](https://github.com/uptrace/bun)
 
 Author: [uptrace](https://github.com/uptrace)
 
-Stars: 5004
+Stars: 5010
 
 Forks: 324
 
@@ -42216,23 +42359,6 @@ A Markdown parser for Go, with extensions for tags, wiki-style links, math, and 
 
 [✅ Return to Go](#go)
 
-<a name="repo-r7tawegizsebuedo2o7uf4zv"></a>
-## usememos/memos
-
-Repository: [usememos/memos](https://github.com/usememos/memos)
-
-Author: [usememos](https://github.com/usememos)
-
-Stars: 64698
-
-Forks: 4993
-
-License: MIT License
-
-Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
-
-[✅ Return to Go](#go)
-
 <a name="repo-c3baqynin6i6odvopt5eskjg"></a>
 ## v2fly/v2ray-core
 
@@ -42240,7 +42366,7 @@ Repository: [v2fly/v2ray-core](https://github.com/v2fly/v2ray-core)
 
 Author: [v2fly](https://github.com/v2fly)
 
-Stars: 34807
+Stars: 34818
 
 Forks: 5079
 
@@ -42259,7 +42385,7 @@ Author: [v2ray](https://github.com/v2ray)
 
 Stars: 46908
 
-Forks: 8757
+Forks: 8750
 
 License: MIT License
 
@@ -42274,9 +42400,9 @@ Repository: [v2rayA/v2rayA](https://github.com/v2rayA/v2rayA)
 
 Author: [v2rayA](https://github.com/v2rayA)
 
-Stars: 15905
+Stars: 15922
 
-Forks: 1621
+Forks: 1618
 
 License: GNU Affero General Public License v3.0
 
@@ -42308,9 +42434,9 @@ Repository: [valkey-io/valkey-go](https://github.com/valkey-io/valkey-go)
 
 Author: [valkey-io](https://github.com/valkey-io)
 
-Stars: 699
+Stars: 700
 
-Forks: 101
+Forks: 102
 
 License: Apache License 2.0
 
@@ -42344,7 +42470,7 @@ Author: [valyala](https://github.com/valyala)
 
 Stars: 23529
 
-Forks: 1896
+Forks: 1902
 
 License: MIT License
 
@@ -42478,9 +42604,9 @@ Repository: [vcaesar/riot](https://github.com/vcaesar/riot)
 
 Author: [vcaesar](https://github.com/vcaesar)
 
-Stars: 6070
+Stars: 6072
 
-Forks: 469
+Forks: 467
 
 License: Apache License 2.0
 
@@ -42495,7 +42621,7 @@ Repository: [vdaas/vald](https://github.com/vdaas/vald)
 
 Author: [vdaas](https://github.com/vdaas)
 
-Stars: 1736
+Stars: 1735
 
 Forks: 94
 
@@ -42529,7 +42655,7 @@ Repository: [vektra/mockery](https://github.com/vektra/mockery)
 
 Author: [vektra](https://github.com/vektra)
 
-Stars: 7185
+Stars: 7186
 
 Forks: 471
 
@@ -42563,9 +42689,9 @@ Repository: [version-fox/vfox](https://github.com/version-fox/vfox)
 
 Author: [version-fox](https://github.com/version-fox)
 
-Stars: 4021
+Stars: 4024
 
-Forks: 186
+Forks: 200
 
 License: Apache License 2.0
 
@@ -42631,7 +42757,7 @@ Repository: [viccon/sturdyc](https://github.com/viccon/sturdyc)
 
 Author: [viccon](https://github.com/viccon)
 
-Stars: 1286
+Stars: 1287
 
 Forks: 35
 
@@ -42682,9 +42808,9 @@ Repository: [vishen/go-chromecast](https://github.com/vishen/go-chromecast)
 
 Author: [vishen](https://github.com/vishen)
 
-Stars: 983
+Stars: 984
 
-Forks: 101
+Forks: 100
 
 License: Apache License 2.0
 
@@ -42699,9 +42825,9 @@ Repository: [vishvananda/netlink](https://github.com/vishvananda/netlink)
 
 Author: [vishvananda](https://github.com/vishvananda)
 
-Stars: 3330
+Stars: 3331
 
-Forks: 853
+Forks: 855
 
 License: Apache License 2.0
 
@@ -42733,9 +42859,9 @@ Repository: [vitessio/vitess](https://github.com/vitessio/vitess)
 
 Author: [vitessio](https://github.com/vitessio)
 
-Stars: 21437
+Stars: 21441
 
-Forks: 2455
+Forks: 2457
 
 License: Apache License 2.0
 
@@ -42750,13 +42876,13 @@ Repository: [vladimirvivien/automi](https://github.com/vladimirvivien/automi)
 
 Author: [vladimirvivien](https://github.com/vladimirvivien)
 
-Stars: 844
+Stars: 853
 
 Forks: 66
 
 License: MIT License
 
-A stream processing API for Go (now with generic type support)
+Lightweight, errgroup-style streaming toolkit for Go 1.27
 
 [✅ Return to Go](#go)
 
@@ -42767,7 +42893,7 @@ Repository: [vladopajic/go-actor](https://github.com/vladopajic/go-actor)
 
 Author: [vladopajic](https://github.com/vladopajic)
 
-Stars: 314
+Stars: 313
 
 Forks: 19
 
@@ -42818,9 +42944,9 @@ Repository: [vmware-tanzu/kubeapps](https://github.com/vmware-tanzu/kubeapps)
 
 Author: [vmware-tanzu](https://github.com/vmware-tanzu)
 
-Stars: 5093
+Stars: 5091
 
-Forks: 715
+Forks: 716
 
 License: Other
 
@@ -42835,9 +42961,9 @@ Repository: [volcano-sh/volcano](https://github.com/volcano-sh/volcano)
 
 Author: [volcano-sh](https://github.com/volcano-sh)
 
-Stars: 6114
+Stars: 6124
 
-Forks: 1656
+Forks: 1672
 
 License: Apache License 2.0
 
@@ -42869,9 +42995,9 @@ Repository: [vugu/vugu](https://github.com/vugu/vugu)
 
 Author: [vugu](https://github.com/vugu)
 
-Stars: 5009
+Stars: 5010
 
-Forks: 174
+Forks: 175
 
 License: MIT License
 
@@ -42903,9 +43029,9 @@ Repository: [wader/fq](https://github.com/wader/fq)
 
 Author: [wader](https://github.com/wader)
 
-Stars: 10641
+Stars: 10649
 
-Forks: 258
+Forks: 259
 
 License: Other
 
@@ -42920,9 +43046,9 @@ Repository: [wagoodman/dive](https://github.com/wagoodman/dive)
 
 Author: [wagoodman](https://github.com/wagoodman)
 
-Stars: 54765
+Stars: 54782
 
-Forks: 2011
+Forks: 2012
 
 License: MIT License
 
@@ -42937,9 +43063,9 @@ Repository: [wailsapp/wails](https://github.com/wailsapp/wails)
 
 Author: [wailsapp](https://github.com/wailsapp)
 
-Stars: 37203
+Stars: 37241
 
-Forks: 1944
+Forks: 1949
 
 License: MIT License
 
@@ -42990,7 +43116,7 @@ Author: [wasilibs](https://github.com/wasilibs)
 
 Stars: 211
 
-Forks: 28
+Forks: 29
 
 License: MIT License
 
@@ -43056,9 +43182,9 @@ Repository: [wazero/wazero](https://github.com/wazero/wazero)
 
 Author: [wazero](https://github.com/wazero)
 
-Stars: 6490
+Stars: 6493
 
-Forks: 378
+Forks: 385
 
 License: Apache License 2.0
 
@@ -43107,9 +43233,9 @@ Repository: [weaviate/weaviate](https://github.com/weaviate/weaviate)
 
 Author: [weaviate](https://github.com/weaviate)
 
-Stars: 16966
+Stars: 16975
 
-Forks: 1441
+Forks: 1442
 
 License: Other
 
@@ -43192,9 +43318,9 @@ Repository: [windtf/wireproxy](https://github.com/windtf/wireproxy)
 
 Author: [windtf](https://github.com/windtf)
 
-Stars: 5924
+Stars: 5936
 
-Forks: 421
+Forks: 438
 
 License: ISC License
 
@@ -43243,9 +43369,9 @@ Repository: [wneessen/go-mail](https://github.com/wneessen/go-mail)
 
 Author: [wneessen](https://github.com/wneessen)
 
-Stars: 1514
+Stars: 1515
 
-Forks: 119
+Forks: 121
 
 License: MIT License
 
@@ -43260,9 +43386,9 @@ Repository: [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpeck
 
 Author: [woodpecker-ci](https://github.com/woodpecker-ci)
 
-Stars: 8287
+Stars: 8308
 
-Forks: 751
+Forks: 761
 
 License: Apache License 2.0
 
@@ -43311,7 +43437,7 @@ Repository: [x-motemen/gore](https://github.com/x-motemen/gore)
 
 Author: [x-motemen](https://github.com/x-motemen)
 
-Stars: 5516
+Stars: 5517
 
 Forks: 153
 
@@ -43362,7 +43488,7 @@ Repository: [xKiian/cloudflare-jsd](https://github.com/xKiian/cloudflare-jsd)
 
 Author: [xKiian](https://github.com/xKiian)
 
-Stars: 392
+Stars: 391
 
 Forks: 31
 
@@ -43396,9 +43522,9 @@ Repository: [xataio/pgroll](https://github.com/xataio/pgroll)
 
 Author: [xataio](https://github.com/xataio)
 
-Stars: 6636
+Stars: 6635
 
-Forks: 158
+Forks: 159
 
 License: Apache License 2.0
 
@@ -43413,7 +43539,7 @@ Repository: [xataio/xata](https://github.com/xataio/xata)
 
 Author: [xataio](https://github.com/xataio)
 
-Stars: 1175
+Stars: 1178
 
 Forks: 68
 
@@ -43432,7 +43558,7 @@ Author: [xeipuuv](https://github.com/xeipuuv)
 
 Stars: 2739
 
-Forks: 373
+Forks: 374
 
 License: Other
 
@@ -43481,7 +43607,7 @@ Repository: [xgo-dev/llgo](https://github.com/xgo-dev/llgo)
 
 Author: [xgo-dev](https://github.com/xgo-dev)
 
-Stars: 863
+Stars: 866
 
 Forks: 60
 
@@ -43498,9 +43624,9 @@ Repository: [xitongsys/parquet-go](https://github.com/xitongsys/parquet-go)
 
 Author: [xitongsys](https://github.com/xitongsys)
 
-Stars: 1432
+Stars: 1433
 
-Forks: 312
+Forks: 313
 
 License: Apache License 2.0
 
@@ -43515,9 +43641,9 @@ Repository: [xjasonlyu/tun2socks](https://github.com/xjasonlyu/tun2socks)
 
 Author: [xjasonlyu](https://github.com/xjasonlyu)
 
-Stars: 5590
+Stars: 5602
 
-Forks: 653
+Forks: 654
 
 License: MIT License
 
@@ -43568,7 +43694,7 @@ Author: [xtaci](https://github.com/xtaci)
 
 Stars: 4554
 
-Forks: 808
+Forks: 807
 
 License: MIT License
 
@@ -43583,7 +43709,7 @@ Repository: [xtaci/smux](https://github.com/xtaci/smux)
 
 Author: [xtaci](https://github.com/xtaci)
 
-Stars: 1619
+Stars: 1621
 
 Forks: 239
 
@@ -43753,9 +43879,9 @@ Repository: [yggdrasil-network/yggdrasil-go](https://github.com/yggdrasil-networ
 
 Author: [yggdrasil-network](https://github.com/yggdrasil-network)
 
-Stars: 5596
+Stars: 5610
 
-Forks: 365
+Forks: 366
 
 License: Other
 
@@ -43821,9 +43947,9 @@ Repository: [yorukot/superfile](https://github.com/yorukot/superfile)
 
 Author: [yorukot](https://github.com/yorukot)
 
-Stars: 24133
+Stars: 24150
 
-Forks: 837
+Forks: 830
 
 License: MIT License
 
@@ -43840,7 +43966,7 @@ Author: [youmark](https://github.com/youmark)
 
 Stars: 117
 
-Forks: 55
+Forks: 56
 
 License: MIT License
 
@@ -43923,9 +44049,9 @@ Repository: [yuin/goldmark](https://github.com/yuin/goldmark)
 
 Author: [yuin](https://github.com/yuin)
 
-Stars: 5115
+Stars: 5119
 
-Forks: 336
+Forks: 334
 
 License: MIT License
 
@@ -43942,7 +44068,7 @@ Author: [yuin](https://github.com/yuin)
 
 Stars: 127
 
-Forks: 21
+Forks: 22
 
 License: MIT License
 
@@ -43991,7 +44117,7 @@ Repository: [yznts/kyoto](https://github.com/yznts/kyoto)
 
 Author: [yznts](https://github.com/yznts)
 
-Stars: 655
+Stars: 654
 
 Forks: 28
 
@@ -44042,9 +44168,9 @@ Repository: [zalando/go-keyring](https://github.com/zalando/go-keyring)
 
 Author: [zalando](https://github.com/zalando)
 
-Stars: 1372
+Stars: 1376
 
-Forks: 122
+Forks: 125
 
 License: MIT License
 
@@ -44059,9 +44185,9 @@ Repository: [zalando/postgres-operator](https://github.com/zalando/postgres-oper
 
 Author: [zalando](https://github.com/zalando)
 
-Stars: 5275
+Stars: 5276
 
-Forks: 1083
+Forks: 1084
 
 License: MIT License
 
@@ -44093,7 +44219,7 @@ Repository: [zeabur/zbpack](https://github.com/zeabur/zbpack)
 
 Author: [zeabur](https://github.com/zeabur)
 
-Stars: 330
+Stars: 331
 
 Forks: 53
 
@@ -44331,9 +44457,9 @@ Repository: [zeromicro/go-zero](https://github.com/zeromicro/go-zero)
 
 Author: [zeromicro](https://github.com/zeromicro)
 
-Stars: 33446
+Stars: 33449
 
-Forks: 4334
+Forks: 4335
 
 License: MIT License
 
@@ -44365,9 +44491,9 @@ Repository: [zincsearch/zincsearch](https://github.com/zincsearch/zincsearch)
 
 Author: [zincsearch](https://github.com/zincsearch)
 
-Stars: 17932
+Stars: 17929
 
-Forks: 782
+Forks: 780
 
 License: Other
 
@@ -44382,9 +44508,9 @@ Repository: [zitadel/zitadel](https://github.com/zitadel/zitadel)
 
 Author: [zitadel](https://github.com/zitadel)
 
-Stars: 15654
+Stars: 15688
 
-Forks: 1444
+Forks: 1451
 
 License: GNU Affero General Public License v3.0
 
@@ -44484,9 +44610,9 @@ Repository: [zyedidia/generic](https://github.com/zyedidia/generic)
 
 Author: [zyedidia](https://github.com/zyedidia)
 
-Stars: 1355
+Stars: 1356
 
-Forks: 85
+Forks: 84
 
 License: MIT License
 
@@ -44509,9 +44635,9 @@ Repository: [zabbix/zabbix](https://github.com/zabbix/zabbix)
 
 Author: [zabbix](https://github.com/zabbix)
 
-Stars: 6613
+Stars: 6638
 
-Forks: 1291
+Forks: 1296
 
 License: GNU Affero General Public License v3.0
 
@@ -44533,6 +44659,7 @@ Real-time monitoring of IT components and services, such as networks, servers, V
 * [ToolJet/ToolJet](#tooljettooljet)
 * [WebReflection/linkedom](#webreflectionlinkedom)
 * [adileo/awesome-identifiers](#adileoawesome-identifiers)
+* [cathrynlavery/diagram-design](#cathrynlaverydiagram-design)
 * [cheikhshift/struct-to-sql](#cheikhshiftstruct-to-sql)
 * [chenzhuoyu/iasm](#chenzhuoyuiasm)
 * [dbkaplun/present](#dbkaplunpresent)
@@ -44570,7 +44697,7 @@ Repository: [Alex4386/turnoff-namuwiki](https://github.com/Alex4386/turnoff-namu
 
 Author: [Alex4386](https://github.com/Alex4386)
 
-Stars: 82
+Stars: 83
 
 Forks: 6
 
@@ -44589,7 +44716,7 @@ Author: [AlexBSoft](https://github.com/AlexBSoft)
 
 Stars: 588
 
-Forks: 50
+Forks: 49
 
 License: MIT License
 
@@ -44674,7 +44801,7 @@ Author: [TTV-LOL](https://github.com/TTV-LOL)
 
 Stars: 289
 
-Forks: 23
+Forks: 22
 
 License: Other
 
@@ -44689,9 +44816,9 @@ Repository: [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet)
 
 Author: [ToolJet](https://github.com/ToolJet)
 
-Stars: 41304
+Stars: 41335
 
-Forks: 5526
+Forks: 5525
 
 License: GNU Affero General Public License v3.0
 
@@ -44706,9 +44833,9 @@ Repository: [WebReflection/linkedom](https://github.com/WebReflection/linkedom)
 
 Author: [WebReflection](https://github.com/WebReflection)
 
-Stars: 2099
+Stars: 2101
 
-Forks: 120
+Forks: 121
 
 License: ISC License
 
@@ -44730,6 +44857,23 @@ Forks: 7
 License: Other
 
 Pick the best database primary key
+
+[✅ Return to HTML](#html)
+
+<a name="repo-emoewgi24d2k4zh5pxrl7kyx"></a>
+## cathrynlavery/diagram-design
+
+Repository: [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
+
+Author: [cathrynlavery](https://github.com/cathrynlavery)
+
+Stars: 76848
+
+Forks: 5351
+
+License: MIT License
+
+Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 
 [✅ Return to HTML](#html)
 
@@ -44808,7 +44952,7 @@ Repository: [go101/go101](https://github.com/go101/go101)
 
 Author: [go101](https://github.com/go101)
 
-Stars: 6054
+Stars: 6056
 
 Forks: 445
 
@@ -44825,9 +44969,9 @@ Repository: [golang/proposal](https://github.com/golang/proposal)
 
 Author: [golang](https://github.com/golang)
 
-Stars: 3459
+Stars: 3458
 
-Forks: 401
+Forks: 400
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -44844,7 +44988,7 @@ Author: [golang](https://github.com/golang)
 
 Stars: 449
 
-Forks: 389
+Forks: 390
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -44995,7 +45139,7 @@ Repository: [lucasmrdt/TheBigPromptLibrary](https://github.com/lucasmrdt/TheBigP
 
 Author: [lucasmrdt](https://github.com/lucasmrdt)
 
-Stars: 627
+Stars: 628
 
 Forks: 73
 
@@ -45012,9 +45156,9 @@ Repository: [pdf2htmlEX/pdf2htmlEX](https://github.com/pdf2htmlEX/pdf2htmlEX)
 
 Author: [pdf2htmlEX](https://github.com/pdf2htmlEX)
 
-Stars: 5612
+Stars: 5618
 
-Forks: 528
+Forks: 527
 
 License: Other
 
@@ -45063,7 +45207,7 @@ Repository: [robinmoisson/staticrypt](https://github.com/robinmoisson/staticrypt
 
 Author: [robinmoisson](https://github.com/robinmoisson)
 
-Stars: 8078
+Stars: 8079
 
 Forks: 501
 
@@ -45099,7 +45243,7 @@ Author: [shadawck](https://github.com/shadawck)
 
 Stars: 1060
 
-Forks: 112
+Forks: 113
 
 License: Other
 
@@ -45131,9 +45275,9 @@ Repository: [tobychui/zoraxy](https://github.com/tobychui/zoraxy)
 
 Author: [tobychui](https://github.com/tobychui)
 
-Stars: 5596
+Stars: 5600
 
-Forks: 342
+Forks: 341
 
 License: GNU Affero General Public License v3.0
 
@@ -45182,7 +45326,7 @@ Repository: [yznts/oxigen](https://github.com/yznts/oxigen)
 
 Author: [yznts](https://github.com/yznts)
 
-Stars: 131
+Stars: 132
 
 Forks: 12
 
@@ -45207,9 +45351,9 @@ Repository: [elm/compiler](https://github.com/elm/compiler)
 
 Author: [elm](https://github.com/elm)
 
-Stars: 7946
+Stars: 7947
 
-Forks: 689
+Forks: 706
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -45234,7 +45378,7 @@ Author: [go2hx](https://github.com/go2hx)
 
 Stars: 156
 
-Forks: 16
+Forks: 17
 
 License: MIT License
 
@@ -45289,9 +45433,9 @@ Repository: [Anuken/Mindustry](https://github.com/Anuken/Mindustry)
 
 Author: [Anuken](https://github.com/Anuken)
 
-Stars: 29976
+Stars: 30025
 
-Forks: 3888
+Forks: 3890
 
 License: GNU General Public License v3.0
 
@@ -45306,9 +45450,9 @@ Repository: [Konloch/bytecode-viewer](https://github.com/Konloch/bytecode-viewer
 
 Author: [Konloch](https://github.com/Konloch)
 
-Stars: 15732
+Stars: 15728
 
-Forks: 1303
+Forks: 1304
 
 License: GNU General Public License v3.0
 
@@ -45323,9 +45467,9 @@ Repository: [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityA
 
 Author: [NationalSecurityAgency](https://github.com/NationalSecurityAgency)
 
-Stars: 101376
+Stars: 101858
 
-Forks: 11527
+Forks: 11600
 
 License: Apache License 2.0
 
@@ -45342,7 +45486,7 @@ Author: [Netflix](https://github.com/Netflix)
 
 Stars: 2498
 
-Forks: 478
+Forks: 480
 
 License: Apache License 2.0
 
@@ -45357,9 +45501,9 @@ Repository: [RookieEnough/De-Vanced](https://github.com/RookieEnough/De-Vanced)
 
 Author: [RookieEnough](https://github.com/RookieEnough)
 
-Stars: 1367
+Stars: 1374
 
-Forks: 34
+Forks: 35
 
 License: GNU General Public License v3.0
 
@@ -45374,9 +45518,9 @@ Repository: [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe)
 
 Author: [TeamNewPipe](https://github.com/TeamNewPipe)
 
-Stars: 40955
+Stars: 41057
 
-Forks: 4035
+Forks: 4051
 
 License: GNU General Public License v3.0
 
@@ -45442,7 +45586,7 @@ Repository: [apache/pulsar](https://github.com/apache/pulsar)
 
 Author: [apache](https://github.com/apache)
 
-Stars: 15370
+Stars: 15376
 
 Forks: 3804
 
@@ -45459,7 +45603,7 @@ Repository: [caoccao/Javet](https://github.com/caoccao/Javet)
 
 Author: [caoccao](https://github.com/caoccao)
 
-Stars: 966
+Stars: 967
 
 Forks: 102
 
@@ -45493,9 +45637,9 @@ Repository: [crimera/piko](https://github.com/crimera/piko)
 
 Author: [crimera](https://github.com/crimera)
 
-Stars: 6116
+Stars: 6169
 
-Forks: 288
+Forks: 295
 
 License: GNU General Public License v3.0
 
@@ -45544,7 +45688,7 @@ Repository: [google/bindiff](https://github.com/google/bindiff)
 
 Author: [google](https://github.com/google)
 
-Stars: 3254
+Stars: 3257
 
 Forks: 248
 
@@ -45561,7 +45705,7 @@ Repository: [google/dagger](https://github.com/google/dagger)
 
 Author: [google](https://github.com/google)
 
-Stars: 17687
+Stars: 17689
 
 Forks: 2044
 
@@ -45580,7 +45724,7 @@ Author: [grpc-ecosystem](https://github.com/grpc-ecosystem)
 
 Stars: 534
 
-Forks: 59
+Forks: 58
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -45595,9 +45739,9 @@ Repository: [hardcore-sushi/DroidFS](https://github.com/hardcore-sushi/DroidFS)
 
 Author: [hardcore-sushi](https://github.com/hardcore-sushi)
 
-Stars: 1111
+Stars: 1121
 
-Forks: 77
+Forks: 78
 
 License: GNU Affero General Public License v3.0
 
@@ -45612,7 +45756,7 @@ Repository: [i2p/i2p.i2p](https://github.com/i2p/i2p.i2p)
 
 Author: [i2p](https://github.com/i2p)
 
-Stars: 2769
+Stars: 2771
 
 Forks: 366
 
@@ -45629,9 +45773,9 @@ Repository: [kestra-io/kestra](https://github.com/kestra-io/kestra)
 
 Author: [kestra-io](https://github.com/kestra-io)
 
-Stars: 30363
+Stars: 30410
 
-Forks: 3559
+Forks: 3566
 
 License: Apache License 2.0
 
@@ -45663,7 +45807,7 @@ Repository: [linkedin/ambry](https://github.com/linkedin/ambry)
 
 Author: [linkedin](https://github.com/linkedin)
 
-Stars: 1786
+Stars: 1787
 
 Forks: 300
 
@@ -45680,9 +45824,9 @@ Repository: [microsoft/typespec](https://github.com/microsoft/typespec)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 5966
+Stars: 5972
 
-Forks: 432
+Forks: 438
 
 License: MIT License
 
@@ -45697,7 +45841,7 @@ Repository: [newhinton/Round-Sync](https://github.com/newhinton/Round-Sync)
 
 Author: [newhinton](https://github.com/newhinton)
 
-Stars: 2449
+Stars: 2457
 
 Forks: 144
 
@@ -45731,9 +45875,9 @@ Repository: [proninyaroslav/libretorrent](https://github.com/proninyaroslav/libr
 
 Author: [proninyaroslav](https://github.com/proninyaroslav)
 
-Stars: 4115
+Stars: 4138
 
-Forks: 316
+Forks: 318
 
 License: GNU General Public License v3.0
 
@@ -45748,9 +45892,9 @@ Repository: [questdb/questdb](https://github.com/questdb/questdb)
 
 Author: [questdb](https://github.com/questdb)
 
-Stars: 17552
+Stars: 17566
 
-Forks: 1711
+Forks: 1712
 
 License: Apache License 2.0
 
@@ -45784,7 +45928,7 @@ Author: [reactor](https://github.com/reactor)
 
 Stars: 5243
 
-Forks: 1266
+Forks: 1268
 
 License: Apache License 2.0
 
@@ -45799,9 +45943,9 @@ Repository: [signalapp/Signal-Server](https://github.com/signalapp/Signal-Server
 
 Author: [signalapp](https://github.com/signalapp)
 
-Stars: 10802
+Stars: 10806
 
-Forks: 2510
+Forks: 2514
 
 License: GNU Affero General Public License v3.0
 
@@ -45816,7 +45960,7 @@ Repository: [theonedev/onedev](https://github.com/theonedev/onedev)
 
 Author: [theonedev](https://github.com/theonedev)
 
-Stars: 15380
+Stars: 15384
 
 Forks: 992
 
@@ -45833,9 +45977,9 @@ Repository: [tink-crypto/tink](https://github.com/tink-crypto/tink)
 
 Author: [tink-crypto](https://github.com/tink-crypto)
 
-Stars: 13528
+Stars: 13524
 
-Forks: 1189
+Forks: 1188
 
 License: Apache License 2.0
 
@@ -46059,9 +46203,9 @@ Repository: [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30
 
 Author: [Chalarangelo](https://github.com/Chalarangelo)
 
-Stars: 129621
+Stars: 129648
 
-Forks: 12499
+Forks: 12506
 
 License: Creative Commons Attribution 4.0 International
 
@@ -46095,7 +46239,7 @@ Author: [EFForg](https://github.com/EFForg)
 
 Stars: 3347
 
-Forks: 1071
+Forks: 1070
 
 License: Other
 
@@ -46110,9 +46254,9 @@ Repository: [EmilTholin/svelte-routing](https://github.com/EmilTholin/svelte-rou
 
 Author: [EmilTholin](https://github.com/EmilTholin)
 
-Stars: 2050
+Stars: 2049
 
-Forks: 173
+Forks: 174
 
 License: MIT License
 
@@ -46144,9 +46288,9 @@ Repository: [FranzKafkaYu/x-ui](https://github.com/FranzKafkaYu/x-ui)
 
 Author: [FranzKafkaYu](https://github.com/FranzKafkaYu)
 
-Stars: 8415
+Stars: 8408
 
-Forks: 1767
+Forks: 1766
 
 License: GNU General Public License v3.0
 
@@ -46161,9 +46305,9 @@ Repository: [GoogleChrome/workbox](https://github.com/GoogleChrome/workbox)
 
 Author: [GoogleChrome](https://github.com/GoogleChrome)
 
-Stars: 13063
+Stars: 13070
 
-Forks: 897
+Forks: 894
 
 License: MIT License
 
@@ -46229,7 +46373,7 @@ Repository: [Kalabasa/htmz](https://github.com/Kalabasa/htmz)
 
 Author: [Kalabasa](https://github.com/Kalabasa)
 
-Stars: 2058
+Stars: 2057
 
 Forks: 56
 
@@ -46248,7 +46392,7 @@ Author: [Matt-Esch](https://github.com/Matt-Esch)
 
 Stars: 11820
 
-Forks: 760
+Forks: 761
 
 License: MIT License
 
@@ -46263,9 +46407,9 @@ Repository: [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anythi
 
 Author: [Mintplex-Labs](https://github.com/Mintplex-Labs)
 
-Stars: 68654
+Stars: 68819
 
-Forks: 7755
+Forks: 7796
 
 License: MIT License
 
@@ -46331,9 +46475,9 @@ Repository: [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream)
 
 Author: [PipedreamHQ](https://github.com/PipedreamHQ)
 
-Stars: 11801
+Stars: 11803
 
-Forks: 5894
+Forks: 5906
 
 License: Other
 
@@ -46348,7 +46492,7 @@ Repository: [Pradumnasaraf/DevOps](https://github.com/Pradumnasaraf/DevOps)
 
 Author: [Pradumnasaraf](https://github.com/Pradumnasaraf)
 
-Stars: 3286
+Stars: 3287
 
 Forks: 768
 
@@ -46399,9 +46543,9 @@ Repository: [TheAlgorithms/JavaScript](https://github.com/TheAlgorithms/JavaScri
 
 Author: [TheAlgorithms](https://github.com/TheAlgorithms)
 
-Stars: 34265
+Stars: 34272
 
-Forks: 5822
+Forks: 5831
 
 License: GNU General Public License v3.0
 
@@ -46416,7 +46560,7 @@ Repository: [Unitech/pm2](https://github.com/Unitech/pm2)
 
 Author: [Unitech](https://github.com/Unitech)
 
-Stars: 43344
+Stars: 43343
 
 Forks: 2734
 
@@ -46450,9 +46594,9 @@ Repository: [WordPress/wordpress-playground](https://github.com/WordPress/wordpr
 
 Author: [WordPress](https://github.com/WordPress)
 
-Stars: 1989
+Stars: 1992
 
-Forks: 505
+Forks: 507
 
 License: GNU General Public License v2.0
 
@@ -46501,7 +46645,7 @@ Repository: [Yu-369/VibeCurb](https://github.com/Yu-369/VibeCurb)
 
 Author: [Yu-369](https://github.com/Yu-369)
 
-Stars: 1015
+Stars: 1024
 
 Forks: 64
 
@@ -46518,9 +46662,9 @@ Repository: [acornjs/acorn](https://github.com/acornjs/acorn)
 
 Author: [acornjs](https://github.com/acornjs)
 
-Stars: 11480
+Stars: 11485
 
-Forks: 1068
+Forks: 1066
 
 License: Other
 
@@ -46552,9 +46696,9 @@ Repository: [alphagov/govuk-frontend](https://github.com/alphagov/govuk-frontend
 
 Author: [alphagov](https://github.com/alphagov)
 
-Stars: 1483
+Stars: 1484
 
-Forks: 378
+Forks: 377
 
 License: MIT License
 
@@ -46586,9 +46730,9 @@ Repository: [ampproject/amphtml](https://github.com/ampproject/amphtml)
 
 Author: [ampproject](https://github.com/ampproject)
 
-Stars: 14906
+Stars: 14907
 
-Forks: 4055
+Forks: 4052
 
 License: Apache License 2.0
 
@@ -46603,9 +46747,9 @@ Repository: [anuraghazra/github-readme-stats](https://github.com/anuraghazra/git
 
 Author: [anuraghazra](https://github.com/anuraghazra)
 
-Stars: 79838
+Stars: 79847
 
-Forks: 38282
+Forks: 38290
 
 License: MIT License
 
@@ -46622,7 +46766,7 @@ Author: [apexcharts](https://github.com/apexcharts)
 
 Stars: 15189
 
-Forks: 1387
+Forks: 1388
 
 License: Other
 
@@ -46637,9 +46781,9 @@ Repository: [arkenfox/user.js](https://github.com/arkenfox/user.js)
 
 Author: [arkenfox](https://github.com/arkenfox)
 
-Stars: 13009
+Stars: 13013
 
-Forks: 556
+Forks: 555
 
 License: MIT License
 
@@ -46654,9 +46798,9 @@ Repository: [badges/shields](https://github.com/badges/shields)
 
 Author: [badges](https://github.com/badges)
 
-Stars: 27437
+Stars: 27461
 
-Forks: 5626
+Forks: 5625
 
 License: Apache License 2.0
 
@@ -46690,7 +46834,7 @@ Author: [bigskysoftware](https://github.com/bigskysoftware)
 
 Stars: 49665
 
-Forks: 1865
+Forks: 1911
 
 License: Other
 
@@ -46722,7 +46866,7 @@ Repository: [chakra-core/ChakraCore](https://github.com/chakra-core/ChakraCore)
 
 Author: [chakra-core](https://github.com/chakra-core)
 
-Stars: 9258
+Stars: 9262
 
 Forks: 1217
 
@@ -46773,9 +46917,9 @@ Repository: [copy/v86](https://github.com/copy/v86)
 
 Author: [copy](https://github.com/copy)
 
-Stars: 23740
+Stars: 23762
 
-Forks: 1957
+Forks: 1967
 
 License: BSD 2-Clause "Simplified" License
 
@@ -46807,9 +46951,9 @@ Repository: [cure53/DOMPurify](https://github.com/cure53/DOMPurify)
 
 Author: [cure53](https://github.com/cure53)
 
-Stars: 17550
+Stars: 17562
 
-Forks: 927
+Forks: 933
 
 License: Apache License 2.0
 
@@ -46875,7 +47019,7 @@ Repository: [denysdovhan/wtfjs](https://github.com/denysdovhan/wtfjs)
 
 Author: [denysdovhan](https://github.com/denysdovhan)
 
-Stars: 37694
+Stars: 37687
 
 Forks: 2670
 
@@ -46892,9 +47036,9 @@ Repository: [dessant/buster](https://github.com/dessant/buster)
 
 Author: [dessant](https://github.com/dessant)
 
-Stars: 9410
+Stars: 9419
 
-Forks: 697
+Forks: 699
 
 License: GNU General Public License v3.0
 
@@ -46909,7 +47053,7 @@ Repository: [developit/htm](https://github.com/developit/htm)
 
 Author: [developit](https://github.com/developit)
 
-Stars: 9049
+Stars: 9048
 
 Forks: 180
 
@@ -46926,9 +47070,9 @@ Repository: [developit/microbundle](https://github.com/developit/microbundle)
 
 Author: [developit](https://github.com/developit)
 
-Stars: 8160
+Stars: 8196
 
-Forks: 357
+Forks: 358
 
 License: MIT License
 
@@ -46943,9 +47087,9 @@ Repository: [digitalbazaar/forge](https://github.com/digitalbazaar/forge)
 
 Author: [digitalbazaar](https://github.com/digitalbazaar)
 
-Stars: 5356
+Stars: 5360
 
-Forks: 879
+Forks: 881
 
 License: Other
 
@@ -46996,7 +47140,7 @@ Author: [dockersamples](https://github.com/dockersamples)
 
 Stars: 3340
 
-Forks: 594
+Forks: 595
 
 License: Apache License 2.0
 
@@ -47028,7 +47172,7 @@ Repository: [elyelysiox/recaptcha](https://github.com/elyelysiox/recaptcha)
 
 Author: [elyelysiox](https://github.com/elyelysiox)
 
-Stars: 283
+Stars: 287
 
 Forks: 72
 
@@ -47064,7 +47208,7 @@ Author: [fastify](https://github.com/fastify)
 
 Stars: 469
 
-Forks: 88
+Forks: 90
 
 License: MIT License
 
@@ -47079,7 +47223,7 @@ Repository: [foreversd/forever](https://github.com/foreversd/forever)
 
 Author: [foreversd](https://github.com/foreversd)
 
-Stars: 13816
+Stars: 13813
 
 Forks: 928
 
@@ -47096,9 +47240,9 @@ Repository: [frappe/gantt](https://github.com/frappe/gantt)
 
 Author: [frappe](https://github.com/frappe)
 
-Stars: 6161
+Stars: 6165
 
-Forks: 1288
+Forks: 1290
 
 License: MIT License
 
@@ -47113,7 +47257,7 @@ Repository: [gfodor/p2pcf](https://github.com/gfodor/p2pcf)
 
 Author: [gfodor](https://github.com/gfodor)
 
-Stars: 1066
+Stars: 1067
 
 Forks: 68
 
@@ -47147,7 +47291,7 @@ Repository: [gnh1201/welsonjs](https://github.com/gnh1201/welsonjs)
 
 Author: [gnh1201](https://github.com/gnh1201)
 
-Stars: 517
+Stars: 518
 
 Forks: 36
 
@@ -47164,9 +47308,9 @@ Repository: [gokrazy/gokrazy](https://github.com/gokrazy/gokrazy)
 
 Author: [gokrazy](https://github.com/gokrazy)
 
-Stars: 3512
+Stars: 3515
 
-Forks: 141
+Forks: 140
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -47181,7 +47325,7 @@ Repository: [google-ai-edge/model-explorer](https://github.com/google-ai-edge/mo
 
 Author: [google-ai-edge](https://github.com/google-ai-edge)
 
-Stars: 1604
+Stars: 1608
 
 Forks: 175
 
@@ -47198,9 +47342,9 @@ Repository: [google/closure-library](https://github.com/google/closure-library)
 
 Author: [google](https://github.com/google)
 
-Stars: 4883
+Stars: 4884
 
-Forks: 1045
+Forks: 1046
 
 License: Apache License 2.0
 
@@ -47217,7 +47361,7 @@ Author: [hackthedev](https://github.com/hackthedev)
 
 Stars: 643
 
-Forks: 34
+Forks: 33
 
 License: GNU Affero General Public License v3.0
 
@@ -47232,9 +47376,9 @@ Repository: [heydamir/unslop](https://github.com/heydamir/unslop)
 
 Author: [heydamir](https://github.com/heydamir)
 
-Stars: 21819
+Stars: 24642
 
-Forks: 1353
+Forks: 1569
 
 License: Creative Commons Attribution 4.0 International
 
@@ -47249,9 +47393,9 @@ Repository: [hotwired/turbo](https://github.com/hotwired/turbo)
 
 Author: [hotwired](https://github.com/hotwired)
 
-Stars: 7408
+Stars: 7407
 
-Forks: 503
+Forks: 505
 
 License: MIT License
 
@@ -47283,7 +47427,7 @@ Repository: [hyparam/hyparquet](https://github.com/hyparam/hyparquet)
 
 Author: [hyparam](https://github.com/hyparam)
 
-Stars: 979
+Stars: 981
 
 Forks: 53
 
@@ -47300,9 +47444,9 @@ Repository: [iamkun/dayjs](https://github.com/iamkun/dayjs)
 
 Author: [iamkun](https://github.com/iamkun)
 
-Stars: 48640
+Stars: 48635
 
-Forks: 3120
+Forks: 3161
 
 License: MIT License
 
@@ -47317,9 +47461,9 @@ Repository: [immerjs/immer](https://github.com/immerjs/immer)
 
 Author: [immerjs](https://github.com/immerjs)
 
-Stars: 29003
+Stars: 29005
 
-Forks: 913
+Forks: 915
 
 License: MIT License
 
@@ -47336,7 +47480,7 @@ Author: [indutny](https://github.com/indutny)
 
 Stars: 1765
 
-Forks: 525
+Forks: 527
 
 License: Other
 
@@ -47368,9 +47512,9 @@ Repository: [jamiebuilds/the-super-tiny-compiler](https://github.com/jamiebuilds
 
 Author: [jamiebuilds](https://github.com/jamiebuilds)
 
-Stars: 28550
+Stars: 28552
 
-Forks: 2839
+Forks: 2837
 
 License: Creative Commons Attribution 4.0 International
 
@@ -47385,9 +47529,9 @@ Repository: [jashkenas/underscore](https://github.com/jashkenas/underscore)
 
 Author: [jashkenas](https://github.com/jashkenas)
 
-Stars: 27294
+Stars: 27289
 
-Forks: 5411
+Forks: 5410
 
 License: MIT License
 
@@ -47487,9 +47631,9 @@ Repository: [knex/knex](https://github.com/knex/knex)
 
 Author: [knex](https://github.com/knex)
 
-Stars: 20334
+Stars: 20332
 
-Forks: 2240
+Forks: 2239
 
 License: MIT License
 
@@ -47640,9 +47784,9 @@ Repository: [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma)
 
 Author: [louislam](https://github.com/louislam)
 
-Stars: 94906
+Stars: 95086
 
-Forks: 8893
+Forks: 8894
 
 License: MIT License
 
@@ -47708,9 +47852,9 @@ Repository: [meta/hermes](https://github.com/meta/hermes)
 
 Author: [meta](https://github.com/meta)
 
-Stars: 11460
+Stars: 11468
 
-Forks: 905
+Forks: 906
 
 License: MIT License
 
@@ -47725,7 +47869,7 @@ Repository: [metaskills/experts](https://github.com/metaskills/experts)
 
 Author: [metaskills](https://github.com/metaskills)
 
-Stars: 1061
+Stars: 1062
 
 Forks: 61
 
@@ -47742,9 +47886,9 @@ Repository: [mindcraft-bots/mindcraft](https://github.com/mindcraft-bots/mindcra
 
 Author: [mindcraft-bots](https://github.com/mindcraft-bots)
 
-Stars: 6057
+Stars: 6068
 
-Forks: 1018
+Forks: 1030
 
 License: MIT License
 
@@ -47759,9 +47903,9 @@ Repository: [mui/material-ui](https://github.com/mui/material-ui)
 
 Author: [mui](https://github.com/mui)
 
-Stars: 99399
+Stars: 99435
 
-Forks: 32454
+Forks: 32448
 
 License: MIT License
 
@@ -47827,9 +47971,9 @@ Repository: [mysqljs/mysql](https://github.com/mysqljs/mysql)
 
 Author: [mysqljs](https://github.com/mysqljs)
 
-Stars: 18612
+Stars: 18611
 
-Forks: 2515
+Forks: 2512
 
 License: MIT License
 
@@ -47878,7 +48022,7 @@ Repository: [niespodd/browser-fingerprinting](https://github.com/niespodd/browse
 
 Author: [niespodd](https://github.com/niespodd)
 
-Stars: 5172
+Stars: 5176
 
 Forks: 277
 
@@ -47963,9 +48107,9 @@ Repository: [patriksimek/vm2](https://github.com/patriksimek/vm2)
 
 Author: [patriksimek](https://github.com/patriksimek)
 
-Stars: 4117
+Stars: 4119
 
-Forks: 334
+Forks: 335
 
 License: MIT License
 
@@ -48014,7 +48158,7 @@ Repository: [postmanlabs/postman-code-generators](https://github.com/postmanlabs
 
 Author: [postmanlabs](https://github.com/postmanlabs)
 
-Stars: 1049
+Stars: 1048
 
 Forks: 382
 
@@ -48031,7 +48175,7 @@ Repository: [prebuild/prebuild-install](https://github.com/prebuild/prebuild-ins
 
 Author: [prebuild](https://github.com/prebuild)
 
-Stars: 115
+Stars: 116
 
 Forks: 89
 
@@ -48048,9 +48192,9 @@ Repository: [protobufjs/protobuf.js](https://github.com/protobufjs/protobuf.js)
 
 Author: [protobufjs](https://github.com/protobufjs)
 
-Stars: 10609
+Stars: 10613
 
-Forks: 1860
+Forks: 1864
 
 License: Other
 
@@ -48082,7 +48226,7 @@ Repository: [rebrowser/rebrowser-patches](https://github.com/rebrowser/rebrowser
 
 Author: [rebrowser](https://github.com/rebrowser)
 
-Stars: 1474
+Stars: 1483
 
 Forks: 86
 
@@ -48099,7 +48243,7 @@ Repository: [remy/jsconsole](https://github.com/remy/jsconsole)
 
 Author: [remy](https://github.com/remy)
 
-Stars: 1927
+Stars: 1928
 
 Forks: 328
 
@@ -48203,7 +48347,7 @@ Author: [seydx](https://github.com/seydx)
 
 Stars: 712
 
-Forks: 97
+Forks: 96
 
 License: MIT License
 
@@ -48220,7 +48364,7 @@ Author: [sindresorhus](https://github.com/sindresorhus)
 
 Stars: 1319
 
-Forks: 95
+Forks: 96
 
 License: MIT License
 
@@ -48269,9 +48413,9 @@ Repository: [svg/svgo](https://github.com/svg/svgo)
 
 Author: [svg](https://github.com/svg)
 
-Stars: 22839
+Stars: 22851
 
-Forks: 1500
+Forks: 1507
 
 License: MIT License
 
@@ -48354,7 +48498,7 @@ Repository: [thoughtspile/awesome-tiny-js](https://github.com/thoughtspile/aweso
 
 Author: [thoughtspile](https://github.com/thoughtspile)
 
-Stars: 777
+Stars: 778
 
 Forks: 13
 
@@ -48405,9 +48549,9 @@ Repository: [usebruno/bruno](https://github.com/usebruno/bruno)
 
 Author: [usebruno](https://github.com/usebruno)
 
-Stars: 48573
+Stars: 48683
 
-Forks: 3160
+Forks: 3187
 
 License: MIT License
 
@@ -48422,9 +48566,9 @@ Repository: [uswds/uswds](https://github.com/uswds/uswds)
 
 Author: [uswds](https://github.com/uswds)
 
-Stars: 7252
+Stars: 7256
 
-Forks: 1124
+Forks: 1125
 
 License: Other
 
@@ -48439,9 +48583,9 @@ Repository: [vercel/pkg](https://github.com/vercel/pkg)
 
 Author: [vercel](https://github.com/vercel)
 
-Stars: 24291
+Stars: 24288
 
-Forks: 1077
+Forks: 1075
 
 License: MIT License
 
@@ -48473,7 +48617,7 @@ Repository: [windowjs/windowjs](https://github.com/windowjs/windowjs)
 
 Author: [windowjs](https://github.com/windowjs)
 
-Stars: 2257
+Stars: 2256
 
 Forks: 62
 
@@ -48509,7 +48653,7 @@ Author: [xyproto](https://github.com/xyproto)
 
 Stars: 3028
 
-Forks: 149
+Forks: 150
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -48560,7 +48704,7 @@ Author: [zloirock](https://github.com/zloirock)
 
 Stars: 25510
 
-Forks: 1674
+Forks: 1672
 
 License: MIT License
 
@@ -48583,7 +48727,7 @@ Repository: [kubernetes-sigs/kubespray](https://github.com/kubernetes-sigs/kubes
 
 Author: [kubernetes-sigs](https://github.com/kubernetes-sigs)
 
-Stars: 18861
+Stars: 18870
 
 Forks: 6934
 
@@ -48608,9 +48752,9 @@ Repository: [google/jsonnet](https://github.com/google/jsonnet)
 
 Author: [google](https://github.com/google)
 
-Stars: 7603
+Stars: 7606
 
-Forks: 484
+Forks: 485
 
 License: Apache License 2.0
 
@@ -48633,9 +48777,9 @@ Repository: [JuliaLang/julia](https://github.com/JuliaLang/julia)
 
 Author: [JuliaLang](https://github.com/JuliaLang)
 
-Stars: 49308
+Stars: 49316
 
-Forks: 5972
+Forks: 5969
 
 License: MIT License
 
@@ -48697,9 +48841,9 @@ Repository: [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundati
 
 Author: [AI4Finance-Foundation](https://github.com/AI4Finance-Foundation)
 
-Stars: 17185
+Stars: 17226
 
-Forks: 3666
+Forks: 3671
 
 License: MIT License
 
@@ -48782,9 +48926,9 @@ Repository: [HVision-NKU/StoryDiffusion](https://github.com/HVision-NKU/StoryDif
 
 Author: [HVision-NKU](https://github.com/HVision-NKU)
 
-Stars: 6504
+Stars: 6505
 
-Forks: 654
+Forks: 653
 
 License: Apache License 2.0
 
@@ -48850,7 +48994,7 @@ Repository: [NirDiamant/Prompt_Engineering](https://github.com/NirDiamant/Prompt
 
 Author: [NirDiamant](https://github.com/NirDiamant)
 
-Stars: 7942
+Stars: 7943
 
 Forks: 1037
 
@@ -48884,9 +49028,9 @@ Repository: [Stability-AI/StableLM](https://github.com/Stability-AI/StableLM)
 
 Author: [Stability-AI](https://github.com/Stability-AI)
 
-Stars: 15650
+Stars: 15646
 
-Forks: 995
+Forks: 993
 
 License: Apache License 2.0
 
@@ -48920,7 +49064,7 @@ Author: [Vaibhavs10](https://github.com/Vaibhavs10)
 
 Stars: 13054
 
-Forks: 952
+Forks: 951
 
 License: Apache License 2.0
 
@@ -48935,9 +49079,9 @@ Repository: [advimman/lama](https://github.com/advimman/lama)
 
 Author: [advimman](https://github.com/advimman)
 
-Stars: 10417
+Stars: 10429
 
-Forks: 1087
+Forks: 1086
 
 License: Apache License 2.0
 
@@ -48952,9 +49096,9 @@ Repository: [alembics/disco-diffusion](https://github.com/alembics/disco-diffusi
 
 Author: [alembics](https://github.com/alembics)
 
-Stars: 7380
+Stars: 7377
 
-Forks: 1078
+Forks: 1077
 
 License: Other
 
@@ -49003,7 +49147,7 @@ Repository: [dscripka/openWakeWord](https://github.com/dscripka/openWakeWord)
 
 Author: [dscripka](https://github.com/dscripka)
 
-Stars: 2975
+Stars: 2982
 
 Forks: 370
 
@@ -49037,7 +49181,7 @@ Repository: [gitgik/distributed-system-design](https://github.com/gitgik/distrib
 
 Author: [gitgik](https://github.com/gitgik)
 
-Stars: 493
+Stars: 494
 
 Forks: 100
 
@@ -49054,9 +49198,9 @@ Repository: [google-deepmind/deepmind-research](https://github.com/google-deepmi
 
 Author: [google-deepmind](https://github.com/google-deepmind)
 
-Stars: 15302
+Stars: 15322
 
-Forks: 2914
+Forks: 2913
 
 License: Apache License 2.0
 
@@ -49088,9 +49232,9 @@ Repository: [google-gemini/cookbook](https://github.com/google-gemini/cookbook)
 
 Author: [google-gemini](https://github.com/google-gemini)
 
-Stars: 17990
+Stars: 18091
 
-Forks: 2833
+Forks: 2843
 
 License: Apache License 2.0
 
@@ -49105,7 +49249,7 @@ Repository: [google-research/big_vision](https://github.com/google-research/big_
 
 Author: [google-research](https://github.com/google-research)
 
-Stars: 3580
+Stars: 3581
 
 Forks: 236
 
@@ -49122,7 +49266,7 @@ Repository: [google-research/inksight](https://github.com/google-research/inksig
 
 Author: [google-research](https://github.com/google-research)
 
-Stars: 1021
+Stars: 1024
 
 Forks: 76
 
@@ -49139,7 +49283,7 @@ Repository: [google-research/kubric](https://github.com/google-research/kubric)
 
 Author: [google-research](https://github.com/google-research)
 
-Stars: 2860
+Stars: 2865
 
 Forks: 280
 
@@ -49173,9 +49317,9 @@ Repository: [harvardnlp/annotated-transformer](https://github.com/harvardnlp/ann
 
 Author: [harvardnlp](https://github.com/harvardnlp)
 
-Stars: 7611
+Stars: 7617
 
-Forks: 1581
+Forks: 1582
 
 License: MIT License
 
@@ -49207,9 +49351,9 @@ Repository: [huggingface/setfit](https://github.com/huggingface/setfit)
 
 Author: [huggingface](https://github.com/huggingface)
 
-Stars: 2875
+Stars: 2874
 
-Forks: 277
+Forks: 279
 
 License: Apache License 2.0
 
@@ -49277,7 +49421,7 @@ Author: [microsoft](https://github.com/microsoft)
 
 Stars: 1754
 
-Forks: 105
+Forks: 106
 
 License: MIT License
 
@@ -49292,9 +49436,9 @@ Repository: [mistralai/mistral-inference](https://github.com/mistralai/mistral-i
 
 Author: [mistralai](https://github.com/mistralai)
 
-Stars: 10820
+Stars: 10819
 
-Forks: 1066
+Forks: 1063
 
 License: Apache License 2.0
 
@@ -49309,9 +49453,9 @@ Repository: [naklecha/llama3-from-scratch](https://github.com/naklecha/llama3-fr
 
 Author: [naklecha](https://github.com/naklecha)
 
-Stars: 15194
+Stars: 15193
 
-Forks: 1268
+Forks: 1266
 
 License: MIT License
 
@@ -49343,9 +49487,9 @@ Repository: [sweepai/sweep](https://github.com/sweepai/sweep)
 
 Author: [sweepai](https://github.com/sweepai)
 
-Stars: 7702
+Stars: 7699
 
-Forks: 465
+Forks: 462
 
 License: Other
 
@@ -49360,7 +49504,7 @@ Repository: [teddylee777/langchain-kr](https://github.com/teddylee777/langchain-
 
 Author: [teddylee777](https://github.com/teddylee777)
 
-Stars: 2058
+Stars: 2059
 
 Forks: 727
 
@@ -49385,9 +49529,9 @@ Repository: [blacktop/ipsw-diffs](https://github.com/blacktop/ipsw-diffs)
 
 Author: [blacktop](https://github.com/blacktop)
 
-Stars: 925
+Stars: 928
 
-Forks: 48
+Forks: 49
 
 License: MIT License
 
@@ -49417,7 +49561,7 @@ IPSW Diffs
 * [nullbytepl/CarrierVanityName](#nullbyteplcarriervanityname)
 * [phhusson/ims](#phhussonims)
 * [pple-link/pple-assets](#pple-linkpple-assets)
-* [rushiranpise/morphe-patches](#rushiranpisemorphe-patches)
+* [rushiforai/morphe-patches](#rushiforaimorphe-patches)
 * [team-spotube/spotube](#team-spotubespotube)
 * [technical-learn-room/kotlin-learn](#technical-learn-roomkotlin-learn)
 * [topjohnwu/Magisk](#topjohnwumagisk)
@@ -49432,7 +49576,7 @@ Repository: [AmpleReVanced/revanced-patches](https://github.com/AmpleReVanced/re
 
 Author: [AmpleReVanced](https://github.com/AmpleReVanced)
 
-Stars: 203
+Stars: 205
 
 Forks: 23
 
@@ -49466,9 +49610,9 @@ Repository: [Kotlin/kotlinx-rpc](https://github.com/Kotlin/kotlinx-rpc)
 
 Author: [Kotlin](https://github.com/Kotlin)
 
-Stars: 1080
+Stars: 1079
 
-Forks: 51
+Forks: 52
 
 License: Apache License 2.0
 
@@ -49483,9 +49627,9 @@ Repository: [MatsuriDayo/Matsuri](https://github.com/MatsuriDayo/Matsuri)
 
 Author: [MatsuriDayo](https://github.com/MatsuriDayo)
 
-Stars: 2482
+Stars: 2481
 
-Forks: 238
+Forks: 237
 
 License: Other
 
@@ -49500,7 +49644,7 @@ Repository: [MatsuriDayo/NekoBoxForAndroid](https://github.com/MatsuriDayo/NekoB
 
 Author: [MatsuriDayo](https://github.com/MatsuriDayo)
 
-Stars: 23629
+Stars: 23670
 
 Forks: 1995
 
@@ -49517,9 +49661,9 @@ Repository: [MetaCubeX/ClashMetaForAndroid](https://github.com/MetaCubeX/ClashMe
 
 Author: [MetaCubeX](https://github.com/MetaCubeX)
 
-Stars: 50251
+Stars: 50609
 
-Forks: 3100
+Forks: 3122
 
 License: GNU General Public License v3.0
 
@@ -49534,9 +49678,9 @@ Repository: [Nai64/Nai64Patches](https://github.com/Nai64/Nai64Patches)
 
 Author: [Nai64](https://github.com/Nai64)
 
-Stars: 613
+Stars: 625
 
-Forks: 15
+Forks: 16
 
 License: GNU General Public License v3.0
 
@@ -49551,7 +49695,7 @@ Repository: [Tommy-Geenexus/exif-eraser](https://github.com/Tommy-Geenexus/exif-
 
 Author: [Tommy-Geenexus](https://github.com/Tommy-Geenexus)
 
-Stars: 440
+Stars: 441
 
 Forks: 10
 
@@ -49568,9 +49712,9 @@ Repository: [breezy-weather/breezy-weather](https://github.com/breezy-weather/br
 
 Author: [breezy-weather](https://github.com/breezy-weather)
 
-Stars: 12134
+Stars: 12193
 
-Forks: 443
+Forks: 449
 
 License: GNU Lesser General Public License v3.0
 
@@ -49602,9 +49746,9 @@ Repository: [divkit/divkit](https://github.com/divkit/divkit)
 
 Author: [divkit](https://github.com/divkit)
 
-Stars: 2711
+Stars: 2714
 
-Forks: 199
+Forks: 200
 
 License: Other
 
@@ -49619,9 +49763,9 @@ Repository: [florisboard/florisboard](https://github.com/florisboard/florisboard
 
 Author: [florisboard](https://github.com/florisboard)
 
-Stars: 8802
+Stars: 8815
 
-Forks: 772
+Forks: 780
 
 License: Apache License 2.0
 
@@ -49653,9 +49797,9 @@ Repository: [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)
 
 Author: [google-ai-edge](https://github.com/google-ai-edge)
 
-Stars: 25472
+Stars: 25536
 
-Forks: 2857
+Forks: 2867
 
 License: Apache License 2.0
 
@@ -49670,9 +49814,9 @@ Repository: [kyujin-cho/pixel-volte-patch](https://github.com/kyujin-cho/pixel-v
 
 Author: [kyujin-cho](https://github.com/kyujin-cho)
 
-Stars: 3131
+Stars: 3138
 
-Forks: 233
+Forks: 232
 
 License: GNU General Public License v3.0
 
@@ -49706,7 +49850,7 @@ Author: [phhusson](https://github.com/phhusson)
 
 Stars: 188
 
-Forks: 50
+Forks: 52
 
 License: GNU General Public License v2.0
 
@@ -49731,16 +49875,16 @@ License: Other
 
 [✅ Return to Kotlin](#kotlin)
 
-<a name="repo-fyjhefnltqiewnifm5vb2pax"></a>
-## rushiranpise/morphe-patches
+<a name="repo-5qrxovhmjis5jqhu4yjl4kb5"></a>
+## rushiforai/morphe-patches
 
-Repository: [rushiranpise/morphe-patches](https://github.com/rushiranpise/morphe-patches)
+Repository: [rushiforai/morphe-patches](https://github.com/rushiforai/morphe-patches)
 
-Author: [rushiranpise](https://github.com/rushiranpise)
+Author: [rushiforai](https://github.com/rushiforai)
 
-Stars: 1105
+Stars: 1115
 
-Forks: 75
+Forks: 81
 
 License: GNU General Public License v3.0
 
@@ -49755,9 +49899,9 @@ Repository: [team-spotube/spotube](https://github.com/team-spotube/spotube)
 
 Author: [team-spotube](https://github.com/team-spotube)
 
-Stars: 50954
+Stars: 51062
 
-Forks: 2425
+Forks: 2437
 
 License: GNU Affero General Public License v3.0
 
@@ -49789,9 +49933,9 @@ Repository: [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk)
 
 Author: [topjohnwu](https://github.com/topjohnwu)
 
-Stars: 64317
+Stars: 64451
 
-Forks: 19536
+Forks: 19626
 
 License: GNU General Public License v3.0
 
@@ -49806,9 +49950,9 @@ Repository: [yairm210/Unciv](https://github.com/yairm210/Unciv)
 
 Author: [yairm210](https://github.com/yairm210)
 
-Stars: 11647
+Stars: 11687
 
-Forks: 2090
+Forks: 2113
 
 License: Mozilla Public License 2.0
 
@@ -49831,9 +49975,9 @@ Repository: [longfellow-zk/longfellow-zk](https://github.com/longfellow-zk/longf
 
 Author: [longfellow-zk](https://github.com/longfellow-zk)
 
-Stars: 1339
+Stars: 1342
 
-Forks: 131
+Forks: 132
 
 License: Apache License 2.0
 
@@ -49860,7 +50004,7 @@ Repository: [NvChad/NvChad](https://github.com/NvChad/NvChad)
 
 Author: [NvChad](https://github.com/NvChad)
 
-Stars: 28562
+Stars: 28571
 
 Forks: 2206
 
@@ -49879,7 +50023,7 @@ Author: [SpartanJ](https://github.com/SpartanJ)
 
 Stars: 1708
 
-Forks: 32
+Forks: 33
 
 License: MIT License
 
@@ -49894,9 +50038,9 @@ Repository: [folke/trouble.nvim](https://github.com/folke/trouble.nvim)
 
 Author: [folke](https://github.com/folke)
 
-Stars: 6944
+Stars: 6975
 
-Forks: 215
+Forks: 218
 
 License: Apache License 2.0
 
@@ -49911,7 +50055,7 @@ Repository: [nvim-tree/nvim-tree.lua](https://github.com/nvim-tree/nvim-tree.lua
 
 Author: [nvim-tree](https://github.com/nvim-tree)
 
-Stars: 8693
+Stars: 8698
 
 Forks: 643
 
@@ -49928,7 +50072,7 @@ Repository: [wbthomason/packer.nvim](https://github.com/wbthomason/packer.nvim)
 
 Author: [wbthomason](https://github.com/wbthomason)
 
-Stars: 8085
+Stars: 8081
 
 Forks: 263
 
@@ -49953,7 +50097,7 @@ Repository: [jsdotlua/react-lua](https://github.com/jsdotlua/react-lua)
 
 Author: [jsdotlua](https://github.com/jsdotlua)
 
-Stars: 585
+Stars: 587
 
 Forks: 24
 
@@ -49979,7 +50123,7 @@ Repository: [codedgar/Puppertino](https://github.com/codedgar/Puppertino)
 
 Author: [codedgar](https://github.com/codedgar)
 
-Stars: 1220
+Stars: 1222
 
 Forks: 49
 
@@ -50021,9 +50165,9 @@ Repository: [triton-lang/triton](https://github.com/triton-lang/triton)
 
 Author: [triton-lang](https://github.com/triton-lang)
 
-Stars: 20645
+Stars: 20671
 
-Forks: 3450
+Forks: 3465
 
 License: MIT License
 
@@ -50046,7 +50190,7 @@ Repository: [PartialVolume/shredos.x86_64](https://github.com/PartialVolume/shre
 
 Author: [PartialVolume](https://github.com/PartialVolume)
 
-Stars: 3291
+Stars: 3295
 
 Forks: 151
 
@@ -50071,9 +50215,9 @@ Repository: [codecrafters-io/build-your-own-x](https://github.com/codecrafters-i
 
 Author: [codecrafters-io](https://github.com/codecrafters-io)
 
-Stars: 565598
+Stars: 566720
 
-Forks: 52848
+Forks: 52937
 
 License: Other
 
@@ -50096,9 +50240,9 @@ Repository: [nim-lang/Nim](https://github.com/nim-lang/Nim)
 
 Author: [nim-lang](https://github.com/nim-lang)
 
-Stars: 18335
+Stars: 18386
 
-Forks: 1578
+Forks: 1580
 
 License: Other
 
@@ -50121,9 +50265,9 @@ Repository: [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs)
 
 Author: [NixOS](https://github.com/NixOS)
 
-Stars: 26958
+Stars: 27019
 
-Forks: 20864
+Forks: 20918
 
 License: MIT License
 
@@ -50191,7 +50335,7 @@ Author: [tzmax](https://github.com/tzmax)
 
 Stars: 1265
 
-Forks: 101
+Forks: 102
 
 License: GNU General Public License v3.0
 
@@ -50295,9 +50439,9 @@ Repository: [BookStackApp/BookStack](https://github.com/BookStackApp/BookStack)
 
 Author: [BookStackApp](https://github.com/BookStackApp)
 
-Stars: 19154
+Stars: 19165
 
-Forks: 2437
+Forks: 2434
 
 License: MIT License
 
@@ -50312,9 +50456,9 @@ Repository: [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS)
 
 Author: [FreshRSS](https://github.com/FreshRSS)
 
-Stars: 16675
+Stars: 16715
 
-Forks: 1358
+Forks: 1373
 
 License: GNU Affero General Public License v3.0
 
@@ -50329,9 +50473,9 @@ Repository: [LycheeOrg/Lychee](https://github.com/LycheeOrg/Lychee)
 
 Author: [LycheeOrg](https://github.com/LycheeOrg)
 
-Stars: 4339
+Stars: 4342
 
-Forks: 385
+Forks: 387
 
 License: MIT License
 
@@ -50346,9 +50490,9 @@ Repository: [Piwigo/Piwigo](https://github.com/Piwigo/Piwigo)
 
 Author: [Piwigo](https://github.com/Piwigo)
 
-Stars: 3891
+Stars: 3890
 
-Forks: 491
+Forks: 493
 
 License: GNU General Public License v2.0
 
@@ -50363,9 +50507,9 @@ Repository: [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge)
 
 Author: [RSS-Bridge](https://github.com/RSS-Bridge)
 
-Stars: 9380
+Stars: 9386
 
-Forks: 1267
+Forks: 1274
 
 License: The Unlicense
 
@@ -50397,9 +50541,9 @@ Repository: [coollabsio/coolify](https://github.com/coollabsio/coolify)
 
 Author: [coollabsio](https://github.com/coollabsio)
 
-Stars: 66477
+Stars: 67419
 
-Forks: 6032
+Forks: 6164
 
 License: Apache License 2.0
 
@@ -50414,9 +50558,9 @@ Repository: [filegator/filegator](https://github.com/filegator/filegator)
 
 Author: [filegator](https://github.com/filegator)
 
-Stars: 3095
+Stars: 3096
 
-Forks: 461
+Forks: 462
 
 License: MIT License
 
@@ -50450,7 +50594,7 @@ Author: [hochenggang](https://github.com/hochenggang)
 
 Stars: 121
 
-Forks: 18
+Forks: 19
 
 License: Other
 
@@ -50482,9 +50626,9 @@ Repository: [jsuto/piler](https://github.com/jsuto/piler)
 
 Author: [jsuto](https://github.com/jsuto)
 
-Stars: 363
+Stars: 366
 
-Forks: 59
+Forks: 60
 
 License: Other
 
@@ -50518,7 +50662,7 @@ Author: [mitchmac](https://github.com/mitchmac)
 
 Stars: 694
 
-Forks: 233
+Forks: 235
 
 License: GNU General Public License v3.0
 
@@ -50533,7 +50677,7 @@ Repository: [paragonie/paseto](https://github.com/paragonie/paseto)
 
 Author: [paragonie](https://github.com/paragonie)
 
-Stars: 3398
+Stars: 3399
 
 Forks: 108
 
@@ -50567,9 +50711,9 @@ Repository: [pmmp/PocketMine-MP](https://github.com/pmmp/PocketMine-MP)
 
 Author: [pmmp](https://github.com/pmmp)
 
-Stars: 3576
+Stars: 3575
 
-Forks: 1679
+Forks: 1676
 
 License: GNU Lesser General Public License v3.0
 
@@ -50584,7 +50728,7 @@ Repository: [ravenscroftj/freshrss-flaresolverr-extension](https://github.com/ra
 
 Author: [ravenscroftj](https://github.com/ravenscroftj)
 
-Stars: 72
+Stars: 73
 
 Forks: 6
 
@@ -50601,7 +50745,7 @@ Repository: [rhymix/rhymix](https://github.com/rhymix/rhymix)
 
 Author: [rhymix](https://github.com/rhymix)
 
-Stars: 297
+Stars: 298
 
 Forks: 135
 
@@ -50618,7 +50762,7 @@ Repository: [slince/spike](https://github.com/slince/spike)
 
 Author: [slince](https://github.com/slince)
 
-Stars: 671
+Stars: 670
 
 Forks: 116
 
@@ -50635,9 +50779,9 @@ Repository: [the-benchmarker/web-frameworks](https://github.com/the-benchmarker/
 
 Author: [the-benchmarker](https://github.com/the-benchmarker)
 
-Stars: 7097
+Stars: 7096
 
-Forks: 755
+Forks: 756
 
 License: MIT License
 
@@ -50661,9 +50805,9 @@ Repository: [brendangregg/FlameGraph](https://github.com/brendangregg/FlameGraph
 
 Author: [brendangregg](https://github.com/brendangregg)
 
-Stars: 19857
+Stars: 19861
 
-Forks: 2109
+Forks: 2107
 
 License: Other
 
@@ -50678,7 +50822,7 @@ Repository: [brucemiller/LaTeXML](https://github.com/brucemiller/LaTeXML)
 
 Author: [brucemiller](https://github.com/brucemiller)
 
-Stars: 1327
+Stars: 1326
 
 Forks: 164
 
@@ -50703,9 +50847,9 @@ Repository: [ponylang/ponyc](https://github.com/ponylang/ponyc)
 
 Author: [ponylang](https://github.com/ponylang)
 
-Stars: 6229
+Stars: 6233
 
-Forks: 442
+Forks: 444
 
 License: BSD 2-Clause "Simplified" License
 
@@ -50728,9 +50872,9 @@ Repository: [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas)
 
 Author: [Atlas-OS](https://github.com/Atlas-OS)
 
-Stars: 22254
+Stars: 22368
 
-Forks: 787
+Forks: 791
 
 License: GNU General Public License v3.0
 
@@ -50755,6 +50899,7 @@ An open and lightweight modification to Windows, designed to optimise performanc
 * [Bklieger/infinite-bookshelf](#bkliegerinfinite-bookshelf)
 * [BlinkDL/RWKV-LM](#blinkdlrwkv-lm)
 * [Clivern/Cattle](#cliverncattle)
+* [CloakHQ/CloakBrowser](#cloakhqcloakbrowser)
 * [DachunKai/EvTexture](#dachunkaievtexture)
 * [DavidBuchanan314/ambiguous-png-packer](#davidbuchanan314ambiguous-png-packer)
 * [DigitalPhonetics/IMS-Toucan](#digitalphoneticsims-toucan)
@@ -50777,7 +50922,6 @@ An open and lightweight modification to Windows, designed to optimise performanc
 * [JusperLee/SPMamba](#jusperleespmamba)
 * [Kkevsterrr/geneva](#kkevsterrrgeneva)
 * [KoljaB/RealtimeTTS](#koljabrealtimetts)
-* [Leeroo-AI/mergoo](#leeroo-aimergoo)
 * [LexiestLeszek/scrapeGPT](#lexiestleszekscrapegpt)
 * [Liyan06/MiniCheck](#liyan06minicheck)
 * [LudovicRousseau/pyscard](#ludovicrousseaupyscard)
@@ -50812,7 +50956,6 @@ An open and lightweight modification to Windows, designed to optimise performanc
 * [Supervisor/supervisor](#supervisorsupervisor)
 * [THU-MIG/yolov10](#thu-migyolov10)
 * [TencentARC/GFPGAN](#tencentarcgfpgan)
-* [TensorSpeech/TensorFlowTTS](#tensorspeechtensorflowtts)
 * [Textualize/textual](#textualizetextual)
 * [The-Vibe-Company/megaparse](#the-vibe-companymegaparse)
 * [TheAlgorithms/Python](#thealgorithmspython)
@@ -50865,6 +51008,7 @@ An open and lightweight modification to Windows, designed to optimise performanc
 * [dacoonkr/ScratchEntry](#dacoonkrscratchentry)
 * [daje0601/hwp_to_markdown](#daje0601hwp_to_markdown)
 * [datajuicer/data-juicer](#datajuicerdata-juicer)
+* [dathudeptrai/TensorFlowTTS](#dathudeptraitensorflowtts)
 * [davidhalter/jedi](#davidhalterjedi)
 * [davidkim205/kollm_evaluation](#davidkim205kollm_evaluation)
 * [davidkim205/translation](#davidkim205translation)
@@ -51106,9 +51250,9 @@ Repository: [3b1b/manim](https://github.com/3b1b/manim)
 
 Author: [3b1b](https://github.com/3b1b)
 
-Stars: 96975
+Stars: 97142
 
-Forks: 7944
+Forks: 7957
 
 License: MIT License
 
@@ -51123,9 +51267,9 @@ Repository: [567-labs/instructor](https://github.com/567-labs/instructor)
 
 Author: [567-labs](https://github.com/567-labs)
 
-Stars: 14145
+Stars: 14160
 
-Forks: 1412
+Forks: 1430
 
 License: MIT License
 
@@ -51140,9 +51284,9 @@ Repository: [AI-Hypercomputer/maxtext](https://github.com/AI-Hypercomputer/maxte
 
 Author: [AI-Hypercomputer](https://github.com/AI-Hypercomputer)
 
-Stars: 2477
+Stars: 2491
 
-Forks: 653
+Forks: 656
 
 License: Apache License 2.0
 
@@ -51174,9 +51318,9 @@ Repository: [Aider-AI/aider](https://github.com/Aider-AI/aider)
 
 Author: [Aider-AI](https://github.com/Aider-AI)
 
-Stars: 50266
+Stars: 50331
 
-Forks: 5192
+Forks: 5208
 
 License: Apache License 2.0
 
@@ -51191,9 +51335,9 @@ Repository: [Alex313031/thorium](https://github.com/Alex313031/thorium)
 
 Author: [Alex313031](https://github.com/Alex313031)
 
-Stars: 7661
+Stars: 7674
 
-Forks: 304
+Forks: 305
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -51276,7 +51420,7 @@ Repository: [Bklieger/infinite-bookshelf](https://github.com/Bklieger/infinite-b
 
 Author: [Bklieger](https://github.com/Bklieger)
 
-Stars: 1553
+Stars: 1552
 
 Forks: 327
 
@@ -51293,9 +51437,9 @@ Repository: [BlinkDL/RWKV-LM](https://github.com/BlinkDL/RWKV-LM)
 
 Author: [BlinkDL](https://github.com/BlinkDL)
 
-Stars: 14794
+Stars: 14795
 
-Forks: 1029
+Forks: 1028
 
 License: Apache License 2.0
 
@@ -51310,13 +51454,30 @@ Repository: [Clivern/Cattle](https://github.com/Clivern/Cattle)
 
 Author: [Clivern](https://github.com/Clivern)
 
-Stars: 71
+Stars: 70
 
 Forks: 8
 
 License: Apache License 2.0
 
 🐺 Platform to Run and Share Code. It Supports PHP, Python, Ruby, Elixir, Java, Go, Rust, C and C++.
+
+[✅ Return to Python](#python)
+
+<a name="repo-iaytq6wgidy6pjv3nyk4inrg"></a>
+## CloakHQ/CloakBrowser
+
+Repository: [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser)
+
+Author: [CloakHQ](https://github.com/CloakHQ)
+
+Stars: 35126
+
+Forks: 3007
+
+License: MIT License
+
+Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
 
 [✅ Return to Python](#python)
 
@@ -51327,9 +51488,9 @@ Repository: [DachunKai/EvTexture](https://github.com/DachunKai/EvTexture)
 
 Author: [DachunKai](https://github.com/DachunKai)
 
-Stars: 1209
+Stars: 1211
 
-Forks: 75
+Forks: 76
 
 License: Apache License 2.0
 
@@ -51361,7 +51522,7 @@ Repository: [DigitalPhonetics/IMS-Toucan](https://github.com/DigitalPhonetics/IM
 
 Author: [DigitalPhonetics](https://github.com/DigitalPhonetics)
 
-Stars: 2213
+Stars: 2214
 
 Forks: 318
 
@@ -51378,9 +51539,9 @@ Repository: [Doriandarko/claude-engineer](https://github.com/Doriandarko/claude-
 
 Author: [Doriandarko](https://github.com/Doriandarko)
 
-Stars: 11233
+Stars: 11235
 
-Forks: 1161
+Forks: 1160
 
 License: Other
 
@@ -51431,7 +51592,7 @@ Author: [EleutherAI](https://github.com/EleutherAI)
 
 Stars: 8246
 
-Forks: 953
+Forks: 951
 
 License: MIT License
 
@@ -51463,9 +51624,9 @@ Repository: [FlagOpen/FlagEmbedding](https://github.com/FlagOpen/FlagEmbedding)
 
 Author: [FlagOpen](https://github.com/FlagOpen)
 
-Stars: 12363
+Stars: 12378
 
-Forks: 952
+Forks: 957
 
 License: MIT License
 
@@ -51480,9 +51641,9 @@ Repository: [FlareSolverr/FlareSolverr](https://github.com/FlareSolverr/FlareSol
 
 Author: [FlareSolverr](https://github.com/FlareSolverr)
 
-Stars: 16320
+Stars: 16360
 
-Forks: 1309
+Forks: 1311
 
 License: MIT License
 
@@ -51514,9 +51675,9 @@ Repository: [GeeeekExplorer/nano-vllm](https://github.com/GeeeekExplorer/nano-vl
 
 Author: [GeeeekExplorer](https://github.com/GeeeekExplorer)
 
-Stars: 16583
+Stars: 16655
 
-Forks: 2895
+Forks: 2916
 
 License: MIT License
 
@@ -51531,9 +51692,9 @@ Repository: [GrapheneOS/Vanadium](https://github.com/GrapheneOS/Vanadium)
 
 Author: [GrapheneOS](https://github.com/GrapheneOS)
 
-Stars: 2330
+Stars: 2353
 
-Forks: 167
+Forks: 166
 
 License: Other
 
@@ -51548,7 +51709,7 @@ Repository: [HarryR/z80ai](https://github.com/HarryR/z80ai)
 
 Author: [HarryR](https://github.com/HarryR)
 
-Stars: 1142
+Stars: 1143
 
 Forks: 48
 
@@ -51582,7 +51743,7 @@ Repository: [HermanMartinus/bearblog](https://github.com/HermanMartinus/bearblog
 
 Author: [HermanMartinus](https://github.com/HermanMartinus)
 
-Stars: 5235
+Stars: 5237
 
 Forks: 170
 
@@ -51599,7 +51760,7 @@ Repository: [IntelLabs/fastRAG](https://github.com/IntelLabs/fastRAG)
 
 Author: [IntelLabs](https://github.com/IntelLabs)
 
-Stars: 1780
+Stars: 1781
 
 Forks: 166
 
@@ -51618,7 +51779,7 @@ Author: [InternLM](https://github.com/InternLM)
 
 Stars: 5222
 
-Forks: 467
+Forks: 465
 
 License: Apache License 2.0
 
@@ -51667,7 +51828,7 @@ Repository: [Kkevsterrr/geneva](https://github.com/Kkevsterrr/geneva)
 
 Author: [Kkevsterrr](https://github.com/Kkevsterrr)
 
-Stars: 2162
+Stars: 2163
 
 Forks: 205
 
@@ -51684,30 +51845,13 @@ Repository: [KoljaB/RealtimeTTS](https://github.com/KoljaB/RealtimeTTS)
 
 Author: [KoljaB](https://github.com/KoljaB)
 
-Stars: 4060
+Stars: 4061
 
 Forks: 420
 
 License: Apache License 2.0
 
 Converts text to speech in realtime
-
-[✅ Return to Python](#python)
-
-<a name="repo-jrsy4hhissal2iyzk3dffqu3"></a>
-## Leeroo-AI/mergoo
-
-Repository: [Leeroo-AI/mergoo](https://github.com/Leeroo-AI/mergoo)
-
-Author: [Leeroo-AI](https://github.com/Leeroo-AI)
-
-Stars: 515
-
-Forks: 34
-
-License: GNU Lesser General Public License v3.0
-
-A library for easily merging multiple LLM experts, and efficiently train the merged LLM.
 
 [✅ Return to Python](#python)
 
@@ -51769,7 +51913,7 @@ Repository: [MDK8888/GPTFast](https://github.com/MDK8888/GPTFast)
 
 Author: [MDK8888](https://github.com/MDK8888)
 
-Stars: 685
+Stars: 686
 
 Forks: 65
 
@@ -51803,7 +51947,7 @@ Repository: [Mathics3/mathics-core](https://github.com/Mathics3/mathics-core)
 
 Author: [Mathics3](https://github.com/Mathics3)
 
-Stars: 1234
+Stars: 1235
 
 Forks: 75
 
@@ -51820,7 +51964,7 @@ Repository: [McGill-NLP/llm2vec](https://github.com/McGill-NLP/llm2vec)
 
 Author: [McGill-NLP](https://github.com/McGill-NLP)
 
-Stars: 1732
+Stars: 1733
 
 Forks: 141
 
@@ -51837,7 +51981,7 @@ Repository: [Meekdai/Gmeek](https://github.com/Meekdai/Gmeek)
 
 Author: [Meekdai](https://github.com/Meekdai)
 
-Stars: 2381
+Stars: 2383
 
 Forks: 377
 
@@ -51854,9 +51998,9 @@ Repository: [MeetKai/functionary](https://github.com/MeetKai/functionary)
 
 Author: [MeetKai](https://github.com/MeetKai)
 
-Stars: 1590
+Stars: 1592
 
-Forks: 118
+Forks: 117
 
 License: MIT License
 
@@ -51871,9 +52015,9 @@ Repository: [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo)
 
 Author: [MetaCubeX](https://github.com/MetaCubeX)
 
-Stars: 36121
+Stars: 36268
 
-Forks: 4837
+Forks: 4854
 
 License: MIT License
 
@@ -51890,7 +52034,7 @@ Author: [NVIDIA](https://github.com/NVIDIA)
 
 Stars: 1645
 
-Forks: 149
+Forks: 150
 
 License: Apache License 2.0
 
@@ -51924,7 +52068,7 @@ Author: [NVlabs](https://github.com/NVlabs)
 
 Stars: 2256
 
-Forks: 150
+Forks: 149
 
 License: Other
 
@@ -51939,9 +52083,9 @@ Repository: [NVlabs/VILA](https://github.com/NVlabs/VILA)
 
 Author: [NVlabs](https://github.com/NVlabs)
 
-Stars: 3875
+Stars: 3874
 
-Forks: 340
+Forks: 339
 
 License: Apache License 2.0
 
@@ -51973,9 +52117,9 @@ Repository: [Noumena-Network/nmoe](https://github.com/Noumena-Network/nmoe)
 
 Author: [Noumena-Network](https://github.com/Noumena-Network)
 
-Stars: 402
+Stars: 401
 
-Forks: 33
+Forks: 32
 
 License: Apache License 2.0
 
@@ -51990,7 +52134,7 @@ Repository: [NousResearch/atropos](https://github.com/NousResearch/atropos)
 
 Author: [NousResearch](https://github.com/NousResearch)
 
-Stars: 1362
+Stars: 1361
 
 Forks: 410
 
@@ -52024,7 +52168,7 @@ Repository: [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V)
 
 Author: [OpenBMB](https://github.com/OpenBMB)
 
-Stars: 27201
+Stars: 27219
 
 Forks: 2134
 
@@ -52041,7 +52185,7 @@ Repository: [OpenGVLab/EfficientQAT](https://github.com/OpenGVLab/EfficientQAT)
 
 Author: [OpenGVLab](https://github.com/OpenGVLab)
 
-Stars: 357
+Stars: 358
 
 Forks: 38
 
@@ -52060,7 +52204,7 @@ Author: [PKU-YuanGroup](https://github.com/PKU-YuanGroup)
 
 Stars: 2319
 
-Forks: 138
+Forks: 137
 
 License: Apache License 2.0
 
@@ -52109,9 +52253,9 @@ Repository: [PySimpleGUI/PySimpleGUI](https://github.com/PySimpleGUI/PySimpleGUI
 
 Author: [PySimpleGUI](https://github.com/PySimpleGUI)
 
-Stars: 13824
+Stars: 13829
 
-Forks: 1816
+Forks: 1815
 
 License: GNU Lesser General Public License v3.0
 
@@ -52126,7 +52270,7 @@ Repository: [QuixiAI/laserRMT](https://github.com/QuixiAI/laserRMT)
 
 Author: [QuixiAI](https://github.com/QuixiAI)
 
-Stars: 240
+Stars: 241
 
 Forks: 27
 
@@ -52143,7 +52287,7 @@ Repository: [Rayhane-mamah/Tacotron-2](https://github.com/Rayhane-mamah/Tacotron
 
 Author: [Rayhane-mamah](https://github.com/Rayhane-mamah)
 
-Stars: 2322
+Stars: 2321
 
 Forks: 896
 
@@ -52160,7 +52304,7 @@ Repository: [SafeAILab/EAGLE](https://github.com/SafeAILab/EAGLE)
 
 Author: [SafeAILab](https://github.com/SafeAILab)
 
-Stars: 2584
+Stars: 2587
 
 Forks: 298
 
@@ -52177,7 +52321,7 @@ Repository: [SakanaAI/text-to-lora](https://github.com/SakanaAI/text-to-lora)
 
 Author: [SakanaAI](https://github.com/SakanaAI)
 
-Stars: 1338
+Stars: 1340
 
 Forks: 95
 
@@ -52211,9 +52355,9 @@ Repository: [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN)
 
 Author: [StarTrail-org](https://github.com/StarTrail-org)
 
-Stars: 13814
+Stars: 13847
 
-Forks: 1290
+Forks: 1294
 
 License: MIT License
 
@@ -52245,9 +52389,9 @@ Repository: [Supervisor/supervisor](https://github.com/Supervisor/supervisor)
 
 Author: [Supervisor](https://github.com/Supervisor)
 
-Stars: 9179
+Stars: 9184
 
-Forks: 1268
+Forks: 1267
 
 License: Other
 
@@ -52262,9 +52406,9 @@ Repository: [THU-MIG/yolov10](https://github.com/THU-MIG/yolov10)
 
 Author: [THU-MIG](https://github.com/THU-MIG)
 
-Stars: 11344
+Stars: 11346
 
-Forks: 1182
+Forks: 1180
 
 License: GNU Affero General Public License v3.0
 
@@ -52279,30 +52423,13 @@ Repository: [TencentARC/GFPGAN](https://github.com/TencentARC/GFPGAN)
 
 Author: [TencentARC](https://github.com/TencentARC)
 
-Stars: 37734
+Stars: 37736
 
 Forks: 6283
 
 License: Other
 
 GFPGAN aims at developing Practical Algorithms for Real-world Face Restoration.
-
-[✅ Return to Python](#python)
-
-<a name="repo-ytuo3eso4hpu5dk4vb3bxrar"></a>
-## TensorSpeech/TensorFlowTTS
-
-Repository: [TensorSpeech/TensorFlowTTS](https://github.com/TensorSpeech/TensorFlowTTS)
-
-Author: [TensorSpeech](https://github.com/TensorSpeech)
-
-Stars: 3996
-
-Forks: 797
-
-License: Apache License 2.0
-
-:stuck_out_tongue_closed_eyes: TensorFlowTTS: Real-Time State-of-the-art Speech Synthesis for Tensorflow 2 (supported including English, French, Korean, Chinese, German and Easy to adapt for other languages)
 
 [✅ Return to Python](#python)
 
@@ -52313,9 +52440,9 @@ Repository: [Textualize/textual](https://github.com/Textualize/textual)
 
 Author: [Textualize](https://github.com/Textualize)
 
-Stars: 37735
+Stars: 37791
 
-Forks: 1520
+Forks: 1559
 
 License: MIT License
 
@@ -52330,7 +52457,7 @@ Repository: [The-Vibe-Company/megaparse](https://github.com/The-Vibe-Company/meg
 
 Author: [The-Vibe-Company](https://github.com/The-Vibe-Company)
 
-Stars: 7418
+Stars: 7417
 
 Forks: 415
 
@@ -52347,9 +52474,9 @@ Repository: [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python)
 
 Author: [TheAlgorithms](https://github.com/TheAlgorithms)
 
-Stars: 226477
+Stars: 226585
 
-Forks: 51352
+Forks: 51370
 
 License: MIT License
 
@@ -52381,9 +52508,9 @@ Repository: [Ultimaker/Cura](https://github.com/Ultimaker/Cura)
 
 Author: [Ultimaker](https://github.com/Ultimaker)
 
-Stars: 7090
+Stars: 7093
 
-Forks: 2172
+Forks: 2171
 
 License: GNU Lesser General Public License v3.0
 
@@ -52415,9 +52542,9 @@ Repository: [Vision-CAIR/MiniGPT-4](https://github.com/Vision-CAIR/MiniGPT-4)
 
 Author: [Vision-CAIR](https://github.com/Vision-CAIR)
 
-Stars: 25553
+Stars: 25549
 
-Forks: 2848
+Forks: 2846
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -52432,9 +52559,9 @@ Repository: [WegraLee/deep-learning-from-scratch](https://github.com/WegraLee/de
 
 Author: [WegraLee](https://github.com/WegraLee)
 
-Stars: 1360
+Stars: 1361
 
-Forks: 1215
+Forks: 1216
 
 License: MIT License
 
@@ -52449,7 +52576,7 @@ Repository: [WongKinYiu/yolov9](https://github.com/WongKinYiu/yolov9)
 
 Author: [WongKinYiu](https://github.com/WongKinYiu)
 
-Stars: 9572
+Stars: 9573
 
 Forks: 1616
 
@@ -52466,7 +52593,7 @@ Repository: [X4BNet/lists_vpn](https://github.com/X4BNet/lists_vpn)
 
 Author: [X4BNet](https://github.com/X4BNet)
 
-Stars: 944
+Stars: 949
 
 Forks: 115
 
@@ -52483,9 +52610,9 @@ Repository: [XD-MHLOO/Osintgraph](https://github.com/XD-MHLOO/Osintgraph)
 
 Author: [XD-MHLOO](https://github.com/XD-MHLOO)
 
-Stars: 984
+Stars: 985
 
-Forks: 89
+Forks: 90
 
 License: GNU General Public License v3.0
 
@@ -52534,7 +52661,7 @@ Repository: [acheong08/ChatGPT](https://github.com/acheong08/ChatGPT)
 
 Author: [acheong08](https://github.com/acheong08)
 
-Stars: 28019
+Stars: 28027
 
 Forks: 4365
 
@@ -52551,9 +52678,9 @@ Repository: [acheong08/EdgeGPT](https://github.com/acheong08/EdgeGPT)
 
 Author: [acheong08](https://github.com/acheong08)
 
-Stars: 7829
+Stars: 7825
 
-Forks: 836
+Forks: 832
 
 License: The Unlicense
 
@@ -52619,9 +52746,9 @@ Repository: [anderspitman/awesome-tunneling](https://github.com/anderspitman/awe
 
 Author: [anderspitman](https://github.com/anderspitman)
 
-Stars: 22087
+Stars: 22105
 
-Forks: 1077
+Forks: 1078
 
 License: Other
 
@@ -52636,9 +52763,9 @@ Repository: [anthropics/claude-quickstarts](https://github.com/anthropics/claude
 
 Author: [anthropics](https://github.com/anthropics)
 
-Stars: 21260
+Stars: 21831
 
-Forks: 3536
+Forks: 3606
 
 License: MIT License
 
@@ -52670,7 +52797,7 @@ Repository: [apple-aiml-research/ml-4m](https://github.com/apple-aiml-research/m
 
 Author: [apple-aiml-research](https://github.com/apple-aiml-research)
 
-Stars: 1814
+Stars: 1815
 
 Forks: 113
 
@@ -52687,7 +52814,7 @@ Repository: [apple-aiml-research/ml-stable-diffusion](https://github.com/apple-a
 
 Author: [apple-aiml-research](https://github.com/apple-aiml-research)
 
-Stars: 17960
+Stars: 17956
 
 Forks: 1073
 
@@ -52704,7 +52831,7 @@ Repository: [apple-aiml-research/pico-banana-400k](https://github.com/apple-aiml
 
 Author: [apple-aiml-research](https://github.com/apple-aiml-research)
 
-Stars: 1850
+Stars: 1849
 
 Forks: 79
 
@@ -52721,9 +52848,9 @@ Repository: [arcee-ai/DistillKit](https://github.com/arcee-ai/DistillKit)
 
 Author: [arcee-ai](https://github.com/arcee-ai)
 
-Stars: 1099
+Stars: 1103
 
-Forks: 146
+Forks: 147
 
 License: Apache License 2.0
 
@@ -52755,7 +52882,7 @@ Repository: [arcee-ai/fastmlx](https://github.com/arcee-ai/fastmlx)
 
 Author: [arcee-ai](https://github.com/arcee-ai)
 
-Stars: 365
+Stars: 364
 
 Forks: 42
 
@@ -52772,9 +52899,9 @@ Repository: [argilla-io/distilabel](https://github.com/argilla-io/distilabel)
 
 Author: [argilla-io](https://github.com/argilla-io)
 
-Stars: 3470
+Stars: 3474
 
-Forks: 267
+Forks: 269
 
 License: Apache License 2.0
 
@@ -52789,9 +52916,9 @@ Repository: [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolo
 
 Author: [axolotl-ai-cloud](https://github.com/axolotl-ai-cloud)
 
-Stars: 12751
+Stars: 12760
 
-Forks: 1482
+Forks: 1490
 
 License: Apache License 2.0
 
@@ -52840,9 +52967,9 @@ Repository: [beartype/beartype](https://github.com/beartype/beartype)
 
 Author: [beartype](https://github.com/beartype)
 
-Stars: 3520
+Stars: 3521
 
-Forks: 98
+Forks: 97
 
 License: MIT License
 
@@ -52857,7 +52984,7 @@ Repository: [blocage/leetcode-algorithms](https://github.com/blocage/leetcode-al
 
 Author: [blocage](https://github.com/blocage)
 
-Stars: 204
+Stars: 205
 
 Forks: 28
 
@@ -52874,9 +53001,9 @@ Repository: [bmaltais/kohya_ss](https://github.com/bmaltais/kohya_ss)
 
 Author: [bmaltais](https://github.com/bmaltais)
 
-Stars: 12682
+Stars: 12678
 
-Forks: 1610
+Forks: 1605
 
 License: Apache License 2.0
 
@@ -52942,9 +53069,9 @@ Repository: [bytedance/Dolphin](https://github.com/bytedance/Dolphin)
 
 Author: [bytedance](https://github.com/bytedance)
 
-Stars: 9065
+Stars: 9064
 
-Forks: 772
+Forks: 773
 
 License: Other
 
@@ -52959,7 +53086,7 @@ Repository: [canonical/tdx](https://github.com/canonical/tdx)
 
 Author: [canonical](https://github.com/canonical)
 
-Stars: 280
+Stars: 281
 
 Forks: 92
 
@@ -52976,9 +53103,9 @@ Repository: [caronc/apprise](https://github.com/caronc/apprise)
 
 Author: [caronc](https://github.com/caronc)
 
-Stars: 17863
+Stars: 17919
 
-Forks: 714
+Forks: 720
 
 License: BSD 2-Clause "Simplified" License
 
@@ -53010,9 +53137,9 @@ Repository: [castorini/pyserini](https://github.com/castorini/pyserini)
 
 Author: [castorini](https://github.com/castorini)
 
-Stars: 2239
+Stars: 2242
 
-Forks: 689
+Forks: 696
 
 License: Apache License 2.0
 
@@ -53029,7 +53156,7 @@ Author: [chenzhuoyu](https://github.com/chenzhuoyu)
 
 Stars: 127
 
-Forks: 16
+Forks: 15
 
 License: Apache License 2.0
 
@@ -53061,9 +53188,9 @@ Repository: [cmsis-svd/cmsis-svd-data](https://github.com/cmsis-svd/cmsis-svd-da
 
 Author: [cmsis-svd](https://github.com/cmsis-svd)
 
-Stars: 115
+Stars: 116
 
-Forks: 28
+Forks: 29
 
 License: Apache License 2.0
 
@@ -53078,9 +53205,9 @@ Repository: [commaai/openpilot](https://github.com/commaai/openpilot)
 
 Author: [commaai](https://github.com/commaai)
 
-Stars: 64233
+Stars: 64276
 
-Forks: 11411
+Forks: 11432
 
 License: MIT License
 
@@ -53095,9 +53222,9 @@ Repository: [coqui-ai/TTS](https://github.com/coqui-ai/TTS)
 
 Author: [coqui-ai](https://github.com/coqui-ai)
 
-Stars: 46282
+Stars: 46290
 
-Forks: 6160
+Forks: 6165
 
 License: Mozilla Public License 2.0
 
@@ -53129,9 +53256,9 @@ Repository: [cupy/cupy](https://github.com/cupy/cupy)
 
 Author: [cupy](https://github.com/cupy)
 
-Stars: 12417
+Stars: 12422
 
-Forks: 1166
+Forks: 1171
 
 License: MIT License
 
@@ -53180,13 +53307,30 @@ Repository: [datajuicer/data-juicer](https://github.com/datajuicer/data-juicer)
 
 Author: [datajuicer](https://github.com/datajuicer)
 
-Stars: 7274
+Stars: 7292
 
-Forks: 464
+Forks: 473
 
 License: Apache License 2.0
 
 Data processing for and with foundation models!  🍎 🍋 🌽 ➡️ ➡️🍸 🍹 🍷
+
+[✅ Return to Python](#python)
+
+<a name="repo-yexsqi6oe2ksy7vpmogpd5fc"></a>
+## dathudeptrai/TensorFlowTTS
+
+Repository: [dathudeptrai/TensorFlowTTS](https://github.com/dathudeptrai/TensorFlowTTS)
+
+Author: [dathudeptrai](https://github.com/dathudeptrai)
+
+Stars: 3995
+
+Forks: 796
+
+License: Apache License 2.0
+
+:stuck_out_tongue_closed_eyes: TensorFlowTTS: Real-Time State-of-the-art Speech Synthesis for Tensorflow 2 (supported including English, French, Korean, Chinese, German and Easy to adapt for other languages)
 
 [✅ Return to Python](#python)
 
@@ -53197,9 +53341,9 @@ Repository: [davidhalter/jedi](https://github.com/davidhalter/jedi)
 
 Author: [davidhalter](https://github.com/davidhalter)
 
-Stars: 6188
+Stars: 6192
 
-Forks: 549
+Forks: 551
 
 License: Other
 
@@ -53248,7 +53392,7 @@ Repository: [deep-diver/LLM-As-Chatbot](https://github.com/deep-diver/LLM-As-Cha
 
 Author: [deep-diver](https://github.com/deep-diver)
 
-Stars: 3312
+Stars: 3311
 
 Forks: 373
 
@@ -53265,9 +53409,9 @@ Repository: [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-O
 
 Author: [deepseek-ai](https://github.com/deepseek-ai)
 
-Stars: 24193
+Stars: 24204
 
-Forks: 2217
+Forks: 2216
 
 License: MIT License
 
@@ -53282,9 +53426,9 @@ Repository: [deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3
 
 Author: [deepseek-ai](https://github.com/deepseek-ai)
 
-Stars: 104911
+Stars: 104951
 
-Forks: 16736
+Forks: 16742
 
 License: MIT License
 
@@ -53369,7 +53513,7 @@ Author: [dschep](https://github.com/dschep)
 
 Stars: 4992
 
-Forks: 217
+Forks: 230
 
 License: GNU General Public License v3.0
 
@@ -53386,7 +53530,7 @@ Author: [duyet](https://github.com/duyet)
 
 Stars: 1770
 
-Forks: 606
+Forks: 607
 
 License: MIT License
 
@@ -53401,9 +53545,9 @@ Repository: [e-p-armstrong/augmentoolkit](https://github.com/e-p-armstrong/augme
 
 Author: [e-p-armstrong](https://github.com/e-p-armstrong)
 
-Stars: 1877
+Stars: 1878
 
-Forks: 243
+Forks: 242
 
 License: MIT License
 
@@ -53418,9 +53562,9 @@ Repository: [edent/SuperTinyIcons](https://github.com/edent/SuperTinyIcons)
 
 Author: [edent](https://github.com/edent)
 
-Stars: 15445
+Stars: 15448
 
-Forks: 969
+Forks: 970
 
 License: Other
 
@@ -53435,9 +53579,9 @@ Repository: [element-hq/synapse](https://github.com/element-hq/synapse)
 
 Author: [element-hq](https://github.com/element-hq)
 
-Stars: 4824
+Stars: 4837
 
-Forks: 678
+Forks: 680
 
 License: GNU Affero General Public License v3.0
 
@@ -53452,9 +53596,9 @@ Repository: [encode/httpx](https://github.com/encode/httpx)
 
 Author: [encode](https://github.com/encode)
 
-Stars: 15859
+Stars: 15907
 
-Forks: 2007
+Forks: 2020
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -53486,9 +53630,9 @@ Repository: [exaloop/codon](https://github.com/exaloop/codon)
 
 Author: [exaloop](https://github.com/exaloop)
 
-Stars: 16865
+Stars: 16866
 
-Forks: 607
+Forks: 608
 
 License: Apache License 2.0
 
@@ -53503,7 +53647,7 @@ Repository: [exo-explore/exo](https://github.com/exo-explore/exo)
 
 Author: [exo-explore](https://github.com/exo-explore)
 
-Stars: 48621
+Stars: 48668
 
 Forks: 3634
 
@@ -53520,9 +53664,9 @@ Repository: [experientiallabs/experiential](https://github.com/experientiallabs/
 
 Author: [experientiallabs](https://github.com/experientiallabs)
 
-Stars: 19296
+Stars: 20198
 
-Forks: 330
+Forks: 337
 
 License: Apache License 2.0
 
@@ -53537,7 +53681,7 @@ Repository: [facebookresearch/audioseal](https://github.com/facebookresearch/aud
 
 Author: [facebookresearch](https://github.com/facebookresearch)
 
-Stars: 808
+Stars: 812
 
 Forks: 109
 
@@ -53554,9 +53698,9 @@ Repository: [facebookresearch/demucs](https://github.com/facebookresearch/demucs
 
 Author: [facebookresearch](https://github.com/facebookresearch)
 
-Stars: 10426
+Stars: 10433
 
-Forks: 1688
+Forks: 1691
 
 License: MIT License
 
@@ -53571,7 +53715,7 @@ Repository: [facebookresearch/omnilingual-asr](https://github.com/facebookresear
 
 Author: [facebookresearch](https://github.com/facebookresearch)
 
-Stars: 2980
+Stars: 2982
 
 Forks: 275
 
@@ -53588,7 +53732,7 @@ Repository: [fatwang2/search4all](https://github.com/fatwang2/search4all)
 
 Author: [fatwang2](https://github.com/fatwang2)
 
-Stars: 782
+Stars: 781
 
 Forks: 72
 
@@ -53605,7 +53749,7 @@ Repository: [fauxpilot/fauxpilot](https://github.com/fauxpilot/fauxpilot)
 
 Author: [fauxpilot](https://github.com/fauxpilot)
 
-Stars: 14646
+Stars: 14639
 
 Forks: 635
 
@@ -53622,9 +53766,9 @@ Repository: [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Ap
 
 Author: [feder-cr](https://github.com/feder-cr)
 
-Stars: 32650
+Stars: 32701
 
-Forks: 4776
+Forks: 4775
 
 License: MIT License
 
@@ -53639,9 +53783,9 @@ Repository: [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech)
 
 Author: [fishaudio](https://github.com/fishaudio)
 
-Stars: 33874
+Stars: 33952
 
-Forks: 2959
+Forks: 2972
 
 License: Other
 
@@ -53656,9 +53800,9 @@ Repository: [fonttools/fonttools](https://github.com/fonttools/fonttools)
 
 Author: [fonttools](https://github.com/fonttools)
 
-Stars: 5338
+Stars: 5345
 
-Forks: 589
+Forks: 596
 
 License: MIT License
 
@@ -53673,9 +53817,9 @@ Repository: [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade)
 
 Author: [freqtrade](https://github.com/freqtrade)
 
-Stars: 57281
+Stars: 57433
 
-Forks: 11809
+Forks: 11841
 
 License: GNU General Public License v3.0
 
@@ -53724,9 +53868,9 @@ Repository: [getzep/zep](https://github.com/getzep/zep)
 
 Author: [getzep](https://github.com/getzep)
 
-Stars: 5020
+Stars: 5029
 
-Forks: 658
+Forks: 660
 
 License: Apache License 2.0
 
@@ -53741,9 +53885,9 @@ Repository: [goauthentik/authentik](https://github.com/goauthentik/authentik)
 
 Author: [goauthentik](https://github.com/goauthentik)
 
-Stars: 26470
+Stars: 26529
 
-Forks: 2152
+Forks: 2155
 
 License: Other
 
@@ -53758,9 +53902,9 @@ Repository: [goldmansachs/gs-quant](https://github.com/goldmansachs/gs-quant)
 
 Author: [goldmansachs](https://github.com/goldmansachs)
 
-Stars: 14450
+Stars: 14553
 
-Forks: 2022
+Forks: 2036
 
 License: Apache License 2.0
 
@@ -53775,9 +53919,9 @@ Repository: [google-agentic-commerce/AP2](https://github.com/google-agentic-comm
 
 Author: [google-agentic-commerce](https://github.com/google-agentic-commerce)
 
-Stars: 3285
+Stars: 3290
 
-Forks: 525
+Forks: 527
 
 License: Apache License 2.0
 
@@ -53809,9 +53953,9 @@ Repository: [google-deepmind/alphafold3](https://github.com/google-deepmind/alph
 
 Author: [google-deepmind](https://github.com/google-deepmind)
 
-Stars: 8815
+Stars: 8823
 
-Forks: 1413
+Forks: 1415
 
 License: Apache License 2.0
 
@@ -53826,9 +53970,9 @@ Repository: [google-deepmind/alphatensor](https://github.com/google-deepmind/alp
 
 Author: [google-deepmind](https://github.com/google-deepmind)
 
-Stars: 2867
+Stars: 2868
 
-Forks: 257
+Forks: 256
 
 License: Apache License 2.0
 
@@ -53860,7 +54004,7 @@ Repository: [google-deepmind/gemini-robotics-sdk](https://github.com/google-deep
 
 Author: [google-deepmind](https://github.com/google-deepmind)
 
-Stars: 614
+Stars: 615
 
 Forks: 65
 
@@ -53877,7 +54021,7 @@ Repository: [google-deepmind/gemma](https://github.com/google-deepmind/gemma)
 
 Author: [google-deepmind](https://github.com/google-deepmind)
 
-Stars: 5879
+Stars: 5890
 
 Forks: 1058
 
@@ -53911,9 +54055,9 @@ Repository: [google-deepmind/optax](https://github.com/google-deepmind/optax)
 
 Author: [google-deepmind](https://github.com/google-deepmind)
 
-Stars: 2370
+Stars: 2375
 
-Forks: 399
+Forks: 403
 
 License: Apache License 2.0
 
@@ -53979,7 +54123,7 @@ Repository: [google-deepmind/searchless_chess](https://github.com/google-deepmin
 
 Author: [google-deepmind](https://github.com/google-deepmind)
 
-Stars: 666
+Stars: 668
 
 Forks: 54
 
@@ -54013,9 +54157,9 @@ Repository: [google-research/bert](https://github.com/google-research/bert)
 
 Author: [google-research](https://github.com/google-research)
 
-Stars: 40019
+Stars: 40017
 
-Forks: 9648
+Forks: 9644
 
 License: Apache License 2.0
 
@@ -54030,9 +54174,9 @@ Repository: [google-research/circuit_training](https://github.com/google-researc
 
 Author: [google-research](https://github.com/google-research)
 
-Stars: 1756
+Stars: 1759
 
-Forks: 274
+Forks: 272
 
 License: Apache License 2.0
 
@@ -54047,9 +54191,9 @@ Repository: [google-research/kauldron](https://github.com/google-research/kauldr
 
 Author: [google-research](https://github.com/google-research)
 
-Stars: 362
+Stars: 365
 
-Forks: 37
+Forks: 36
 
 License: Apache License 2.0
 
@@ -54064,9 +54208,9 @@ Repository: [google-research/timesfm](https://github.com/google-research/timesfm
 
 Author: [google-research](https://github.com/google-research)
 
-Stars: 35703
+Stars: 35900
 
-Forks: 3510
+Forks: 3537
 
 License: Apache License 2.0
 
@@ -54098,9 +54242,9 @@ Repository: [google/elephant-goldfish-model](https://github.com/google/elephant-
 
 Author: [google](https://github.com/google)
 
-Stars: 23064
+Stars: 24335
 
-Forks: 1703
+Forks: 1801
 
 License: Apache License 2.0
 
@@ -54115,7 +54259,7 @@ Repository: [google/gemma_pytorch](https://github.com/google/gemma_pytorch)
 
 Author: [google](https://github.com/google)
 
-Stars: 5707
+Stars: 5706
 
 Forks: 601
 
@@ -54132,9 +54276,9 @@ Repository: [google/grain](https://github.com/google/grain)
 
 Author: [google](https://github.com/google)
 
-Stars: 812
+Stars: 813
 
-Forks: 100
+Forks: 101
 
 License: Apache License 2.0
 
@@ -54166,9 +54310,9 @@ Repository: [google/langextract](https://github.com/google/langextract)
 
 Author: [google](https://github.com/google)
 
-Stars: 39368
+Stars: 39426
 
-Forks: 2760
+Forks: 2769
 
 License: Apache License 2.0
 
@@ -54183,9 +54327,9 @@ Repository: [google/orbax](https://github.com/google/orbax)
 
 Author: [google](https://github.com/google)
 
-Stars: 541
+Stars: 542
 
-Forks: 111
+Forks: 112
 
 License: Apache License 2.0
 
@@ -54200,7 +54344,7 @@ Repository: [google/paxml](https://github.com/google/paxml)
 
 Author: [google](https://github.com/google)
 
-Stars: 563
+Stars: 564
 
 Forks: 73
 
@@ -54234,9 +54378,9 @@ Repository: [google/python-fire](https://github.com/google/python-fire)
 
 Author: [google](https://github.com/google)
 
-Stars: 28229
+Stars: 28232
 
-Forks: 1504
+Forks: 1506
 
 License: Other
 
@@ -54251,9 +54395,9 @@ Repository: [google/tunix](https://github.com/google/tunix)
 
 Author: [google](https://github.com/google)
 
-Stars: 2522
+Stars: 2526
 
-Forks: 390
+Forks: 391
 
 License: Apache License 2.0
 
@@ -54268,7 +54412,7 @@ Repository: [googlefonts/batang](https://github.com/googlefonts/batang)
 
 Author: [googlefonts](https://github.com/googlefonts)
 
-Stars: 27
+Stars: 28
 
 Forks: 5
 
@@ -54370,7 +54514,7 @@ Repository: [heuer/segno](https://github.com/heuer/segno)
 
 Author: [heuer](https://github.com/heuer)
 
-Stars: 822
+Stars: 823
 
 Forks: 63
 
@@ -54387,9 +54531,9 @@ Repository: [hiddify/Hiddify-Manager](https://github.com/hiddify/Hiddify-Manager
 
 Author: [hiddify](https://github.com/hiddify)
 
-Stars: 9682
+Stars: 9717
 
-Forks: 1076
+Forks: 1080
 
 License: GNU General Public License v3.0
 
@@ -54404,9 +54548,9 @@ Repository: [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory)
 
 Author: [hiyouga](https://github.com/hiyouga)
 
-Stars: 76289
+Stars: 76342
 
-Forks: 9415
+Forks: 9427
 
 License: Apache License 2.0
 
@@ -54438,7 +54582,7 @@ Repository: [horseee/LLM-Pruner](https://github.com/horseee/LLM-Pruner)
 
 Author: [horseee](https://github.com/horseee)
 
-Stars: 1146
+Stars: 1145
 
 Forks: 131
 
@@ -54455,7 +54599,7 @@ Repository: [hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI)
 
 Author: [hpcaitech](https://github.com/hpcaitech)
 
-Stars: 41425
+Stars: 41428
 
 Forks: 4481
 
@@ -54489,9 +54633,9 @@ Repository: [httpie/cli](https://github.com/httpie/cli)
 
 Author: [httpie](https://github.com/httpie)
 
-Stars: 38744
+Stars: 38781
 
-Forks: 4148
+Forks: 4206
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -54508,7 +54652,7 @@ Author: [httplib2](https://github.com/httplib2)
 
 Stars: 513
 
-Forks: 199
+Forks: 200
 
 License: Other
 
@@ -54523,9 +54667,9 @@ Repository: [huggingface/autotrain-advanced](https://github.com/huggingface/auto
 
 Author: [huggingface](https://github.com/huggingface)
 
-Stars: 4622
+Stars: 4619
 
-Forks: 632
+Forks: 633
 
 License: Apache License 2.0
 
@@ -54540,9 +54684,9 @@ Repository: [huggingface/datasets](https://github.com/huggingface/datasets)
 
 Author: [huggingface](https://github.com/huggingface)
 
-Stars: 22186
+Stars: 22203
 
-Forks: 3690
+Forks: 3721
 
 License: Apache License 2.0
 
@@ -54557,9 +54701,9 @@ Repository: [huggingface/sentence-transformers](https://github.com/huggingface/s
 
 Author: [huggingface](https://github.com/huggingface)
 
-Stars: 19307
+Stars: 19321
 
-Forks: 3046
+Forks: 3055
 
 License: Apache License 2.0
 
@@ -54574,9 +54718,9 @@ Repository: [huggingface/smolagents](https://github.com/huggingface/smolagents)
 
 Author: [huggingface](https://github.com/huggingface)
 
-Stars: 30539
+Stars: 30613
 
-Forks: 3250
+Forks: 3271
 
 License: Apache License 2.0
 
@@ -54591,9 +54735,9 @@ Repository: [huggingface/transformers](https://github.com/huggingface/transforme
 
 Author: [huggingface](https://github.com/huggingface)
 
-Stars: 169342
+Stars: 169470
 
-Forks: 35305
+Forks: 35359
 
 License: Apache License 2.0
 
@@ -54608,9 +54752,9 @@ Repository: [huggingface/trl](https://github.com/huggingface/trl)
 
 Author: [huggingface](https://github.com/huggingface)
 
-Stars: 19832
+Stars: 19879
 
-Forks: 3176
+Forks: 3181
 
 License: Apache License 2.0
 
@@ -54625,9 +54769,9 @@ Repository: [hyperknot/openfreemap](https://github.com/hyperknot/openfreemap)
 
 Author: [hyperknot](https://github.com/hyperknot)
 
-Stars: 6521
+Stars: 6552
 
-Forks: 211
+Forks: 215
 
 License: Other
 
@@ -54676,9 +54820,9 @@ Repository: [intel/auto-round](https://github.com/intel/auto-round)
 
 Author: [intel](https://github.com/intel)
 
-Stars: 1708
+Stars: 1712
 
-Forks: 204
+Forks: 202
 
 License: Apache License 2.0
 
@@ -54693,9 +54837,9 @@ Repository: [intelowlproject/IntelOwl](https://github.com/intelowlproject/IntelO
 
 Author: [intelowlproject](https://github.com/intelowlproject)
 
-Stars: 4834
+Stars: 4840
 
-Forks: 720
+Forks: 727
 
 License: GNU Affero General Public License v3.0
 
@@ -54761,9 +54905,9 @@ Repository: [jax-ml/jax](https://github.com/jax-ml/jax)
 
 Author: [jax-ml](https://github.com/jax-ml)
 
-Stars: 36684
+Stars: 36709
 
-Forks: 3956
+Forks: 3969
 
 License: Apache License 2.0
 
@@ -54778,7 +54922,7 @@ Repository: [jaywalnut310/vits](https://github.com/jaywalnut310/vits)
 
 Author: [jaywalnut310](https://github.com/jaywalnut310)
 
-Stars: 7905
+Stars: 7902
 
 Forks: 1370
 
@@ -54795,9 +54939,9 @@ Repository: [jd-3d/SOLOBench](https://github.com/jd-3d/SOLOBench)
 
 Author: [jd-3d](https://github.com/jd-3d)
 
-Stars: 137
+Stars: 136
 
-Forks: 10
+Forks: 9
 
 License: MIT License
 
@@ -54829,9 +54973,9 @@ Repository: [jina-ai/serve](https://github.com/jina-ai/serve)
 
 Author: [jina-ai](https://github.com/jina-ai)
 
-Stars: 21850
+Stars: 21852
 
-Forks: 2234
+Forks: 2233
 
 License: Apache License 2.0
 
@@ -54897,9 +55041,9 @@ Repository: [kagisearch/smallweb](https://github.com/kagisearch/smallweb)
 
 Author: [kagisearch](https://github.com/kagisearch)
 
-Stars: 1746
+Stars: 1752
 
-Forks: 799
+Forks: 803
 
 License: MIT License
 
@@ -54914,9 +55058,9 @@ Repository: [karpathy/minbpe](https://github.com/karpathy/minbpe)
 
 Author: [karpathy](https://github.com/karpathy)
 
-Stars: 11086
+Stars: 11097
 
-Forks: 1169
+Forks: 1170
 
 License: MIT License
 
@@ -54931,9 +55075,9 @@ Repository: [kovidgoyal/kitty](https://github.com/kovidgoyal/kitty)
 
 Author: [kovidgoyal](https://github.com/kovidgoyal)
 
-Stars: 35863
+Stars: 35934
 
-Forks: 1627
+Forks: 1636
 
 License: GNU General Public License v3.0
 
@@ -54965,7 +55109,7 @@ Repository: [kuleshov-group/bd3lms](https://github.com/kuleshov-group/bd3lms)
 
 Author: [kuleshov-group](https://github.com/kuleshov-group)
 
-Stars: 1043
+Stars: 1044
 
 Forks: 82
 
@@ -54982,7 +55126,7 @@ Repository: [kuleshov-group/mdlm](https://github.com/kuleshov-group/mdlm)
 
 Author: [kuleshov-group](https://github.com/kuleshov-group)
 
-Stars: 729
+Stars: 730
 
 Forks: 112
 
@@ -54999,7 +55143,7 @@ Repository: [kvcache-ai/ktransformers](https://github.com/kvcache-ai/ktransforme
 
 Author: [kvcache-ai](https://github.com/kvcache-ai)
 
-Stars: 19702
+Stars: 19717
 
 Forks: 1609
 
@@ -55016,9 +55160,9 @@ Repository: [labmlai/annotated_deep_learning_paper_implementations](https://gith
 
 Author: [labmlai](https://github.com/labmlai)
 
-Stars: 67798
+Stars: 67815
 
-Forks: 6774
+Forks: 6776
 
 License: MIT License
 
@@ -55084,9 +55228,9 @@ Repository: [learning-at-home/hivemind](https://github.com/learning-at-home/hive
 
 Author: [learning-at-home](https://github.com/learning-at-home)
 
-Stars: 2555
+Stars: 2557
 
-Forks: 236
+Forks: 235
 
 License: MIT License
 
@@ -55186,9 +55330,9 @@ Repository: [linkedin/Liger-Kernel](https://github.com/linkedin/Liger-Kernel)
 
 Author: [linkedin](https://github.com/linkedin)
 
-Stars: 6713
+Stars: 6720
 
-Forks: 673
+Forks: 686
 
 License: BSD 2-Clause "Simplified" License
 
@@ -55220,9 +55364,9 @@ Repository: [localstack/localstack](https://github.com/localstack/localstack)
 
 Author: [localstack](https://github.com/localstack)
 
-Stars: 65106
+Stars: 65094
 
-Forks: 4833
+Forks: 4834
 
 License: Other
 
@@ -55239,7 +55383,7 @@ Author: [lucidrains](https://github.com/lucidrains)
 
 Stars: 11301
 
-Forks: 1064
+Forks: 1062
 
 License: MIT License
 
@@ -55254,9 +55398,9 @@ Repository: [lucidrains/imagen-pytorch](https://github.com/lucidrains/imagen-pyt
 
 Author: [lucidrains](https://github.com/lucidrains)
 
-Stars: 8431
+Stars: 8430
 
-Forks: 787
+Forks: 786
 
 License: MIT License
 
@@ -55288,7 +55432,7 @@ Repository: [magenta/magenta-realtime](https://github.com/magenta/magenta-realti
 
 Author: [magenta](https://github.com/magenta)
 
-Stars: 1883
+Stars: 1888
 
 Forks: 213
 
@@ -55324,7 +55468,7 @@ Author: [meta-pytorch](https://github.com/meta-pytorch)
 
 Stars: 1267
 
-Forks: 190
+Forks: 191
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -55373,9 +55517,9 @@ Repository: [microsoft/azurelinux](https://github.com/microsoft/azurelinux)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 5385
+Stars: 5386
 
-Forks: 719
+Forks: 720
 
 License: MIT License
 
@@ -55390,9 +55534,9 @@ Repository: [microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emo
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 10253
+Stars: 10262
 
-Forks: 575
+Forks: 577
 
 License: MIT License
 
@@ -55407,9 +55551,9 @@ Repository: [microsoft/markitdown](https://github.com/microsoft/markitdown)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 198515
+Stars: 199255
 
-Forks: 15069
+Forks: 15148
 
 License: MIT License
 
@@ -55426,7 +55570,7 @@ Author: [milvus-io](https://github.com/milvus-io)
 
 Stars: 466
 
-Forks: 78
+Forks: 79
 
 License: Apache License 2.0
 
@@ -55443,7 +55587,7 @@ Author: [milvus-io](https://github.com/milvus-io)
 
 Stars: 1427
 
-Forks: 505
+Forks: 512
 
 License: Apache License 2.0
 
@@ -55458,9 +55602,9 @@ Repository: [mindverse/Second-Me](https://github.com/mindverse/Second-Me)
 
 Author: [mindverse](https://github.com/mindverse)
 
-Stars: 15702
+Stars: 15703
 
-Forks: 1202
+Forks: 1201
 
 License: Apache License 2.0
 
@@ -55509,9 +55653,9 @@ Repository: [mosaicml/composer](https://github.com/mosaicml/composer)
 
 Author: [mosaicml](https://github.com/mosaicml)
 
-Stars: 5504
+Stars: 5505
 
-Forks: 479
+Forks: 484
 
 License: Apache License 2.0
 
@@ -55545,7 +55689,7 @@ Author: [mozilla](https://github.com/mozilla)
 
 Stars: 2763
 
-Forks: 265
+Forks: 266
 
 License: Other
 
@@ -55560,7 +55704,7 @@ Repository: [mpc001/Visual_Speech_Recognition_for_Multiple_Languages](https://gi
 
 Author: [mpc001](https://github.com/mpc001)
 
-Stars: 491
+Stars: 492
 
 Forks: 79
 
@@ -55594,9 +55738,9 @@ Repository: [mvt-project/mvt](https://github.com/mvt-project/mvt)
 
 Author: [mvt-project](https://github.com/mvt-project)
 
-Stars: 16202
+Stars: 16258
 
-Forks: 1586
+Forks: 1588
 
 License: Other
 
@@ -55611,9 +55755,9 @@ Repository: [myshell-ai/MeloTTS](https://github.com/myshell-ai/MeloTTS)
 
 Author: [myshell-ai](https://github.com/myshell-ai)
 
-Stars: 7728
+Stars: 7740
 
-Forks: 1081
+Forks: 1082
 
 License: MIT License
 
@@ -55628,9 +55772,9 @@ Repository: [myshell-ai/OpenVoice](https://github.com/myshell-ai/OpenVoice)
 
 Author: [myshell-ai](https://github.com/myshell-ai)
 
-Stars: 38331
+Stars: 38370
 
-Forks: 4299
+Forks: 4301
 
 License: MIT License
 
@@ -55662,7 +55806,7 @@ Repository: [net4people/bbs](https://github.com/net4people/bbs)
 
 Author: [net4people](https://github.com/net4people)
 
-Stars: 5373
+Stars: 5393
 
 Forks: 125
 
@@ -55679,9 +55823,9 @@ Repository: [neuml/txtai](https://github.com/neuml/txtai)
 
 Author: [neuml](https://github.com/neuml)
 
-Stars: 13734
+Stars: 13758
 
-Forks: 1080
+Forks: 1091
 
 License: Apache License 2.0
 
@@ -55696,7 +55840,7 @@ Repository: [nlpai-lab/KURE](https://github.com/nlpai-lab/KURE)
 
 Author: [nlpai-lab](https://github.com/nlpai-lab)
 
-Stars: 261
+Stars: 264
 
 Forks: 16
 
@@ -55713,7 +55857,7 @@ Repository: [nnsvs/nnsvs](https://github.com/nnsvs/nnsvs)
 
 Author: [nnsvs](https://github.com/nnsvs)
 
-Stars: 757
+Stars: 758
 
 Forks: 85
 
@@ -55730,9 +55874,9 @@ Repository: [oraios/serena](https://github.com/oraios/serena)
 
 Author: [oraios](https://github.com/oraios)
 
-Stars: 31715
+Stars: 31870
 
-Forks: 2169
+Forks: 2181
 
 License: Other
 
@@ -55747,7 +55891,7 @@ Repository: [orioncactus/pretendard](https://github.com/orioncactus/pretendard)
 
 Author: [orioncactus](https://github.com/orioncactus)
 
-Stars: 3670
+Stars: 3679
 
 Forks: 215
 
@@ -55798,9 +55942,9 @@ Repository: [patrick-kidger/equinox](https://github.com/patrick-kidger/equinox)
 
 Author: [patrick-kidger](https://github.com/patrick-kidger)
 
-Stars: 3003
+Stars: 3005
 
-Forks: 229
+Forks: 233
 
 License: Apache License 2.0
 
@@ -55815,9 +55959,9 @@ Repository: [patroni/patroni](https://github.com/patroni/patroni)
 
 Author: [patroni](https://github.com/patroni)
 
-Stars: 8857
+Stars: 8868
 
-Forks: 1050
+Forks: 1051
 
 License: MIT License
 
@@ -55832,9 +55976,9 @@ Repository: [plasma-umass/scalene](https://github.com/plasma-umass/scalene)
 
 Author: [plasma-umass](https://github.com/plasma-umass)
 
-Stars: 13565
+Stars: 13568
 
-Forks: 450
+Forks: 451
 
 License: Apache License 2.0
 
@@ -55849,9 +55993,9 @@ Repository: [pre-commit/pre-commit](https://github.com/pre-commit/pre-commit)
 
 Author: [pre-commit](https://github.com/pre-commit)
 
-Stars: 15714
+Stars: 15724
 
-Forks: 1118
+Forks: 1151
 
 License: MIT License
 
@@ -55883,9 +56027,9 @@ Repository: [psf/requests](https://github.com/psf/requests)
 
 Author: [psf](https://github.com/psf)
 
-Stars: 54764
+Stars: 54825
 
-Forks: 10885
+Forks: 10908
 
 License: Apache License 2.0
 
@@ -55900,9 +56044,9 @@ Repository: [public-apis/public-apis](https://github.com/public-apis/public-apis
 
 Author: [public-apis](https://github.com/public-apis)
 
-Stars: 501512
+Stars: 502369
 
-Forks: 56408
+Forks: 56643
 
 License: MIT License
 
@@ -55917,9 +56061,9 @@ Repository: [puncsky/system-design-and-architecture](https://github.com/puncsky/
 
 Author: [puncsky](https://github.com/puncsky)
 
-Stars: 3638
+Stars: 3641
 
-Forks: 694
+Forks: 695
 
 License: Other
 
@@ -55936,7 +56080,7 @@ Author: [pymedphys](https://github.com/pymedphys)
 
 Stars: 373
 
-Forks: 91
+Forks: 92
 
 License: Apache License 2.0
 
@@ -55951,9 +56095,9 @@ Repository: [pyodide/pyodide](https://github.com/pyodide/pyodide)
 
 Author: [pyodide](https://github.com/pyodide)
 
-Stars: 14957
+Stars: 14963
 
-Forks: 1067
+Forks: 1072
 
 License: Mozilla Public License 2.0
 
@@ -55968,7 +56112,7 @@ Repository: [pyscript/pyscript](https://github.com/pyscript/pyscript)
 
 Author: [pyscript](https://github.com/pyscript)
 
-Stars: 18675
+Stars: 18668
 
 Forks: 1465
 
@@ -55985,9 +56129,9 @@ Repository: [python-poetry/poetry](https://github.com/python-poetry/poetry)
 
 Author: [python-poetry](https://github.com/python-poetry)
 
-Stars: 34314
+Stars: 34315
 
-Forks: 2726
+Forks: 2787
 
 License: MIT License
 
@@ -56002,9 +56146,9 @@ Repository: [python-trio/trio](https://github.com/python-trio/trio)
 
 Author: [python-trio](https://github.com/python-trio)
 
-Stars: 7368
+Stars: 7369
 
-Forks: 479
+Forks: 485
 
 License: Other
 
@@ -56019,9 +56163,9 @@ Repository: [pytorch/executorch](https://github.com/pytorch/executorch)
 
 Author: [pytorch](https://github.com/pytorch)
 
-Stars: 5196
+Stars: 5203
 
-Forks: 1267
+Forks: 1272
 
 License: Other
 
@@ -56036,9 +56180,9 @@ Repository: [pytube/pytube](https://github.com/pytube/pytube)
 
 Author: [pytube](https://github.com/pytube)
 
-Stars: 13215
+Stars: 13210
 
-Forks: 2473
+Forks: 2472
 
 License: The Unlicense
 
@@ -56070,9 +56214,9 @@ Repository: [salesforce/CodeGen](https://github.com/salesforce/CodeGen)
 
 Author: [salesforce](https://github.com/salesforce)
 
-Stars: 5181
+Stars: 5182
 
-Forks: 416
+Forks: 417
 
 License: Apache License 2.0
 
@@ -56121,9 +56265,9 @@ Repository: [searxng/searxng](https://github.com/searxng/searxng)
 
 Author: [searxng](https://github.com/searxng)
 
-Stars: 39882
+Stars: 40066
 
-Forks: 3644
+Forks: 3652
 
 License: GNU Affero General Public License v3.0
 
@@ -56138,9 +56282,9 @@ Repository: [sgl-project/sglang](https://github.com/sgl-project/sglang)
 
 Author: [sgl-project](https://github.com/sgl-project)
 
-Stars: 39072
+Stars: 39256
 
-Forks: 10868
+Forks: 11013
 
 License: Apache License 2.0
 
@@ -56172,9 +56316,9 @@ Repository: [simplescaling/s1](https://github.com/simplescaling/s1)
 
 Author: [simplescaling](https://github.com/simplescaling)
 
-Stars: 6673
+Stars: 6669
 
-Forks: 754
+Forks: 765
 
 License: Apache License 2.0
 
@@ -56189,9 +56333,9 @@ Repository: [snakers4/silero-vad](https://github.com/snakers4/silero-vad)
 
 Author: [snakers4](https://github.com/snakers4)
 
-Stars: 10767
+Stars: 10810
 
-Forks: 899
+Forks: 907
 
 License: MIT License
 
@@ -56223,7 +56367,7 @@ Repository: [sourcebot-dev/sourcebot](https://github.com/sourcebot-dev/sourcebot
 
 Author: [sourcebot-dev](https://github.com/sourcebot-dev)
 
-Stars: 4040
+Stars: 4047
 
 Forks: 387
 
@@ -56257,9 +56401,9 @@ Repository: [squidfunk/mkdocs-material](https://github.com/squidfunk/mkdocs-mate
 
 Author: [squidfunk](https://github.com/squidfunk)
 
-Stars: 27648
+Stars: 27655
 
-Forks: 4156
+Forks: 4150
 
 License: MIT License
 
@@ -56291,9 +56435,9 @@ Repository: [sshuttle/sshuttle](https://github.com/sshuttle/sshuttle)
 
 Author: [sshuttle](https://github.com/sshuttle)
 
-Stars: 13680
+Stars: 13691
 
-Forks: 809
+Forks: 810
 
 License: GNU Lesser General Public License v2.1
 
@@ -56308,9 +56452,9 @@ Repository: [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy)
 
 Author: [stanfordnlp](https://github.com/stanfordnlp)
 
-Stars: 39239
+Stars: 39329
 
-Forks: 3554
+Forks: 3571
 
 License: MIT License
 
@@ -56325,9 +56469,9 @@ Repository: [state-spaces/mamba](https://github.com/state-spaces/mamba)
 
 Author: [state-spaces](https://github.com/state-spaces)
 
-Stars: 19017
+Stars: 19026
 
-Forks: 1850
+Forks: 1849
 
 License: Apache License 2.0
 
@@ -56359,9 +56503,9 @@ Repository: [swz30/Restormer](https://github.com/swz30/Restormer)
 
 Author: [swz30](https://github.com/swz30)
 
-Stars: 2683
+Stars: 2689
 
-Forks: 333
+Forks: 334
 
 License: MIT License
 
@@ -56376,9 +56520,9 @@ Repository: [sympy/sympy](https://github.com/sympy/sympy)
 
 Author: [sympy](https://github.com/sympy)
 
-Stars: 15127
+Stars: 15151
 
-Forks: 5753
+Forks: 5795
 
 License: Other
 
@@ -56393,9 +56537,9 @@ Repository: [systemd/mkosi](https://github.com/systemd/mkosi)
 
 Author: [systemd](https://github.com/systemd)
 
-Stars: 2056
+Stars: 2061
 
-Forks: 467
+Forks: 466
 
 License: Other
 
@@ -56461,7 +56605,7 @@ Repository: [tiliondev/fortress](https://github.com/tiliondev/fortress)
 
 Author: [tiliondev](https://github.com/tiliondev)
 
-Stars: 823
+Stars: 826
 
 Forks: 58
 
@@ -56480,7 +56624,7 @@ Author: [tkrajina](https://github.com/tkrajina)
 
 Stars: 1107
 
-Forks: 243
+Forks: 246
 
 License: Apache License 2.0
 
@@ -56531,7 +56675,7 @@ Author: [torproject](https://github.com/torproject)
 
 Stars: 271
 
-Forks: 93
+Forks: 94
 
 License: Other
 
@@ -56546,7 +56690,7 @@ Repository: [ttlns/Selenium-Driverless](https://github.com/ttlns/Selenium-Driver
 
 Author: [ttlns](https://github.com/ttlns)
 
-Stars: 861
+Stars: 860
 
 Forks: 81
 
@@ -56563,9 +56707,9 @@ Repository: [ultrafunkamsterdam/nodriver](https://github.com/ultrafunkamsterdam/
 
 Author: [ultrafunkamsterdam](https://github.com/ultrafunkamsterdam)
 
-Stars: 4964
+Stars: 4979
 
-Forks: 446
+Forks: 447
 
 License: GNU Affero General Public License v3.0
 
@@ -56582,7 +56726,7 @@ Author: [ultrafunkamsterdam](https://github.com/ultrafunkamsterdam)
 
 Stars: 12920
 
-Forks: 1345
+Forks: 1344
 
 License: GNU General Public License v3.0
 
@@ -56597,9 +56741,9 @@ Repository: [ultralytics/yolov5](https://github.com/ultralytics/yolov5)
 
 Author: [ultralytics](https://github.com/ultralytics)
 
-Stars: 58311
+Stars: 58342
 
-Forks: 17429
+Forks: 17442
 
 License: GNU Affero General Public License v3.0
 
@@ -56631,9 +56775,9 @@ Repository: [unit8co/darts](https://github.com/unit8co/darts)
 
 Author: [unit8co](https://github.com/unit8co)
 
-Stars: 9598
+Stars: 9604
 
-Forks: 1102
+Forks: 1104
 
 License: Apache License 2.0
 
@@ -56650,7 +56794,7 @@ Author: [unitaryfoundation](https://github.com/unitaryfoundation)
 
 Stars: 448
 
-Forks: 247
+Forks: 250
 
 License: GNU General Public License v3.0
 
@@ -56699,9 +56843,9 @@ Repository: [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
 Author: [unslothai](https://github.com/unslothai)
 
-Stars: 80270
+Stars: 80590
 
-Forks: 7479
+Forks: 7540
 
 License: Apache License 2.0
 
@@ -56716,9 +56860,9 @@ Repository: [vega/altair](https://github.com/vega/altair)
 
 Author: [vega](https://github.com/vega)
 
-Stars: 10521
+Stars: 10525
 
-Forks: 906
+Forks: 911
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -56750,7 +56894,7 @@ Repository: [vinyzu-archive/Botright](https://github.com/vinyzu-archive/Botright
 
 Author: [vinyzu-archive](https://github.com/vinyzu-archive)
 
-Stars: 1051
+Stars: 1049
 
 Forks: 85
 
@@ -56767,9 +56911,9 @@ Repository: [vllm-project/llm-compressor](https://github.com/vllm-project/llm-co
 
 Author: [vllm-project](https://github.com/vllm-project)
 
-Stars: 3993
+Stars: 4006
 
-Forks: 747
+Forks: 751
 
 License: Apache License 2.0
 
@@ -56784,9 +56928,9 @@ Repository: [vllm-project/vllm](https://github.com/vllm-project/vllm)
 
 Author: [vllm-project](https://github.com/vllm-project)
 
-Stars: 97590
+Stars: 97960
 
-Forks: 25305
+Forks: 25551
 
 License: Apache License 2.0
 
@@ -56818,7 +56962,7 @@ Repository: [weaviate/Verba](https://github.com/weaviate/Verba)
 
 Author: [weaviate](https://github.com/weaviate)
 
-Stars: 7688
+Stars: 7687
 
 Forks: 847
 
@@ -56886,9 +57030,9 @@ Repository: [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)
 
 Author: [xinntao](https://github.com/xinntao)
 
-Stars: 37664
+Stars: 37819
 
-Forks: 4562
+Forks: 4576
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -56903,9 +57047,9 @@ Repository: [xjdr-alt/entropix](https://github.com/xjdr-alt/entropix)
 
 Author: [xjdr-alt](https://github.com/xjdr-alt)
 
-Stars: 3434
+Stars: 3433
 
-Forks: 315
+Forks: 313
 
 License: Apache License 2.0
 
@@ -56920,7 +57064,7 @@ Repository: [y-kim/monoplex](https://github.com/y-kim/monoplex)
 
 Author: [y-kim](https://github.com/y-kim)
 
-Stars: 202
+Stars: 203
 
 Forks: 9
 
@@ -56988,9 +57132,9 @@ Repository: [young-geng/EasyLM](https://github.com/young-geng/EasyLM)
 
 Author: [young-geng](https://github.com/young-geng)
 
-Stars: 2515
+Stars: 2513
 
-Forks: 261
+Forks: 260
 
 License: Apache License 2.0
 
@@ -57005,9 +57149,9 @@ Repository: [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
 
 Author: [yt-dlp](https://github.com/yt-dlp)
 
-Stars: 210799
+Stars: 212061
 
-Forks: 18668
+Forks: 18813
 
 License: The Unlicense
 
@@ -57022,9 +57166,9 @@ Repository: [ytdl-org/youtube-dl](https://github.com/ytdl-org/youtube-dl)
 
 Author: [ytdl-org](https://github.com/ytdl-org)
 
-Stars: 141661
+Stars: 141713
 
-Forks: 10675
+Forks: 10677
 
 License: The Unlicense
 
@@ -57090,7 +57234,7 @@ Repository: [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)
 
 Author: [zylon-ai](https://github.com/zylon-ai)
 
-Stars: 57659
+Stars: 57669
 
 Forks: 7630
 
@@ -57132,7 +57276,7 @@ Repository: [adrian-thurston/ragel](https://github.com/adrian-thurston/ragel)
 
 Author: [adrian-thurston](https://github.com/adrian-thurston)
 
-Stars: 618
+Stars: 619
 
 Forks: 50
 
@@ -57157,9 +57301,9 @@ Repository: [revery-ui/revery](https://github.com/revery-ui/revery)
 
 Author: [revery-ui](https://github.com/revery-ui)
 
-Stars: 8029
+Stars: 8027
 
-Forks: 194
+Forks: 193
 
 License: MIT License
 
@@ -57182,7 +57326,7 @@ Repository: [mTvare6/hello-world.rs](https://github.com/mTvare6/hello-world.rs)
 
 Author: [mTvare6](https://github.com/mTvare6)
 
-Stars: 3580
+Stars: 3582
 
 Forks: 13
 
@@ -57207,9 +57351,9 @@ Repository: [jasmin-lang/jasmin](https://github.com/jasmin-lang/jasmin)
 
 Author: [jasmin-lang](https://github.com/jasmin-lang)
 
-Stars: 393
+Stars: 396
 
-Forks: 91
+Forks: 92
 
 License: MIT License
 
@@ -57236,7 +57380,7 @@ Repository: [FiloSottile/homebrew-musl-cross](https://github.com/FiloSottile/hom
 
 Author: [FiloSottile](https://github.com/FiloSottile)
 
-Stars: 670
+Stars: 671
 
 Forks: 49
 
@@ -57253,9 +57397,9 @@ Repository: [basecamp/kamal](https://github.com/basecamp/kamal)
 
 Author: [basecamp](https://github.com/basecamp)
 
-Stars: 14756
+Stars: 14775
 
-Forks: 772
+Forks: 775
 
 License: MIT License
 
@@ -57304,9 +57448,9 @@ Repository: [kilimchoi/engineering-blogs](https://github.com/kilimchoi/engineeri
 
 Author: [kilimchoi](https://github.com/kilimchoi)
 
-Stars: 39039
+Stars: 39070
 
-Forks: 2075
+Forks: 2079
 
 License: Other
 
@@ -57665,9 +57809,9 @@ Repository: [0x192/universal-android-debloater](https://github.com/0x192/univers
 
 Author: [0x192](https://github.com/0x192)
 
-Stars: 20497
+Stars: 20512
 
-Forks: 1075
+Forks: 1074
 
 License: GNU General Public License v3.0
 
@@ -57682,9 +57826,9 @@ Repository: [0x676e67/wreq](https://github.com/0x676e67/wreq)
 
 Author: [0x676e67](https://github.com/0x676e67)
 
-Stars: 1131
+Stars: 1135
 
-Forks: 152
+Forks: 153
 
 License: Apache License 2.0
 
@@ -57716,7 +57860,7 @@ Repository: [3Hren/msgpack-rust](https://github.com/3Hren/msgpack-rust)
 
 Author: [3Hren](https://github.com/3Hren)
 
-Stars: 1429
+Stars: 1430
 
 Forks: 168
 
@@ -57852,9 +57996,9 @@ Repository: [Automattic/harper](https://github.com/Automattic/harper)
 
 Author: [Automattic](https://github.com/Automattic)
 
-Stars: 17973
+Stars: 18085
 
-Forks: 853
+Forks: 867
 
 License: Apache License 2.0
 
@@ -57886,9 +58030,9 @@ Repository: [Barre/ZeroFS](https://github.com/Barre/ZeroFS)
 
 Author: [Barre](https://github.com/Barre)
 
-Stars: 3204
+Stars: 3214
 
-Forks: 130
+Forks: 131
 
 License: GNU Affero General Public License v3.0
 
@@ -57903,9 +58047,9 @@ Repository: [BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)
 
 Author: [BurntSushi](https://github.com/BurntSushi)
 
-Stars: 70353
+Stars: 70606
 
-Forks: 3489
+Forks: 3491
 
 License: The Unlicense
 
@@ -57920,9 +58064,9 @@ Repository: [CosmWasm/cosmwasm](https://github.com/CosmWasm/cosmwasm)
 
 Author: [CosmWasm](https://github.com/CosmWasm)
 
-Stars: 1145
+Stars: 1146
 
-Forks: 419
+Forks: 422
 
 License: Apache License 2.0
 
@@ -57937,7 +58081,7 @@ Repository: [DataDog/glommio](https://github.com/DataDog/glommio)
 
 Author: [DataDog](https://github.com/DataDog)
 
-Stars: 3676
+Stars: 3678
 
 Forks: 198
 
@@ -57954,9 +58098,9 @@ Repository: [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus)
 
 Author: [DioxusLabs](https://github.com/DioxusLabs)
 
-Stars: 39926
+Stars: 39975
 
-Forks: 1994
+Forks: 2001
 
 License: Apache License 2.0
 
@@ -58005,9 +58149,9 @@ Repository: [EmbarkStudios/quilkin](https://github.com/EmbarkStudios/quilkin)
 
 Author: [EmbarkStudios](https://github.com/EmbarkStudios)
 
-Stars: 1600
+Stars: 1604
 
-Forks: 127
+Forks: 128
 
 License: Apache License 2.0
 
@@ -58022,9 +58166,9 @@ Repository: [Eugeny/russh](https://github.com/Eugeny/russh)
 
 Author: [Eugeny](https://github.com/Eugeny)
 
-Stars: 1955
+Stars: 1963
 
-Forks: 342
+Forks: 348
 
 License: Apache License 2.0
 
@@ -58056,7 +58200,7 @@ Repository: [FyroxEngine/Fyrox](https://github.com/FyroxEngine/Fyrox)
 
 Author: [FyroxEngine](https://github.com/FyroxEngine)
 
-Stars: 9703
+Stars: 9718
 
 Forks: 469
 
@@ -58107,9 +58251,9 @@ Repository: [GitoxideLabs/gitoxide](https://github.com/GitoxideLabs/gitoxide)
 
 Author: [GitoxideLabs](https://github.com/GitoxideLabs)
 
-Stars: 12174
+Stars: 12183
 
-Forks: 605
+Forks: 610
 
 License: Apache License 2.0
 
@@ -58124,7 +58268,7 @@ Repository: [GoogleChrome/ripunzip](https://github.com/GoogleChrome/ripunzip)
 
 Author: [GoogleChrome](https://github.com/GoogleChrome)
 
-Stars: 294
+Stars: 296
 
 Forks: 30
 
@@ -58141,9 +58285,9 @@ Repository: [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet)
 
 Author: [GyulyVGC](https://github.com/GyulyVGC)
 
-Stars: 43315
+Stars: 43447
 
-Forks: 2026
+Forks: 2030
 
 License: Apache License 2.0
 
@@ -58158,9 +58302,9 @@ Repository: [H-M-H/Weylus](https://github.com/H-M-H/Weylus)
 
 Author: [H-M-H](https://github.com/H-M-H)
 
-Stars: 9809
+Stars: 9819
 
-Forks: 428
+Forks: 429
 
 License: Other
 
@@ -58209,7 +58353,7 @@ Repository: [KiwiTalk/KiwiTalk](https://github.com/KiwiTalk/KiwiTalk)
 
 Author: [KiwiTalk](https://github.com/KiwiTalk)
 
-Stars: 764
+Stars: 765
 
 Forks: 94
 
@@ -58243,7 +58387,7 @@ Repository: [Manishearth/rust-gc](https://github.com/Manishearth/rust-gc)
 
 Author: [Manishearth](https://github.com/Manishearth)
 
-Stars: 1066
+Stars: 1067
 
 Forks: 60
 
@@ -58260,9 +58404,9 @@ Repository: [MaterializeInc/materialize](https://github.com/MaterializeInc/mater
 
 Author: [MaterializeInc](https://github.com/MaterializeInc)
 
-Stars: 6415
+Stars: 6417
 
-Forks: 518
+Forks: 517
 
 License: Other
 
@@ -58379,9 +58523,9 @@ Repository: [Orange-OpenSource/hurl](https://github.com/Orange-OpenSource/hurl)
 
 Author: [Orange-OpenSource](https://github.com/Orange-OpenSource)
 
-Stars: 19366
+Stars: 19410
 
-Forks: 751
+Forks: 758
 
 License: Apache License 2.0
 
@@ -58396,9 +58540,9 @@ Repository: [PRQL/prql](https://github.com/PRQL/prql)
 
 Author: [PRQL](https://github.com/PRQL)
 
-Stars: 10951
+Stars: 10956
 
-Forks: 264
+Forks: 265
 
 License: Apache License 2.0
 
@@ -58447,7 +58591,7 @@ Repository: [PoloDB/PoloDB](https://github.com/PoloDB/PoloDB)
 
 Author: [PoloDB](https://github.com/PoloDB)
 
-Stars: 1248
+Stars: 1247
 
 Forks: 61
 
@@ -58464,9 +58608,9 @@ Repository: [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai
 
 Author: [PrimeIntellect-ai](https://github.com/PrimeIntellect-ai)
 
-Stars: 22925
+Stars: 22972
 
-Forks: 2538
+Forks: 2540
 
 License: Other
 
@@ -58481,9 +58625,9 @@ Repository: [PyO3/pyo3](https://github.com/PyO3/pyo3)
 
 Author: [PyO3](https://github.com/PyO3)
 
-Stars: 16373
+Stars: 16427
 
-Forks: 1055
+Forks: 1061
 
 License: Apache License 2.0
 
@@ -58498,9 +58642,9 @@ Repository: [RedisJSON/RedisJSON](https://github.com/RedisJSON/RedisJSON)
 
 Author: [RedisJSON](https://github.com/RedisJSON)
 
-Stars: 3940
+Stars: 3939
 
-Forks: 335
+Forks: 336
 
 License: Other
 
@@ -58532,9 +58676,9 @@ Repository: [Rust-GPU/rust-cuda](https://github.com/Rust-GPU/rust-cuda)
 
 Author: [Rust-GPU](https://github.com/Rust-GPU)
 
-Stars: 5436
+Stars: 5434
 
-Forks: 256
+Forks: 257
 
 License: Apache License 2.0
 
@@ -58551,7 +58695,7 @@ Author: [RustCrypto](https://github.com/RustCrypto)
 
 Stars: 252
 
-Forks: 66
+Forks: 68
 
 License: Other
 
@@ -58583,9 +58727,9 @@ Repository: [Schniz/fnm](https://github.com/Schniz/fnm)
 
 Author: [Schniz](https://github.com/Schniz)
 
-Stars: 27516
+Stars: 27557
 
-Forks: 672
+Forks: 673
 
 License: GNU General Public License v3.0
 
@@ -58600,7 +58744,7 @@ Repository: [SeaQL/sea-orm](https://github.com/SeaQL/sea-orm)
 
 Author: [SeaQL](https://github.com/SeaQL)
 
-Stars: 9984
+Stars: 9993
 
 Forks: 750
 
@@ -58617,7 +58761,7 @@ Repository: [SilasMarvin/lsp-ai](https://github.com/SilasMarvin/lsp-ai)
 
 Author: [SilasMarvin](https://github.com/SilasMarvin)
 
-Stars: 3219
+Stars: 3222
 
 Forks: 116
 
@@ -58634,7 +58778,7 @@ Repository: [Speykious/cve-rs](https://github.com/Speykious/cve-rs)
 
 Author: [Speykious](https://github.com/Speykious)
 
-Stars: 5455
+Stars: 5452
 
 Forks: 114
 
@@ -58651,7 +58795,7 @@ Repository: [TabbyML/tabby](https://github.com/TabbyML/tabby)
 
 Author: [TabbyML](https://github.com/TabbyML)
 
-Stars: 33942
+Stars: 33943
 
 Forks: 1801
 
@@ -58668,9 +58812,9 @@ Repository: [TheAlgorithms/Rust](https://github.com/TheAlgorithms/Rust)
 
 Author: [TheAlgorithms](https://github.com/TheAlgorithms)
 
-Stars: 26202
+Stars: 26223
 
-Forks: 2595
+Forks: 2598
 
 License: MIT License
 
@@ -58702,7 +58846,7 @@ Repository: [Wilfred/difftastic](https://github.com/Wilfred/difftastic)
 
 Author: [Wilfred](https://github.com/Wilfred)
 
-Stars: 26269
+Stars: 26308
 
 Forks: 545
 
@@ -58719,9 +58863,9 @@ Repository: [XAMPPRocky/tokei](https://github.com/XAMPPRocky/tokei)
 
 Author: [XAMPPRocky](https://github.com/XAMPPRocky)
 
-Stars: 15125
+Stars: 15168
 
-Forks: 724
+Forks: 728
 
 License: Other
 
@@ -58770,7 +58914,7 @@ Repository: [actix/actix](https://github.com/actix/actix)
 
 Author: [actix](https://github.com/actix)
 
-Stars: 9270
+Stars: 9276
 
 Forks: 674
 
@@ -58787,9 +58931,9 @@ Repository: [actix/actix-web](https://github.com/actix/actix-web)
 
 Author: [actix](https://github.com/actix)
 
-Stars: 24995
+Stars: 25015
 
-Forks: 1928
+Forks: 1934
 
 License: Apache License 2.0
 
@@ -58821,9 +58965,9 @@ Repository: [alacritty/alacritty](https://github.com/alacritty/alacritty)
 
 Author: [alacritty](https://github.com/alacritty)
 
-Stars: 66305
+Stars: 66411
 
-Forks: 3710
+Forks: 3716
 
 License: Apache License 2.0
 
@@ -58872,9 +59016,9 @@ Repository: [apache/arrow-rs](https://github.com/apache/arrow-rs)
 
 Author: [apache](https://github.com/apache)
 
-Stars: 3678
+Stars: 3685
 
-Forks: 1462
+Forks: 1473
 
 License: Apache License 2.0
 
@@ -58889,7 +59033,7 @@ Repository: [apache/horaedb](https://github.com/apache/horaedb)
 
 Author: [apache](https://github.com/apache)
 
-Stars: 2818
+Stars: 2817
 
 Forks: 222
 
@@ -58906,9 +59050,9 @@ Repository: [apache/maka](https://github.com/apache/maka)
 
 Author: [apache](https://github.com/apache)
 
-Stars: 6009
+Stars: 6027
 
-Forks: 581
+Forks: 585
 
 License: Apache License 2.0
 
@@ -58923,9 +59067,9 @@ Repository: [aptos-labs/aptos-core](https://github.com/aptos-labs/aptos-core)
 
 Author: [aptos-labs](https://github.com/aptos-labs)
 
-Stars: 6442
+Stars: 6439
 
-Forks: 3909
+Forks: 3907
 
 License: Other
 
@@ -58940,7 +59084,7 @@ Repository: [asciinema/agg](https://github.com/asciinema/agg)
 
 Author: [asciinema](https://github.com/asciinema)
 
-Stars: 1752
+Stars: 1756
 
 Forks: 71
 
@@ -58959,7 +59103,7 @@ Author: [aurae-runtime](https://github.com/aurae-runtime)
 
 Stars: 1920
 
-Forks: 96
+Forks: 95
 
 License: Apache License 2.0
 
@@ -58991,9 +59135,9 @@ Repository: [aws/s2n-quic](https://github.com/aws/s2n-quic)
 
 Author: [aws](https://github.com/aws)
 
-Stars: 1381
+Stars: 1382
 
-Forks: 198
+Forks: 199
 
 License: Apache License 2.0
 
@@ -59025,9 +59169,9 @@ Repository: [bee-san/RustScan](https://github.com/bee-san/RustScan)
 
 Author: [bee-san](https://github.com/bee-san)
 
-Stars: 20830
+Stars: 20870
 
-Forks: 1419
+Forks: 1430
 
 License: GNU General Public License v3.0
 
@@ -59059,9 +59203,9 @@ Repository: [benfred/py-spy](https://github.com/benfred/py-spy)
 
 Author: [benfred](https://github.com/benfred)
 
-Stars: 15667
+Stars: 15675
 
-Forks: 561
+Forks: 562
 
 License: MIT License
 
@@ -59076,9 +59220,9 @@ Repository: [bevyengine/bevy](https://github.com/bevyengine/bevy)
 
 Author: [bevyengine](https://github.com/bevyengine)
 
-Stars: 50014
+Stars: 50136
 
-Forks: 5096
+Forks: 5122
 
 License: Apache License 2.0
 
@@ -59110,7 +59254,7 @@ Repository: [bitwarden/sdk-sm](https://github.com/bitwarden/sdk-sm)
 
 Author: [bitwarden](https://github.com/bitwarden)
 
-Stars: 509
+Stars: 511
 
 Forks: 103
 
@@ -59127,9 +59271,9 @@ Repository: [boa-dev/boa](https://github.com/boa-dev/boa)
 
 Author: [boa-dev](https://github.com/boa-dev)
 
-Stars: 7723
+Stars: 7736
 
-Forks: 715
+Forks: 720
 
 License: MIT License
 
@@ -59161,7 +59305,7 @@ Repository: [bottlerocket-os/bottlerocket](https://github.com/bottlerocket-os/bo
 
 Author: [bottlerocket-os](https://github.com/bottlerocket-os)
 
-Stars: 9705
+Stars: 9708
 
 Forks: 591
 
@@ -59195,7 +59339,7 @@ Repository: [build-trust/ockam](https://github.com/build-trust/ockam)
 
 Author: [build-trust](https://github.com/build-trust)
 
-Stars: 4641
+Stars: 4639
 
 Forks: 552
 
@@ -59212,7 +59356,7 @@ Repository: [bytecodealliance/javy](https://github.com/bytecodealliance/javy)
 
 Author: [bytecodealliance](https://github.com/bytecodealliance)
 
-Stars: 2776
+Stars: 2779
 
 Forks: 140
 
@@ -59229,9 +59373,9 @@ Repository: [bytecodealliance/regalloc2](https://github.com/bytecodealliance/reg
 
 Author: [bytecodealliance](https://github.com/bytecodealliance)
 
-Stars: 269
+Stars: 270
 
-Forks: 64
+Forks: 65
 
 License: Apache License 2.0
 
@@ -59246,9 +59390,9 @@ Repository: [bytecodealliance/wasmtime](https://github.com/bytecodealliance/wasm
 
 Author: [bytecodealliance](https://github.com/bytecodealliance)
 
-Stars: 18896
+Stars: 18925
 
-Forks: 1951
+Forks: 1960
 
 License: Apache License 2.0
 
@@ -59263,7 +59407,7 @@ Repository: [bytecodealliance/wizer](https://github.com/bytecodealliance/wizer)
 
 Author: [bytecodealliance](https://github.com/bytecodealliance)
 
-Stars: 1106
+Stars: 1109
 
 Forks: 65
 
@@ -59314,9 +59458,9 @@ Repository: [cberner/redb](https://github.com/cberner/redb)
 
 Author: [cberner](https://github.com/cberner)
 
-Stars: 4988
+Stars: 5032
 
-Forks: 264
+Forks: 267
 
 License: Apache License 2.0
 
@@ -59333,7 +59477,7 @@ Author: [ccostes](https://github.com/ccostes)
 
 Stars: 171
 
-Forks: 30
+Forks: 31
 
 License: Mozilla Public License 2.0
 
@@ -59382,7 +59526,7 @@ Repository: [chelsea0x3b/dfdx](https://github.com/chelsea0x3b/dfdx)
 
 Author: [chelsea0x3b](https://github.com/chelsea0x3b)
 
-Stars: 1947
+Stars: 1946
 
 Forks: 109
 
@@ -59399,7 +59543,7 @@ Repository: [chenxiaolong/avbroot](https://github.com/chenxiaolong/avbroot)
 
 Author: [chenxiaolong](https://github.com/chenxiaolong)
 
-Stars: 998
+Stars: 1002
 
 Forks: 84
 
@@ -59416,9 +59560,9 @@ Repository: [clap-rs/clap](https://github.com/clap-rs/clap)
 
 Author: [clap-rs](https://github.com/clap-rs)
 
-Stars: 16924
+Stars: 16961
 
-Forks: 1417
+Forks: 1464
 
 License: Apache License 2.0
 
@@ -59435,7 +59579,7 @@ Author: [cloudflare](https://github.com/cloudflare)
 
 Stars: 533
 
-Forks: 186
+Forks: 188
 
 License: Other
 
@@ -59450,9 +59594,9 @@ Repository: [cloudflare/boringtun](https://github.com/cloudflare/boringtun)
 
 Author: [cloudflare](https://github.com/cloudflare)
 
-Stars: 7280
+Stars: 7286
 
-Forks: 544
+Forks: 545
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -59484,7 +59628,7 @@ Repository: [cloudflare/lol-html](https://github.com/cloudflare/lol-html)
 
 Author: [cloudflare](https://github.com/cloudflare)
 
-Stars: 2105
+Stars: 2108
 
 Forks: 119
 
@@ -59501,9 +59645,9 @@ Repository: [cloudflare/quiche](https://github.com/cloudflare/quiche)
 
 Author: [cloudflare](https://github.com/cloudflare)
 
-Stars: 12891
+Stars: 12905
 
-Forks: 1197
+Forks: 1198
 
 License: BSD 2-Clause "Simplified" License
 
@@ -59535,7 +59679,7 @@ Repository: [cloudflare/wirefilter](https://github.com/cloudflare/wirefilter)
 
 Author: [cloudflare](https://github.com/cloudflare)
 
-Stars: 1184
+Stars: 1185
 
 Forks: 128
 
@@ -59569,9 +59713,9 @@ Repository: [cloudwego/volo](https://github.com/cloudwego/volo)
 
 Author: [cloudwego](https://github.com/cloudwego)
 
-Stars: 2641
+Stars: 2642
 
-Forks: 218
+Forks: 219
 
 License: Apache License 2.0
 
@@ -59637,9 +59781,9 @@ Repository: [crossbeam-rs/crossbeam](https://github.com/crossbeam-rs/crossbeam)
 
 Author: [crossbeam-rs](https://github.com/crossbeam-rs)
 
-Stars: 8665
+Stars: 8704
 
-Forks: 596
+Forks: 600
 
 License: Apache License 2.0
 
@@ -59656,7 +59800,7 @@ Author: [cryfs](https://github.com/cryfs)
 
 Stars: 2336
 
-Forks: 174
+Forks: 175
 
 License: GNU Lesser General Public License v3.0
 
@@ -59671,9 +59815,9 @@ Repository: [cube-js/cube](https://github.com/cube-js/cube)
 
 Author: [cube-js](https://github.com/cube-js)
 
-Stars: 21295
+Stars: 21323
 
-Forks: 2211
+Forks: 2215
 
 License: Other
 
@@ -59688,9 +59832,9 @@ Repository: [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden
 
 Author: [dani-garcia](https://github.com/dani-garcia)
 
-Stars: 71382
+Stars: 71933
 
-Forks: 3546
+Forks: 3597
 
 License: GNU Affero General Public License v3.0
 
@@ -59722,7 +59866,7 @@ Repository: [databendlabs/databend](https://github.com/databendlabs/databend)
 
 Author: [databendlabs](https://github.com/databendlabs)
 
-Stars: 9508
+Stars: 9510
 
 Forks: 903
 
@@ -59756,9 +59900,9 @@ Repository: [diesel-rs/diesel](https://github.com/diesel-rs/diesel)
 
 Author: [diesel-rs](https://github.com/diesel-rs)
 
-Stars: 14285
+Stars: 14292
 
-Forks: 1264
+Forks: 1270
 
 License: Apache License 2.0
 
@@ -59807,7 +59951,7 @@ Repository: [dtolnay/cargo-expand](https://github.com/dtolnay/cargo-expand)
 
 Author: [dtolnay](https://github.com/dtolnay)
 
-Stars: 3149
+Stars: 3153
 
 Forks: 82
 
@@ -59824,7 +59968,7 @@ Repository: [dudykr/stc](https://github.com/dudykr/stc)
 
 Author: [dudykr](https://github.com/dudykr)
 
-Stars: 5687
+Stars: 5688
 
 Forks: 158
 
@@ -59858,9 +60002,9 @@ Repository: [embassy-rs/embassy](https://github.com/embassy-rs/embassy)
 
 Author: [embassy-rs](https://github.com/embassy-rs)
 
-Stars: 10150
+Stars: 10171
 
-Forks: 1764
+Forks: 1773
 
 License: Apache License 2.0
 
@@ -59875,9 +60019,9 @@ Repository: [emilk/egui](https://github.com/emilk/egui)
 
 Author: [emilk](https://github.com/emilk)
 
-Stars: 32502
+Stars: 32598
 
-Forks: 2437
+Forks: 2461
 
 License: Apache License 2.0
 
@@ -59926,9 +60070,9 @@ Repository: [erebe/wstunnel](https://github.com/erebe/wstunnel)
 
 Author: [erebe](https://github.com/erebe)
 
-Stars: 7221
+Stars: 7229
 
-Forks: 590
+Forks: 592
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -59994,7 +60138,7 @@ Repository: [extism/extism](https://github.com/extism/extism)
 
 Author: [extism](https://github.com/extism)
 
-Stars: 5844
+Stars: 5854
 
 Forks: 169
 
@@ -60062,7 +60206,7 @@ Repository: [fereidani/rclite](https://github.com/fereidani/rclite)
 
 Author: [fereidani](https://github.com/fereidani)
 
-Stars: 202
+Stars: 203
 
 Forks: 9
 
@@ -60079,9 +60223,9 @@ Repository: [fitzgen/bumpalo](https://github.com/fitzgen/bumpalo)
 
 Author: [fitzgen](https://github.com/fitzgen)
 
-Stars: 2394
+Stars: 2398
 
-Forks: 162
+Forks: 163
 
 License: Apache License 2.0
 
@@ -60096,7 +60240,7 @@ Repository: [flamegraph-rs/flamegraph](https://github.com/flamegraph-rs/flamegra
 
 Author: [flamegraph-rs](https://github.com/flamegraph-rs)
 
-Stars: 6073
+Stars: 6075
 
 Forks: 196
 
@@ -60130,9 +60274,9 @@ Repository: [freenet/freenet-core](https://github.com/freenet/freenet-core)
 
 Author: [freenet](https://github.com/freenet)
 
-Stars: 3134
+Stars: 3138
 
-Forks: 200
+Forks: 199
 
 License: Other
 
@@ -60147,9 +60291,9 @@ Repository: [getzola/zola](https://github.com/getzola/zola)
 
 Author: [getzola](https://github.com/getzola)
 
-Stars: 17622
+Stars: 17630
 
-Forks: 1251
+Forks: 1267
 
 License: European Union Public License 1.2
 
@@ -60164,9 +60308,9 @@ Repository: [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu)
 
 Author: [gfx-rs](https://github.com/gfx-rs)
 
-Stars: 18642
+Stars: 18683
 
-Forks: 1699
+Forks: 1720
 
 License: Apache License 2.0
 
@@ -60181,9 +60325,9 @@ Repository: [gitui-org/gitui](https://github.com/gitui-org/gitui)
 
 Author: [gitui-org](https://github.com/gitui-org)
 
-Stars: 22690
+Stars: 22703
 
-Forks: 806
+Forks: 811
 
 License: MIT License
 
@@ -60198,9 +60342,9 @@ Repository: [gleam-lang/gleam](https://github.com/gleam-lang/gleam)
 
 Author: [gleam-lang](https://github.com/gleam-lang)
 
-Stars: 22093
+Stars: 22146
 
-Forks: 1046
+Forks: 1048
 
 License: Apache License 2.0
 
@@ -60266,7 +60410,7 @@ Repository: [google/magika](https://github.com/google/magika)
 
 Author: [google](https://github.com/google)
 
-Stars: 18865
+Stars: 18884
 
 Forks: 1190
 
@@ -60283,9 +60427,9 @@ Repository: [gosuda/bitcoin-rs](https://github.com/gosuda/bitcoin-rs)
 
 Author: [gosuda](https://github.com/gosuda)
 
-Stars: 61
+Stars: 62
 
-Forks: 7
+Forks: 8
 
 License: Apache License 2.0
 
@@ -60334,9 +60478,9 @@ Repository: [grpc/grpc-rust](https://github.com/grpc/grpc-rust)
 
 Author: [grpc](https://github.com/grpc)
 
-Stars: 12581
+Stars: 12623
 
-Forks: 1285
+Forks: 1291
 
 License: MIT License
 
@@ -60351,9 +60495,9 @@ Repository: [gyroflow/gyroflow](https://github.com/gyroflow/gyroflow)
 
 Author: [gyroflow](https://github.com/gyroflow)
 
-Stars: 9772
+Stars: 9794
 
-Forks: 554
+Forks: 556
 
 License: GNU General Public License v3.0
 
@@ -60402,9 +60546,9 @@ Repository: [hermit-os/hermit-rs](https://github.com/hermit-os/hermit-rs)
 
 Author: [hermit-os](https://github.com/hermit-os)
 
-Stars: 1983
+Stars: 1982
 
-Forks: 122
+Forks: 123
 
 License: Apache License 2.0
 
@@ -60453,9 +60597,9 @@ Repository: [huggingface/tokenizers](https://github.com/huggingface/tokenizers)
 
 Author: [huggingface](https://github.com/huggingface)
 
-Stars: 11312
+Stars: 11359
 
-Forks: 1284
+Forks: 1297
 
 License: Apache License 2.0
 
@@ -60470,7 +60614,7 @@ Repository: [humblepenguinn/envio](https://github.com/humblepenguinn/envio)
 
 Author: [humblepenguinn](https://github.com/humblepenguinn)
 
-Stars: 991
+Stars: 990
 
 Forks: 22
 
@@ -60487,9 +60631,9 @@ Repository: [iced-rs/iced](https://github.com/iced-rs/iced)
 
 Author: [iced-rs](https://github.com/iced-rs)
 
-Stars: 32138
+Stars: 32173
 
-Forks: 1759
+Forks: 1764
 
 License: MIT License
 
@@ -60504,9 +60648,9 @@ Repository: [icedland/iced](https://github.com/icedland/iced)
 
 Author: [icedland](https://github.com/icedland)
 
-Stars: 3636
+Stars: 3643
 
-Forks: 278
+Forks: 277
 
 License: MIT License
 
@@ -60521,9 +60665,9 @@ Repository: [immunant/c2rust](https://github.com/immunant/c2rust)
 
 Author: [immunant](https://github.com/immunant)
 
-Stars: 4855
+Stars: 4858
 
-Forks: 331
+Forks: 334
 
 License: Other
 
@@ -60538,7 +60682,7 @@ Repository: [ivov/lisette](https://github.com/ivov/lisette)
 
 Author: [ivov](https://github.com/ivov)
 
-Stars: 1624
+Stars: 1630
 
 Forks: 38
 
@@ -60555,7 +60699,7 @@ Repository: [jamesmunns/bbqueue](https://github.com/jamesmunns/bbqueue)
 
 Author: [jamesmunns](https://github.com/jamesmunns)
 
-Stars: 511
+Stars: 512
 
 Forks: 65
 
@@ -60572,7 +60716,7 @@ Repository: [jedisct1/witx-codegen](https://github.com/jedisct1/witx-codegen)
 
 Author: [jedisct1](https://github.com/jedisct1)
 
-Stars: 146
+Stars: 147
 
 Forks: 18
 
@@ -60674,9 +60818,9 @@ Repository: [jj-vcs/jj](https://github.com/jj-vcs/jj)
 
 Author: [jj-vcs](https://github.com/jj-vcs)
 
-Stars: 32637
+Stars: 32710
 
-Forks: 1297
+Forks: 1307
 
 License: Apache License 2.0
 
@@ -60710,7 +60854,7 @@ Author: [jonhoo](https://github.com/jonhoo)
 
 Stars: 582
 
-Forks: 22
+Forks: 23
 
 License: Apache License 2.0
 
@@ -60725,7 +60869,7 @@ Repository: [jonhoo/haphazard](https://github.com/jonhoo/haphazard)
 
 Author: [jonhoo](https://github.com/jonhoo)
 
-Stars: 228
+Stars: 229
 
 Forks: 32
 
@@ -60742,7 +60886,7 @@ Repository: [jonhoo/left-right](https://github.com/jonhoo/left-right)
 
 Author: [jonhoo](https://github.com/jonhoo)
 
-Stars: 2307
+Stars: 2309
 
 Forks: 116
 
@@ -60776,7 +60920,7 @@ Repository: [josephg/diamond-types](https://github.com/josephg/diamond-types)
 
 Author: [josephg](https://github.com/josephg)
 
-Stars: 1859
+Stars: 1860
 
 Forks: 47
 
@@ -60810,7 +60954,7 @@ Repository: [kaleidawave/ezno](https://github.com/kaleidawave/ezno)
 
 Author: [kaleidawave](https://github.com/kaleidawave)
 
-Stars: 2731
+Stars: 2729
 
 Forks: 49
 
@@ -60827,9 +60971,9 @@ Repository: [kata-containers/kata-containers](https://github.com/kata-containers
 
 Author: [kata-containers](https://github.com/kata-containers)
 
-Stars: 9222
+Stars: 9253
 
-Forks: 1575
+Forks: 1586
 
 License: Apache License 2.0
 
@@ -60878,9 +61022,9 @@ Repository: [kognise/arpchat](https://github.com/kognise/arpchat)
 
 Author: [kognise](https://github.com/kognise)
 
-Stars: 2548
+Stars: 2549
 
-Forks: 54
+Forks: 53
 
 License: Other
 
@@ -60963,9 +61107,9 @@ Repository: [kube-rs/kube](https://github.com/kube-rs/kube)
 
 Author: [kube-rs](https://github.com/kube-rs)
 
-Stars: 3869
+Stars: 3875
 
-Forks: 427
+Forks: 429
 
 License: Apache License 2.0
 
@@ -60982,7 +61126,7 @@ Author: [lalrpop](https://github.com/lalrpop)
 
 Stars: 3518
 
-Forks: 312
+Forks: 314
 
 License: Apache License 2.0
 
@@ -60997,9 +61141,9 @@ Repository: [lapce/lapce](https://github.com/lapce/lapce)
 
 Author: [lapce](https://github.com/lapce)
 
-Stars: 39128
+Stars: 39148
 
-Forks: 1369
+Forks: 1372
 
 License: Apache License 2.0
 
@@ -61048,9 +61192,9 @@ Repository: [leptos-rs/leptos](https://github.com/leptos-rs/leptos)
 
 Author: [leptos-rs](https://github.com/leptos-rs)
 
-Stars: 21578
+Stars: 21596
 
-Forks: 928
+Forks: 929
 
 License: MIT License
 
@@ -61065,9 +61209,9 @@ Repository: [libp2p/rust-libp2p](https://github.com/libp2p/rust-libp2p)
 
 Author: [libp2p](https://github.com/libp2p)
 
-Stars: 5655
+Stars: 5659
 
-Forks: 1283
+Forks: 1286
 
 License: MIT License
 
@@ -61082,9 +61226,9 @@ Repository: [linebender/xilem](https://github.com/linebender/xilem)
 
 Author: [linebender](https://github.com/linebender)
 
-Stars: 5630
+Stars: 5637
 
-Forks: 255
+Forks: 256
 
 License: Apache License 2.0
 
@@ -61167,7 +61311,7 @@ Repository: [m-ou-se/inline-python](https://github.com/m-ou-se/inline-python)
 
 Author: [m-ou-se](https://github.com/m-ou-se)
 
-Stars: 1250
+Stars: 1251
 
 Forks: 45
 
@@ -61184,7 +61328,7 @@ Repository: [mCaptcha/mCaptcha](https://github.com/mCaptcha/mCaptcha)
 
 Author: [mCaptcha](https://github.com/mCaptcha)
 
-Stars: 2500
+Stars: 2499
 
 Forks: 94
 
@@ -61218,9 +61362,9 @@ Repository: [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch
 
 Author: [meilisearch](https://github.com/meilisearch)
 
-Stars: 60013
+Stars: 60074
 
-Forks: 2798
+Forks: 2810
 
 License: Other
 
@@ -61235,9 +61379,9 @@ Repository: [meilisearch/meilisearch-rust](https://github.com/meilisearch/meilis
 
 Author: [meilisearch](https://github.com/meilisearch)
 
-Stars: 431
+Stars: 432
 
-Forks: 118
+Forks: 119
 
 License: MIT License
 
@@ -61252,7 +61396,7 @@ Repository: [messense/aliyundrive-webdav](https://github.com/messense/aliyundriv
 
 Author: [messense](https://github.com/messense)
 
-Stars: 9696
+Stars: 9690
 
 Forks: 1056
 
@@ -61269,9 +61413,9 @@ Repository: [meta/relay](https://github.com/meta/relay)
 
 Author: [meta](https://github.com/meta)
 
-Stars: 18984
+Stars: 18987
 
-Forks: 1895
+Forks: 1898
 
 License: MIT License
 
@@ -61286,9 +61430,9 @@ Repository: [meta/sapling](https://github.com/meta/sapling)
 
 Author: [meta](https://github.com/meta)
 
-Stars: 7270
+Stars: 7277
 
-Forks: 417
+Forks: 420
 
 License: GNU General Public License v2.0
 
@@ -61320,9 +61464,9 @@ Repository: [microsoft/DiskANN](https://github.com/microsoft/DiskANN)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 1977
+Stars: 1979
 
-Forks: 477
+Forks: 479
 
 License: MIT License
 
@@ -61388,7 +61532,7 @@ Repository: [monoio-rs/monoio](https://github.com/monoio-rs/monoio)
 
 Author: [monoio-rs](https://github.com/monoio-rs)
 
-Stars: 5138
+Stars: 5139
 
 Forks: 297
 
@@ -61422,9 +61566,9 @@ Repository: [mozilla/sccache](https://github.com/mozilla/sccache)
 
 Author: [mozilla](https://github.com/mozilla)
 
-Stars: 7995
+Stars: 8029
 
-Forks: 827
+Forks: 828
 
 License: Apache License 2.0
 
@@ -61456,9 +61600,9 @@ Repository: [mstange/samply](https://github.com/mstange/samply)
 
 Author: [mstange](https://github.com/mstange)
 
-Stars: 4505
+Stars: 4511
 
-Forks: 111
+Forks: 112
 
 License: Apache License 2.0
 
@@ -61507,9 +61651,9 @@ Repository: [napi-rs/napi-rs](https://github.com/napi-rs/napi-rs)
 
 Author: [napi-rs](https://github.com/napi-rs)
 
-Stars: 8058
+Stars: 8098
 
-Forks: 432
+Forks: 435
 
 License: Other
 
@@ -61524,9 +61668,9 @@ Repository: [nats-io/nats.rs](https://github.com/nats-io/nats.rs)
 
 Author: [nats-io](https://github.com/nats-io)
 
-Stars: 1571
+Stars: 1573
 
-Forks: 309
+Forks: 311
 
 License: Apache License 2.0
 
@@ -61541,9 +61685,9 @@ Repository: [neondatabase/neon](https://github.com/neondatabase/neon)
 
 Author: [neondatabase](https://github.com/neondatabase)
 
-Stars: 23404
+Stars: 23452
 
-Forks: 1151
+Forks: 1158
 
 License: Apache License 2.0
 
@@ -61577,7 +61721,7 @@ Author: [nlfiedler](https://github.com/nlfiedler)
 
 Stars: 294
 
-Forks: 69
+Forks: 70
 
 License: Apache License 2.0
 
@@ -61592,9 +61736,9 @@ Repository: [noib3/crop](https://github.com/noib3/crop)
 
 Author: [noib3](https://github.com/noib3)
 
-Stars: 322
+Stars: 320
 
-Forks: 22
+Forks: 21
 
 License: MIT License
 
@@ -61609,9 +61753,9 @@ Repository: [notify-rs/notify](https://github.com/notify-rs/notify)
 
 Author: [notify-rs](https://github.com/notify-rs)
 
-Stars: 3501
+Stars: 3504
 
-Forks: 306
+Forks: 309
 
 License: Other
 
@@ -61626,9 +61770,9 @@ Repository: [ntex-rs/ntex](https://github.com/ntex-rs/ntex)
 
 Author: [ntex-rs](https://github.com/ntex-rs)
 
-Stars: 2558
+Stars: 2562
 
-Forks: 147
+Forks: 148
 
 License: Apache License 2.0
 
@@ -61643,9 +61787,9 @@ Repository: [o2sh/onefetch](https://github.com/o2sh/onefetch)
 
 Author: [o2sh](https://github.com/o2sh)
 
-Stars: 12087
+Stars: 12092
 
-Forks: 337
+Forks: 338
 
 License: MIT License
 
@@ -61660,7 +61804,7 @@ Repository: [ogham/exa](https://github.com/ogham/exa)
 
 Author: [ogham](https://github.com/ogham)
 
-Stars: 24453
+Stars: 24451
 
 Forks: 649
 
@@ -61677,7 +61821,7 @@ Repository: [orlp/foldhash](https://github.com/orlp/foldhash)
 
 Author: [orlp](https://github.com/orlp)
 
-Stars: 392
+Stars: 394
 
 Forks: 28
 
@@ -61694,7 +61838,7 @@ Repository: [orlp/glidesort](https://github.com/orlp/glidesort)
 
 Author: [orlp](https://github.com/orlp)
 
-Stars: 1659
+Stars: 1658
 
 Forks: 26
 
@@ -61711,9 +61855,9 @@ Repository: [oven-sh/bun](https://github.com/oven-sh/bun)
 
 Author: [oven-sh](https://github.com/oven-sh)
 
-Stars: 96979
+Stars: 97129
 
-Forks: 5224
+Forks: 5230
 
 License: Other
 
@@ -61745,7 +61889,7 @@ Repository: [parseablehq/parseable](https://github.com/parseablehq/parseable)
 
 Author: [parseablehq](https://github.com/parseablehq)
 
-Stars: 2587
+Stars: 2591
 
 Forks: 185
 
@@ -61764,7 +61908,7 @@ Author: [pgcentralfoundation](https://github.com/pgcentralfoundation)
 
 Stars: 4838
 
-Forks: 342
+Forks: 343
 
 License: Other
 
@@ -61779,9 +61923,9 @@ Repository: [pingcap/talent-plan](https://github.com/pingcap/talent-plan)
 
 Author: [pingcap](https://github.com/pingcap)
 
-Stars: 11055
+Stars: 11057
 
-Forks: 1396
+Forks: 1394
 
 License: Other
 
@@ -61813,7 +61957,7 @@ Repository: [pluveto/upgit](https://github.com/pluveto/upgit)
 
 Author: [pluveto](https://github.com/pluveto)
 
-Stars: 626
+Stars: 625
 
 Forks: 49
 
@@ -61830,9 +61974,9 @@ Repository: [pnpm/pnpm](https://github.com/pnpm/pnpm)
 
 Author: [pnpm](https://github.com/pnpm)
 
-Stars: 37163
+Stars: 37196
 
-Forks: 2003
+Forks: 2015
 
 License: MIT License
 
@@ -61864,9 +62008,9 @@ Repository: [qdrant/qdrant](https://github.com/qdrant/qdrant)
 
 Author: [qdrant](https://github.com/qdrant)
 
-Stars: 35716
+Stars: 35816
 
-Forks: 2846
+Forks: 2860
 
 License: Apache License 2.0
 
@@ -61898,7 +62042,7 @@ Repository: [railwayapp/nixpacks](https://github.com/railwayapp/nixpacks)
 
 Author: [railwayapp](https://github.com/railwayapp)
 
-Stars: 3559
+Stars: 3560
 
 Forks: 322
 
@@ -61915,9 +62059,9 @@ Repository: [rayon-rs/rayon](https://github.com/rayon-rs/rayon)
 
 Author: [rayon-rs](https://github.com/rayon-rs)
 
-Stars: 13515
+Stars: 13561
 
-Forks: 744
+Forks: 779
 
 License: Apache License 2.0
 
@@ -61932,7 +62076,7 @@ Repository: [readysettech/readyset](https://github.com/readysettech/readyset)
 
 Author: [readysettech](https://github.com/readysettech)
 
-Stars: 5305
+Stars: 5303
 
 Forks: 167
 
@@ -61966,9 +62110,9 @@ Repository: [rhaiscript/rhai](https://github.com/rhaiscript/rhai)
 
 Author: [rhaiscript](https://github.com/rhaiscript)
 
-Stars: 5837
+Stars: 5848
 
-Forks: 265
+Forks: 266
 
 License: Apache License 2.0
 
@@ -62000,9 +62144,9 @@ Repository: [risingwavelabs/risingwave](https://github.com/risingwavelabs/rising
 
 Author: [risingwavelabs](https://github.com/risingwavelabs)
 
-Stars: 9430
+Stars: 9436
 
-Forks: 872
+Forks: 875
 
 License: Apache License 2.0
 
@@ -62017,9 +62161,9 @@ Repository: [rkyv/rkyv](https://github.com/rkyv/rkyv)
 
 Author: [rkyv](https://github.com/rkyv)
 
-Stars: 4407
+Stars: 4408
 
-Forks: 243
+Forks: 244
 
 License: MIT License
 
@@ -62051,7 +62195,7 @@ Repository: [robclu/leapfrog](https://github.com/robclu/leapfrog)
 
 Author: [robclu](https://github.com/robclu)
 
-Stars: 267
+Stars: 268
 
 Forks: 14
 
@@ -62085,9 +62229,9 @@ Repository: [rome/tools](https://github.com/rome/tools)
 
 Author: [rome](https://github.com/rome)
 
-Stars: 23336
+Stars: 23333
 
-Forks: 748
+Forks: 787
 
 License: MIT License
 
@@ -62102,9 +62246,9 @@ Repository: [ruffle-rs/ruffle](https://github.com/ruffle-rs/ruffle)
 
 Author: [ruffle-rs](https://github.com/ruffle-rs)
 
-Stars: 18955
+Stars: 19013
 
-Forks: 1204
+Forks: 1215
 
 License: Other
 
@@ -62136,9 +62280,9 @@ Repository: [rust-embedded/rust-raspberrypi-OS-tutorials](https://github.com/rus
 
 Author: [rust-embedded](https://github.com/rust-embedded)
 
-Stars: 14756
+Stars: 14764
 
-Forks: 873
+Forks: 875
 
 License: Apache License 2.0
 
@@ -62155,7 +62299,7 @@ Author: [rust-lang](https://github.com/rust-lang)
 
 Stars: 5946
 
-Forks: 716
+Forks: 717
 
 License: Apache License 2.0
 
@@ -62170,9 +62314,9 @@ Repository: [rust-lang/hashbrown](https://github.com/rust-lang/hashbrown)
 
 Author: [rust-lang](https://github.com/rust-lang)
 
-Stars: 3021
+Stars: 3024
 
-Forks: 369
+Forks: 370
 
 License: Apache License 2.0
 
@@ -62187,9 +62331,9 @@ Repository: [rust-lang/mdBook](https://github.com/rust-lang/mdBook)
 
 Author: [rust-lang](https://github.com/rust-lang)
 
-Stars: 22333
+Stars: 22341
 
-Forks: 1922
+Forks: 1920
 
 License: Mozilla Public License 2.0
 
@@ -62204,9 +62348,9 @@ Repository: [rust-lang/miri](https://github.com/rust-lang/miri)
 
 Author: [rust-lang](https://github.com/rust-lang)
 
-Stars: 6773
+Stars: 6787
 
-Forks: 550
+Forks: 552
 
 License: Apache License 2.0
 
@@ -62221,9 +62365,9 @@ Repository: [rust-lang/regex](https://github.com/rust-lang/regex)
 
 Author: [rust-lang](https://github.com/rust-lang)
 
-Stars: 4061
+Stars: 4067
 
-Forks: 551
+Forks: 553
 
 License: Apache License 2.0
 
@@ -62238,9 +62382,9 @@ Repository: [rust-lang/rustc_codegen_cranelift](https://github.com/rust-lang/rus
 
 Author: [rust-lang](https://github.com/rust-lang)
 
-Stars: 2178
+Stars: 2183
 
-Forks: 174
+Forks: 176
 
 License: Apache License 2.0
 
@@ -62255,9 +62399,9 @@ Repository: [rust-lang/rustlings](https://github.com/rust-lang/rustlings)
 
 Author: [rust-lang](https://github.com/rust-lang)
 
-Stars: 64795
+Stars: 64871
 
-Forks: 11280
+Forks: 11290
 
 License: MIT License
 
@@ -62272,9 +62416,9 @@ Repository: [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
 
 Author: [rustdesk](https://github.com/rustdesk)
 
-Stars: 131534
+Stars: 132453
 
-Forks: 21260
+Forks: 21500
 
 License: GNU Affero General Public License v3.0
 
@@ -62289,7 +62433,7 @@ Repository: [rustformers/llm](https://github.com/rustformers/llm)
 
 Author: [rustformers](https://github.com/rustformers)
 
-Stars: 6141
+Stars: 6140
 
 Forks: 380
 
@@ -62306,9 +62450,9 @@ Repository: [rustls/rustls](https://github.com/rustls/rustls)
 
 Author: [rustls](https://github.com/rustls)
 
-Stars: 7801
+Stars: 7840
 
-Forks: 957
+Forks: 962
 
 License: Other
 
@@ -62325,7 +62469,7 @@ Author: [rustpq](https://github.com/rustpq)
 
 Stars: 415
 
-Forks: 82
+Forks: 81
 
 License: Other
 
@@ -62340,9 +62484,9 @@ Repository: [ruvnet/RuView](https://github.com/ruvnet/RuView)
 
 Author: [ruvnet](https://github.com/ruvnet)
 
-Stars: 105214
+Stars: 105743
 
-Forks: 13654
+Forks: 13812
 
 License: MIT License
 
@@ -62357,7 +62501,7 @@ Repository: [rwf2/Rocket](https://github.com/rwf2/Rocket)
 
 Author: [rwf2](https://github.com/rwf2)
 
-Stars: 25815
+Stars: 25819
 
 Forks: 1649
 
@@ -62374,9 +62518,9 @@ Repository: [sachaos/viddy](https://github.com/sachaos/viddy)
 
 Author: [sachaos](https://github.com/sachaos)
 
-Stars: 5453
+Stars: 5454
 
-Forks: 101
+Forks: 102
 
 License: MIT License
 
@@ -62393,7 +62537,7 @@ Author: [sagebind](https://github.com/sagebind)
 
 Stars: 1138
 
-Forks: 265
+Forks: 267
 
 License: MIT License
 
@@ -62425,9 +62569,9 @@ Repository: [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe)
 
 Author: [screenpipe](https://github.com/screenpipe)
 
-Stars: 22550
+Stars: 22622
 
-Forks: 2319
+Forks: 2325
 
 License: Other
 
@@ -62442,9 +62586,9 @@ Repository: [serde-rs/serde](https://github.com/serde-rs/serde)
 
 Author: [serde-rs](https://github.com/serde-rs)
 
-Stars: 11024
+Stars: 11071
 
-Forks: 1135
+Forks: 1180
 
 License: Apache License 2.0
 
@@ -62459,9 +62603,9 @@ Repository: [sharkdp/bat](https://github.com/sharkdp/bat)
 
 Author: [sharkdp](https://github.com/sharkdp)
 
-Stars: 61515
+Stars: 61656
 
-Forks: 2322
+Forks: 2328
 
 License: Apache License 2.0
 
@@ -62476,9 +62620,9 @@ Repository: [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine)
 
 Author: [sharkdp](https://github.com/sharkdp)
 
-Stars: 29368
+Stars: 29423
 
-Forks: 687
+Forks: 712
 
 License: Apache License 2.0
 
@@ -62493,9 +62637,9 @@ Repository: [signalapp/libsignal](https://github.com/signalapp/libsignal)
 
 Author: [signalapp](https://github.com/signalapp)
 
-Stars: 6184
+Stars: 6201
 
-Forks: 824
+Forks: 827
 
 License: GNU Affero General Public License v3.0
 
@@ -62512,7 +62656,7 @@ Author: [signalapp](https://github.com/signalapp)
 
 Stars: 641
 
-Forks: 181
+Forks: 182
 
 License: GNU Affero General Public License v3.0
 
@@ -62544,9 +62688,9 @@ Repository: [smoltcp-rs/smoltcp](https://github.com/smoltcp-rs/smoltcp)
 
 Author: [smoltcp-rs](https://github.com/smoltcp-rs)
 
-Stars: 4705
+Stars: 4710
 
-Forks: 599
+Forks: 607
 
 License: BSD Zero Clause License
 
@@ -62561,9 +62705,9 @@ Repository: [spacedriveapp/spacedrive](https://github.com/spacedriveapp/spacedri
 
 Author: [spacedriveapp](https://github.com/spacedriveapp)
 
-Stars: 39609
+Stars: 39651
 
-Forks: 1387
+Forks: 1390
 
 License: Apache License 2.0
 
@@ -62578,7 +62722,7 @@ Repository: [spacejam/rio](https://github.com/spacejam/rio)
 
 Author: [spacejam](https://github.com/spacejam)
 
-Stars: 1009
+Stars: 1010
 
 Forks: 51
 
@@ -62595,9 +62739,9 @@ Repository: [spacejam/sled](https://github.com/spacejam/sled)
 
 Author: [spacejam](https://github.com/spacejam)
 
-Stars: 9140
+Stars: 9178
 
-Forks: 431
+Forks: 434
 
 License: Apache License 2.0
 
@@ -62612,7 +62756,7 @@ Repository: [spinframework/spin](https://github.com/spinframework/spin)
 
 Author: [spinframework](https://github.com/spinframework)
 
-Stars: 6587
+Stars: 6590
 
 Forks: 322
 
@@ -62629,9 +62773,9 @@ Repository: [starkware-libs/cairo](https://github.com/starkware-libs/cairo)
 
 Author: [starkware-libs](https://github.com/starkware-libs)
 
-Stars: 1924
+Stars: 1927
 
-Forks: 801
+Forks: 804
 
 License: Apache License 2.0
 
@@ -62646,9 +62790,9 @@ Repository: [starship/starship](https://github.com/starship/starship)
 
 Author: [starship](https://github.com/starship)
 
-Stars: 60928
+Stars: 61052
 
-Forks: 2867
+Forks: 2905
 
 License: ISC License
 
@@ -62663,7 +62807,7 @@ Repository: [str4d/age-plugin-yubikey](https://github.com/str4d/age-plugin-yubik
 
 Author: [str4d](https://github.com/str4d)
 
-Stars: 1034
+Stars: 1038
 
 Forks: 62
 
@@ -62697,9 +62841,9 @@ Repository: [svix/svix-webhooks](https://github.com/svix/svix-webhooks)
 
 Author: [svix](https://github.com/svix)
 
-Stars: 3491
+Stars: 3506
 
-Forks: 306
+Forks: 309
 
 License: MIT License
 
@@ -62716,7 +62860,7 @@ Author: [sycamore-rs](https://github.com/sycamore-rs)
 
 Stars: 3373
 
-Forks: 170
+Forks: 169
 
 License: MIT License
 
@@ -62731,9 +62875,9 @@ Repository: [tauri-apps/tauri](https://github.com/tauri-apps/tauri)
 
 Author: [tauri-apps](https://github.com/tauri-apps)
 
-Stars: 113182
+Stars: 113371
 
-Forks: 4234
+Forks: 4253
 
 License: Apache License 2.0
 
@@ -62748,9 +62892,9 @@ Repository: [tauri-apps/wry](https://github.com/tauri-apps/wry)
 
 Author: [tauri-apps](https://github.com/tauri-apps)
 
-Stars: 5072
+Stars: 5080
 
-Forks: 613
+Forks: 617
 
 License: Apache License 2.0
 
@@ -62765,7 +62909,7 @@ Repository: [teloxide/teloxide](https://github.com/teloxide/teloxide)
 
 Author: [teloxide](https://github.com/teloxide)
 
-Stars: 4279
+Stars: 4285
 
 Forks: 320
 
@@ -62782,9 +62926,9 @@ Repository: [tembo/voxl](https://github.com/tembo/voxl)
 
 Author: [tembo](https://github.com/tembo)
 
-Stars: 2011
+Stars: 2118
 
-Forks: 111
+Forks: 113
 
 License: MIT License
 
@@ -62816,9 +62960,9 @@ Repository: [tensorflow/rust](https://github.com/tensorflow/rust)
 
 Author: [tensorflow](https://github.com/tensorflow)
 
-Stars: 5476
+Stars: 5479
 
-Forks: 436
+Forks: 437
 
 License: Apache License 2.0
 
@@ -62833,9 +62977,9 @@ Repository: [tikv/tikv](https://github.com/tikv/tikv)
 
 Author: [tikv](https://github.com/tikv)
 
-Stars: 16972
+Stars: 16975
 
-Forks: 2381
+Forks: 2378
 
 License: Apache License 2.0
 
@@ -62850,9 +62994,9 @@ Repository: [timescale/pgvectorscale](https://github.com/timescale/pgvectorscale
 
 Author: [timescale](https://github.com/timescale)
 
-Stars: 3169
+Stars: 3170
 
-Forks: 157
+Forks: 159
 
 License: PostgreSQL License
 
@@ -62869,7 +63013,7 @@ Author: [tkaitchuck](https://github.com/tkaitchuck)
 
 Stars: 1352
 
-Forks: 141
+Forks: 142
 
 License: Apache License 2.0
 
@@ -62884,9 +63028,9 @@ Repository: [tokio-rs/axum](https://github.com/tokio-rs/axum)
 
 Author: [tokio-rs](https://github.com/tokio-rs)
 
-Stars: 27977
+Stars: 28079
 
-Forks: 1568
+Forks: 1582
 
 License: MIT License
 
@@ -62903,7 +63047,7 @@ Author: [tokio-rs](https://github.com/tokio-rs)
 
 Stars: 7147
 
-Forks: 903
+Forks: 904
 
 License: MIT License
 
@@ -62918,9 +63062,9 @@ Repository: [tokio-rs/tokio](https://github.com/tokio-rs/tokio)
 
 Author: [tokio-rs](https://github.com/tokio-rs)
 
-Stars: 33802
+Stars: 33857
 
-Forks: 3763
+Forks: 3733
 
 License: MIT License
 
@@ -62935,9 +63079,9 @@ Repository: [toshi-search/Toshi](https://github.com/toshi-search/Toshi)
 
 Author: [toshi-search](https://github.com/toshi-search)
 
-Stars: 4260
+Stars: 4261
 
-Forks: 135
+Forks: 134
 
 License: MIT License
 
@@ -62952,9 +63096,9 @@ Repository: [tower-rs/tower](https://github.com/tower-rs/tower)
 
 Author: [tower-rs](https://github.com/tower-rs)
 
-Stars: 4373
+Stars: 4411
 
-Forks: 449
+Forks: 502
 
 License: MIT License
 
@@ -62969,9 +63113,9 @@ Repository: [tree-sitter/tree-sitter](https://github.com/tree-sitter/tree-sitter
 
 Author: [tree-sitter](https://github.com/tree-sitter)
 
-Stars: 27585
+Stars: 27645
 
-Forks: 3057
+Forks: 3063
 
 License: MIT License
 
@@ -62986,9 +63130,9 @@ Repository: [tw93/Pake](https://github.com/tw93/Pake)
 
 Author: [tw93](https://github.com/tw93)
 
-Stars: 64046
+Stars: 64151
 
-Forks: 13065
+Forks: 13101
 
 License: GNU General Public License v3.0
 
@@ -63020,9 +63164,9 @@ Repository: [uutils/coreutils](https://github.com/uutils/coreutils)
 
 Author: [uutils](https://github.com/uutils)
 
-Stars: 24448
+Stars: 24468
 
-Forks: 2215
+Forks: 2229
 
 License: MIT License
 
@@ -63039,7 +63183,7 @@ Author: [valence-rs](https://github.com/valence-rs)
 
 Stars: 3291
 
-Forks: 172
+Forks: 171
 
 License: MIT License
 
@@ -63054,9 +63198,9 @@ Repository: [vectordotdev/vector](https://github.com/vectordotdev/vector)
 
 Author: [vectordotdev](https://github.com/vectordotdev)
 
-Stars: 22969
+Stars: 23031
 
-Forks: 2414
+Forks: 2427
 
 License: Mozilla Public License 2.0
 
@@ -63071,9 +63215,9 @@ Repository: [veloren/veloren](https://github.com/veloren/veloren)
 
 Author: [veloren](https://github.com/veloren)
 
-Stars: 7717
+Stars: 7728
 
-Forks: 583
+Forks: 588
 
 License: GNU General Public License v3.0
 
@@ -63088,9 +63232,9 @@ Repository: [vercel/turborepo](https://github.com/vercel/turborepo)
 
 Author: [vercel](https://github.com/vercel)
 
-Stars: 31391
+Stars: 31408
 
-Forks: 2505
+Forks: 2508
 
 License: MIT License
 
@@ -63122,7 +63266,7 @@ Repository: [vulkano-rs/vulkano](https://github.com/vulkano-rs/vulkano)
 
 Author: [vulkano-rs](https://github.com/vulkano-rs)
 
-Stars: 5197
+Stars: 5200
 
 Forks: 477
 
@@ -63139,9 +63283,9 @@ Repository: [vx-lang/Vx](https://github.com/vx-lang/Vx)
 
 Author: [vx-lang](https://github.com/vx-lang)
 
-Stars: 267
+Stars: 295
 
-Forks: 38
+Forks: 43
 
 License: Other
 
@@ -63156,9 +63300,9 @@ Repository: [wasm-bindgen/wasm-pack](https://github.com/wasm-bindgen/wasm-pack)
 
 Author: [wasm-bindgen](https://github.com/wasm-bindgen)
 
-Stars: 7311
+Stars: 7314
 
-Forks: 493
+Forks: 502
 
 License: Apache License 2.0
 
@@ -63207,7 +63351,7 @@ Repository: [xacrimon/dashmap](https://github.com/xacrimon/dashmap)
 
 Author: [xacrimon](https://github.com/xacrimon)
 
-Stars: 4151
+Stars: 4181
 
 Forks: 195
 
@@ -63224,9 +63368,9 @@ Repository: [xberg-io/xberg](https://github.com/xberg-io/xberg)
 
 Author: [xberg-io](https://github.com/xberg-io)
 
-Stars: 9620
+Stars: 9639
 
-Forks: 617
+Forks: 622
 
 License: MIT License
 
@@ -63241,7 +63385,7 @@ Repository: [xu-cheng/katex-rs](https://github.com/xu-cheng/katex-rs)
 
 Author: [xu-cheng](https://github.com/xu-cheng)
 
-Stars: 126
+Stars: 127
 
 Forks: 15
 
@@ -63258,7 +63402,7 @@ Repository: [yeslogic/allsorts](https://github.com/yeslogic/allsorts)
 
 Author: [yeslogic](https://github.com/yeslogic)
 
-Stars: 801
+Stars: 802
 
 Forks: 29
 
@@ -63275,7 +63419,7 @@ Repository: [yewstack/yew](https://github.com/yewstack/yew)
 
 Author: [yewstack](https://github.com/yewstack)
 
-Stars: 32872
+Stars: 32874
 
 Forks: 1451
 
@@ -63309,9 +63453,9 @@ Repository: [zed-industries/zed](https://github.com/zed-industries/zed)
 
 Author: [zed-industries](https://github.com/zed-industries)
 
-Stars: 95757
+Stars: 96117
 
-Forks: 11857
+Forks: 11946
 
 License: Other
 
@@ -63326,9 +63470,9 @@ Repository: [zellij-org/zellij](https://github.com/zellij-org/zellij)
 
 Author: [zellij-org](https://github.com/zellij-org)
 
-Stars: 36251
+Stars: 36389
 
-Forks: 1565
+Forks: 1588
 
 License: MIT License
 
@@ -63343,9 +63487,9 @@ Repository: [zensical/zensical](https://github.com/zensical/zensical)
 
 Author: [zensical](https://github.com/zensical)
 
-Stars: 6270
+Stars: 6307
 
-Forks: 146
+Forks: 147
 
 License: MIT License
 
@@ -63404,7 +63548,7 @@ Repository: [hperrin/svelte-material-ui](https://github.com/hperrin/svelte-mater
 
 Author: [hperrin](https://github.com/hperrin)
 
-Stars: 3444
+Stars: 3445
 
 Forks: 277
 
@@ -63421,9 +63565,9 @@ Repository: [just-the-docs/just-the-docs](https://github.com/just-the-docs/just-
 
 Author: [just-the-docs](https://github.com/just-the-docs)
 
-Stars: 9247
+Stars: 9246
 
-Forks: 3780
+Forks: 3777
 
 License: MIT License
 
@@ -63438,9 +63582,9 @@ Repository: [material-components/material-web](https://github.com/material-compo
 
 Author: [material-components](https://github.com/material-components)
 
-Stars: 11477
+Stars: 11496
 
-Forks: 1175
+Forks: 1174
 
 License: Apache License 2.0
 
@@ -63463,9 +63607,9 @@ Repository: [microsoft/Microsoft-3D-Movie-Maker](https://github.com/microsoft/Mi
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 3834
+Stars: 3835
 
-Forks: 286
+Forks: 287
 
 License: MIT License
 
@@ -63517,9 +63661,9 @@ Repository: [lichess-org/lila](https://github.com/lichess-org/lila)
 
 Author: [lichess-org](https://github.com/lichess-org)
 
-Stars: 19024
+Stars: 19055
 
-Forks: 2818
+Forks: 2823
 
 License: GNU Affero General Public License v3.0
 
@@ -63585,9 +63729,9 @@ Repository: [twitter/finagle](https://github.com/twitter/finagle)
 
 Author: [twitter](https://github.com/twitter)
 
-Stars: 8875
+Stars: 8873
 
-Forks: 1425
+Forks: 1424
 
 License: Apache License 2.0
 
@@ -63666,9 +63810,9 @@ Repository: [Kingsman44/Pixelify](https://github.com/Kingsman44/Pixelify)
 
 Author: [Kingsman44](https://github.com/Kingsman44)
 
-Stars: 1919
+Stars: 1918
 
-Forks: 116
+Forks: 118
 
 License: Apache License 2.0
 
@@ -63683,7 +63827,7 @@ Repository: [Lxtharia/minegrub-theme](https://github.com/Lxtharia/minegrub-theme
 
 Author: [Lxtharia](https://github.com/Lxtharia)
 
-Stars: 4658
+Stars: 4661
 
 Forks: 70
 
@@ -63700,9 +63844,9 @@ Repository: [MFDGaming/ubuntu-in-termux](https://github.com/MFDGaming/ubuntu-in-
 
 Author: [MFDGaming](https://github.com/MFDGaming)
 
-Stars: 1963
+Stars: 1964
 
-Forks: 427
+Forks: 426
 
 License: Other
 
@@ -63717,7 +63861,7 @@ Repository: [MegaManSec/SSH-Snake](https://github.com/MegaManSec/SSH-Snake)
 
 Author: [MegaManSec](https://github.com/MegaManSec)
 
-Stars: 2346
+Stars: 2348
 
 Forks: 225
 
@@ -63734,7 +63878,7 @@ Repository: [Nyr/wireguard-install](https://github.com/Nyr/wireguard-install)
 
 Author: [Nyr](https://github.com/Nyr)
 
-Stars: 4930
+Stars: 4929
 
 Forks: 995
 
@@ -63768,9 +63912,9 @@ Repository: [a2aproject/A2A](https://github.com/a2aproject/A2A)
 
 Author: [a2aproject](https://github.com/a2aproject)
 
-Stars: 26694
+Stars: 26766
 
-Forks: 2720
+Forks: 2726
 
 License: Apache License 2.0
 
@@ -63785,9 +63929,9 @@ Repository: [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh
 
 Author: [acmesh-official](https://github.com/acmesh-official)
 
-Stars: 47992
+Stars: 48008
 
-Forks: 5715
+Forks: 5719
 
 License: GNU General Public License v3.0
 
@@ -63802,9 +63946,9 @@ Repository: [angristan/wireguard-install](https://github.com/angristan/wireguard
 
 Author: [angristan](https://github.com/angristan)
 
-Stars: 11441
+Stars: 11460
 
-Forks: 1670
+Forks: 1673
 
 License: MIT License
 
@@ -63819,9 +63963,9 @@ Repository: [ax/apk.sh](https://github.com/ax/apk.sh)
 
 Author: [ax](https://github.com/ax)
 
-Stars: 3871
+Stars: 3872
 
-Forks: 232
+Forks: 231
 
 License: GNU General Public License v3.0
 
@@ -63836,7 +63980,7 @@ Repository: [binpash/try](https://github.com/binpash/try)
 
 Author: [binpash](https://github.com/binpash)
 
-Stars: 5511
+Stars: 5513
 
 Forks: 82
 
@@ -63853,9 +63997,9 @@ Repository: [complexorganizations/wireguard-manager](https://github.com/complexo
 
 Author: [complexorganizations](https://github.com/complexorganizations)
 
-Stars: 1862
+Stars: 1861
 
-Forks: 221
+Forks: 220
 
 License: Other
 
@@ -63870,9 +64014,9 @@ Repository: [dockur/macos](https://github.com/dockur/macos)
 
 Author: [dockur](https://github.com/dockur)
 
-Stars: 21761
+Stars: 21781
 
-Forks: 1148
+Forks: 1149
 
 License: MIT License
 
@@ -63887,9 +64031,9 @@ Repository: [dockur/windows](https://github.com/dockur/windows)
 
 Author: [dockur](https://github.com/dockur)
 
-Stars: 54291
+Stars: 54432
 
-Forks: 5204
+Forks: 5237
 
 License: MIT License
 
@@ -63904,7 +64048,7 @@ Repository: [dylanaraps/neofetch](https://github.com/dylanaraps/neofetch)
 
 Author: [dylanaraps](https://github.com/dylanaraps)
 
-Stars: 23622
+Stars: 23617
 
 Forks: 1774
 
@@ -63955,9 +64099,9 @@ Repository: [hestiacp/hestiacp](https://github.com/hestiacp/hestiacp)
 
 Author: [hestiacp](https://github.com/hestiacp)
 
-Stars: 4603
+Stars: 4608
 
-Forks: 966
+Forks: 968
 
 License: GNU General Public License v3.0
 
@@ -63989,9 +64133,9 @@ Repository: [itzg/docker-minecraft-server](https://github.com/itzg/docker-minecr
 
 Author: [itzg](https://github.com/itzg)
 
-Stars: 14581
+Stars: 14592
 
-Forks: 1924
+Forks: 1927
 
 License: Apache License 2.0
 
@@ -64057,9 +64201,9 @@ Repository: [masonr/yet-another-bench-script](https://github.com/masonr/yet-anot
 
 Author: [masonr](https://github.com/masonr)
 
-Stars: 6846
+Stars: 6857
 
-Forks: 574
+Forks: 575
 
 License: Do What The F*ck You Want To Public License
 
@@ -64091,9 +64235,9 @@ Repository: [obra/superpowers](https://github.com/obra/superpowers)
 
 Author: [obra](https://github.com/obra)
 
-Stars: 326815
+Stars: 331350
 
-Forks: 28995
+Forks: 29549
 
 License: MIT License
 
@@ -64108,7 +64252,7 @@ Repository: [osm0sis/PlayIntegrityFork](https://github.com/osm0sis/PlayIntegrity
 
 Author: [osm0sis](https://github.com/osm0sis)
 
-Stars: 4725
+Stars: 4743
 
 Forks: 203
 
@@ -64125,9 +64269,9 @@ Repository: [p8952/bocker](https://github.com/p8952/bocker)
 
 Author: [p8952](https://github.com/p8952)
 
-Stars: 12721
+Stars: 12723
 
-Forks: 748
+Forks: 747
 
 License: GNU General Public License v3.0
 
@@ -64142,9 +64286,9 @@ Repository: [papers-we-love/papers-we-love](https://github.com/papers-we-love/pa
 
 Author: [papers-we-love](https://github.com/papers-we-love)
 
-Stars: 111862
+Stars: 112021
 
-Forks: 6478
+Forks: 6476
 
 License: Other
 
@@ -64159,7 +64303,7 @@ Repository: [pjd/pjdfstest](https://github.com/pjd/pjdfstest)
 
 Author: [pjd](https://github.com/pjd)
 
-Stars: 384
+Stars: 385
 
 Forks: 96
 
@@ -64176,9 +64320,9 @@ Repository: [remote-android/redroid-doc](https://github.com/remote-android/redro
 
 Author: [remote-android](https://github.com/remote-android)
 
-Stars: 7213
+Stars: 7240
 
-Forks: 511
+Forks: 512
 
 License: Other
 
@@ -64210,7 +64354,7 @@ Repository: [solcreek/frost](https://github.com/solcreek/frost)
 
 Author: [solcreek](https://github.com/solcreek)
 
-Stars: 3
+Stars: 4
 
 Forks: 1
 
@@ -64227,7 +64371,7 @@ Repository: [stefanzweifel/git-auto-commit-action](https://github.com/stefanzwei
 
 Author: [stefanzweifel](https://github.com/stefanzweifel)
 
-Stars: 2585
+Stars: 2586
 
 Forks: 282
 
@@ -64244,7 +64388,7 @@ Repository: [tj/n](https://github.com/tj/n)
 
 Author: [tj](https://github.com/tj)
 
-Stars: 19518
+Stars: 19519
 
 Forks: 758
 
@@ -64278,9 +64422,9 @@ Repository: [webinstall/webi-installers](https://github.com/webinstall/webi-inst
 
 Author: [webinstall](https://github.com/webinstall)
 
-Stars: 3030
+Stars: 3035
 
-Forks: 332
+Forks: 331
 
 License: Mozilla Public License 2.0
 
@@ -64295,7 +64439,7 @@ Repository: [yuru7/PlemolJP](https://github.com/yuru7/PlemolJP)
 
 Author: [yuru7](https://github.com/yuru7)
 
-Stars: 1413
+Stars: 1415
 
 Forks: 23
 
@@ -64312,7 +64456,7 @@ Repository: [zonkyio/embedded-postgres-binaries](https://github.com/zonkyio/embe
 
 Author: [zonkyio](https://github.com/zonkyio)
 
-Stars: 219
+Stars: 220
 
 Forks: 53
 
@@ -64338,7 +64482,7 @@ Repository: [google/fully-homomorphic-encryption](https://github.com/google/full
 
 Author: [google](https://github.com/google)
 
-Stars: 3785
+Stars: 3787
 
 Forks: 280
 
@@ -64355,9 +64499,9 @@ Repository: [googleapis/googleapis](https://github.com/googleapis/googleapis)
 
 Author: [googleapis](https://github.com/googleapis)
 
-Stars: 8846
+Stars: 8854
 
-Forks: 2643
+Forks: 2642
 
 License: Apache License 2.0
 
@@ -64401,9 +64545,9 @@ Repository: [gurucomputing/headscale-ui](https://github.com/gurucomputing/headsc
 
 Author: [gurucomputing](https://github.com/gurucomputing)
 
-Stars: 2747
+Stars: 2748
 
-Forks: 204
+Forks: 205
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -64418,7 +64562,7 @@ Repository: [huggingface/Mongoku](https://github.com/huggingface/Mongoku)
 
 Author: [huggingface](https://github.com/huggingface)
 
-Stars: 1428
+Stars: 1427
 
 Forks: 113
 
@@ -64452,9 +64596,9 @@ Repository: [leaningtech/webvm](https://github.com/leaningtech/webvm)
 
 Author: [leaningtech](https://github.com/leaningtech)
 
-Stars: 17493
+Stars: 17507
 
-Forks: 3370
+Forks: 3382
 
 License: Apache License 2.0
 
@@ -64484,9 +64628,9 @@ Repository: [altstoreio/AltStore](https://github.com/altstoreio/AltStore)
 
 Author: [altstoreio](https://github.com/altstoreio)
 
-Stars: 15075
+Stars: 15131
 
-Forks: 1793
+Forks: 1830
 
 License: GNU Affero General Public License v3.0
 
@@ -64501,7 +64645,7 @@ Repository: [avatsaev/touchbar_nyancat](https://github.com/avatsaev/touchbar_nya
 
 Author: [avatsaev](https://github.com/avatsaev)
 
-Stars: 2978
+Stars: 2977
 
 Forks: 153
 
@@ -64535,7 +64679,7 @@ Repository: [evanw/thumbhash](https://github.com/evanw/thumbhash)
 
 Author: [evanw](https://github.com/evanw)
 
-Stars: 4242
+Stars: 4243
 
 Forks: 92
 
@@ -64552,7 +64696,7 @@ Repository: [jamesrochabrun/SwiftOpenAI](https://github.com/jamesrochabrun/Swift
 
 Author: [jamesrochabrun](https://github.com/jamesrochabrun)
 
-Stars: 665
+Stars: 664
 
 Forks: 129
 
@@ -64569,7 +64713,7 @@ Repository: [kevinhermawan/Ollamac](https://github.com/kevinhermawan/Ollamac)
 
 Author: [kevinhermawan](https://github.com/kevinhermawan)
 
-Stars: 1904
+Stars: 1902
 
 Forks: 99
 
@@ -64603,9 +64747,9 @@ Repository: [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive)
 
 Author: [maxgoedjen](https://github.com/maxgoedjen)
 
-Stars: 9547
+Stars: 9579
 
-Forks: 245
+Forks: 251
 
 License: MIT License
 
@@ -64629,7 +64773,7 @@ Repository: [lowRISC/ibex](https://github.com/lowRISC/ibex)
 
 Author: [lowRISC](https://github.com/lowRISC)
 
-Stars: 2192
+Stars: 2201
 
 Forks: 849
 
@@ -64646,9 +64790,9 @@ Repository: [lowRISC/opentitan](https://github.com/lowRISC/opentitan)
 
 Author: [lowRISC](https://github.com/lowRISC)
 
-Stars: 3781
+Stars: 3802
 
-Forks: 1175
+Forks: 1177
 
 License: Apache License 2.0
 
@@ -64696,9 +64840,9 @@ Repository: [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists)
 
 Author: [hagezi](https://github.com/hagezi)
 
-Stars: 29178
+Stars: 29345
 
-Forks: 885
+Forks: 891
 
 License: GNU General Public License v3.0
 
@@ -64828,10 +64972,10 @@ DNS-Blocklists: For a better internet - keep the internet clean!
 * [giusepperaso/structura.js](#giusepperasostructurajs)
 * [golbin/imvectordb](#golbinimvectordb)
 * [google-gemini/gemini-cli](#google-geminigemini-cli)
+* [google-labs-code/stax](#google-labs-codestax)
 * [google/brotli](#googlebrotli)
 * [google/re2-wasm](#googlere2-wasm)
 * [google/webauthndemo](#googlewebauthndemo)
-* [grafana/grafana](#grafanagrafana)
 * [gvergnaud/ts-pattern](#gvergnaudts-pattern)
 * [h3js/h3](#h3jsh3)
 * [hahnlee/hwp.js](#hahnleehwpjs)
@@ -64967,6 +65111,7 @@ DNS-Blocklists: For a better internet - keep the internet clean!
 * [unjs/unbuild](#unjsunbuild)
 * [unredacted/freesocks-control-plane](#unredactedfreesocks-control-plane)
 * [upscayl/upscayl](#upscaylupscayl)
+* [usememos/memos](#usememosmemos)
 * [vercel-labs/portless](#vercel-labsportless)
 * [vercel/satori](#vercelsatori)
 * [vercel/vercel](#vercelvercel)
@@ -65098,7 +65243,7 @@ Repository: [Azure/Azurite](https://github.com/Azure/Azurite)
 
 Author: [Azure](https://github.com/Azure)
 
-Stars: 2309
+Stars: 2314
 
 Forks: 408
 
@@ -65115,9 +65260,9 @@ Repository: [BASI-LABS/parseltongue](https://github.com/BASI-LABS/parseltongue)
 
 Author: [BASI-LABS](https://github.com/BASI-LABS)
 
-Stars: 603
+Stars: 604
 
-Forks: 60
+Forks: 59
 
 License: MIT License
 
@@ -65149,9 +65294,9 @@ Repository: [Brooooooklyn/canvas](https://github.com/Brooooooklyn/canvas)
 
 Author: [Brooooooklyn](https://github.com/Brooooooklyn)
 
-Stars: 2367
+Stars: 2371
 
-Forks: 103
+Forks: 105
 
 License: Other
 
@@ -65166,9 +65311,9 @@ Repository: [Budibase/budibase](https://github.com/Budibase/budibase)
 
 Author: [Budibase](https://github.com/Budibase)
 
-Stars: 28451
+Stars: 28464
 
-Forks: 2241
+Forks: 2239
 
 License: Other
 
@@ -65183,7 +65328,7 @@ Repository: [FiloSottile/typage](https://github.com/FiloSottile/typage)
 
 Author: [FiloSottile](https://github.com/FiloSottile)
 
-Stars: 507
+Stars: 508
 
 Forks: 30
 
@@ -65217,9 +65362,9 @@ Repository: [Infisical/infisical](https://github.com/Infisical/infisical)
 
 Author: [Infisical](https://github.com/Infisical)
 
-Stars: 30781
+Stars: 30932
 
-Forks: 2453
+Forks: 2468
 
 License: Other
 
@@ -65251,9 +65396,9 @@ Repository: [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane)
 
 Author: [ItzCrazyKns](https://github.com/ItzCrazyKns)
 
-Stars: 38319
+Stars: 38378
 
-Forks: 4319
+Forks: 4323
 
 License: MIT License
 
@@ -65285,9 +65430,9 @@ Repository: [James-Yu/LaTeX-Workshop](https://github.com/James-Yu/LaTeX-Workshop
 
 Author: [James-Yu](https://github.com/James-Yu)
 
-Stars: 12424
+Stars: 12432
 
-Forks: 601
+Forks: 604
 
 License: MIT License
 
@@ -65302,7 +65447,7 @@ Repository: [KaTeX/KaTeX](https://github.com/KaTeX/KaTeX)
 
 Author: [KaTeX](https://github.com/KaTeX)
 
-Stars: 20543
+Stars: 20560
 
 Forks: 1353
 
@@ -65319,9 +65464,9 @@ Repository: [Kaliiiiiiiiii-Vinyzu/patchright-nodejs](https://github.com/Kaliiiii
 
 Author: [Kaliiiiiiiiii-Vinyzu](https://github.com/Kaliiiiiiiiii-Vinyzu)
 
-Stars: 816
+Stars: 818
 
-Forks: 48
+Forks: 47
 
 License: Apache License 2.0
 
@@ -65336,9 +65481,9 @@ Repository: [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)
 
 Author: [LibreChat-AI](https://github.com/LibreChat-AI)
 
-Stars: 47537
+Stars: 47723
 
-Forks: 9807
+Forks: 9853
 
 License: MIT License
 
@@ -65353,9 +65498,9 @@ Repository: [LuanRT/YouTube.js](https://github.com/LuanRT/YouTube.js)
 
 Author: [LuanRT](https://github.com/LuanRT)
 
-Stars: 5441
+Stars: 5450
 
-Forks: 458
+Forks: 459
 
 License: MIT License
 
@@ -65370,9 +65515,9 @@ Repository: [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoR
 
 Author: [Marker-Inc-Korea](https://github.com/Marker-Inc-Korea)
 
-Stars: 6185
+Stars: 6262
 
-Forks: 540
+Forks: 550
 
 License: Apache License 2.0
 
@@ -65387,9 +65532,9 @@ Repository: [Milkdown/milkdown](https://github.com/Milkdown/milkdown)
 
 Author: [Milkdown](https://github.com/Milkdown)
 
-Stars: 12090
+Stars: 12104
 
-Forks: 570
+Forks: 573
 
 License: MIT License
 
@@ -65406,7 +65551,7 @@ Author: [Omniplex-ai](https://github.com/Omniplex-ai)
 
 Stars: 1066
 
-Forks: 354
+Forks: 355
 
 License: GNU Affero General Public License v3.0
 
@@ -65421,9 +65566,9 @@ Repository: [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)
 
 Author: [OpenHands](https://github.com/OpenHands)
 
-Stars: 94360
+Stars: 94679
 
-Forks: 12650
+Forks: 12716
 
 License: MIT License
 
@@ -65472,9 +65617,9 @@ Repository: [PlasmoHQ/plasmo](https://github.com/PlasmoHQ/plasmo)
 
 Author: [PlasmoHQ](https://github.com/PlasmoHQ)
 
-Stars: 13184
+Stars: 13315
 
-Forks: 469
+Forks: 473
 
 License: MIT License
 
@@ -65489,9 +65634,9 @@ Repository: [QwikDev/qwik](https://github.com/QwikDev/qwik)
 
 Author: [QwikDev](https://github.com/QwikDev)
 
-Stars: 22073
+Stars: 22072
 
-Forks: 1429
+Forks: 1433
 
 License: MIT License
 
@@ -65506,7 +65651,7 @@ Repository: [RabbyHub/Rabby](https://github.com/RabbyHub/Rabby)
 
 Author: [RabbyHub](https://github.com/RabbyHub)
 
-Stars: 1943
+Stars: 1944
 
 Forks: 623
 
@@ -65523,7 +65668,7 @@ Repository: [Redocly/redoc](https://github.com/Redocly/redoc)
 
 Author: [Redocly](https://github.com/Redocly)
 
-Stars: 26030
+Stars: 26039
 
 Forks: 2411
 
@@ -65540,9 +65685,9 @@ Repository: [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code)
 
 Author: [RooCodeInc](https://github.com/RooCodeInc)
 
-Stars: 24238
+Stars: 24234
 
-Forks: 3448
+Forks: 3447
 
 License: Apache License 2.0
 
@@ -65557,9 +65702,9 @@ Repository: [SawyerHood/draw-a-ui](https://github.com/SawyerHood/draw-a-ui)
 
 Author: [SawyerHood](https://github.com/SawyerHood)
 
-Stars: 13560
+Stars: 13561
 
-Forks: 1609
+Forks: 1607
 
 License: MIT License
 
@@ -65576,7 +65721,7 @@ Author: [Sh4yy](https://github.com/Sh4yy)
 
 Stars: 1600
 
-Forks: 358
+Forks: 357
 
 License: MIT License
 
@@ -65642,9 +65787,9 @@ Repository: [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stir
 
 Author: [Stirling-Tools](https://github.com/Stirling-Tools)
 
-Stars: 97485
+Stars: 97843
 
-Forks: 9364
+Forks: 9322
 
 License: Other
 
@@ -65678,7 +65823,7 @@ Author: [TrafficGuard](https://github.com/TrafficGuard)
 
 Stars: 1197
 
-Forks: 91
+Forks: 90
 
 License: MIT License
 
@@ -65693,7 +65838,7 @@ Repository: [YousefED/SyncedStore](https://github.com/YousefED/SyncedStore)
 
 Author: [YousefED](https://github.com/YousefED)
 
-Stars: 1864
+Stars: 1863
 
 Forks: 58
 
@@ -65710,9 +65855,9 @@ Repository: [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr)
 
 Author: [Zettlr](https://github.com/Zettlr)
 
-Stars: 13965
+Stars: 13977
 
-Forks: 876
+Forks: 880
 
 License: GNU General Public License v3.0
 
@@ -65727,9 +65872,9 @@ Repository: [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai
 
 Author: [a-ghorbani](https://github.com/a-ghorbani)
 
-Stars: 9806
+Stars: 9954
 
-Forks: 1187
+Forks: 1222
 
 License: MIT License
 
@@ -65744,9 +65889,9 @@ Repository: [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui)
 
 Author: [a2ui-project](https://github.com/a2ui-project)
 
-Stars: 18689
+Stars: 19137
 
-Forks: 1501
+Forks: 1522
 
 License: Apache License 2.0
 
@@ -65761,7 +65906,7 @@ Repository: [abrahamjuliot/creepjs](https://github.com/abrahamjuliot/creepjs)
 
 Author: [abrahamjuliot](https://github.com/abrahamjuliot)
 
-Stars: 2559
+Stars: 2564
 
 Forks: 288
 
@@ -65795,9 +65940,9 @@ Repository: [agalwood/Motrix](https://github.com/agalwood/Motrix)
 
 Author: [agalwood](https://github.com/agalwood)
 
-Stars: 58819
+Stars: 59045
 
-Forks: 5184
+Forks: 5193
 
 License: Other
 
@@ -65829,7 +65974,7 @@ Repository: [aidenybai/million](https://github.com/aidenybai/million)
 
 Author: [aidenybai](https://github.com/aidenybai)
 
-Stars: 17661
+Stars: 17658
 
 Forks: 590
 
@@ -65897,7 +66042,7 @@ Repository: [anaclumos/bing-chat-for-all-browsers](https://github.com/anaclumos/
 
 Author: [anaclumos](https://github.com/anaclumos)
 
-Stars: 1421
+Stars: 1420
 
 Forks: 102
 
@@ -65914,9 +66059,9 @@ Repository: [andrewnguonly/Lumos](https://github.com/andrewnguonly/Lumos)
 
 Author: [andrewnguonly](https://github.com/andrewnguonly)
 
-Stars: 1509
+Stars: 1508
 
-Forks: 110
+Forks: 109
 
 License: MIT License
 
@@ -65931,9 +66076,9 @@ Repository: [angular/angular](https://github.com/angular/angular)
 
 Author: [angular](https://github.com/angular)
 
-Stars: 101597
+Stars: 101650
 
-Forks: 28112
+Forks: 28061
 
 License: MIT License
 
@@ -65948,9 +66093,9 @@ Repository: [apify/crawlee](https://github.com/apify/crawlee)
 
 Author: [apify](https://github.com/apify)
 
-Stars: 26589
+Stars: 26627
 
-Forks: 1783
+Forks: 1795
 
 License: Apache License 2.0
 
@@ -65965,9 +66110,9 @@ Repository: [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith)
 
 Author: [appsmithorg](https://github.com/appsmithorg)
 
-Stars: 41309
+Stars: 41333
 
-Forks: 4858
+Forks: 4867
 
 License: Apache License 2.0
 
@@ -65982,9 +66127,9 @@ Repository: [appwrite/appwrite](https://github.com/appwrite/appwrite)
 
 Author: [appwrite](https://github.com/appwrite)
 
-Stars: 58646
+Stars: 58709
 
-Forks: 5919
+Forks: 5918
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -65999,9 +66144,9 @@ Repository: [arktypeio/arktype](https://github.com/arktypeio/arktype)
 
 Author: [arktypeio](https://github.com/arktypeio)
 
-Stars: 7888
+Stars: 7887
 
-Forks: 182
+Forks: 184
 
 License: MIT License
 
@@ -66016,7 +66161,7 @@ Repository: [aspen-cloud/triplit](https://github.com/aspen-cloud/triplit)
 
 Author: [aspen-cloud](https://github.com/aspen-cloud)
 
-Stars: 3123
+Stars: 3127
 
 Forks: 105
 
@@ -66033,9 +66178,9 @@ Repository: [aws/jsii](https://github.com/aws/jsii)
 
 Author: [aws](https://github.com/aws)
 
-Stars: 2868
+Stars: 2870
 
-Forks: 278
+Forks: 279
 
 License: Apache License 2.0
 
@@ -66050,7 +66195,7 @@ Repository: [axe312ger/sqip](https://github.com/axe312ger/sqip)
 
 Author: [axe312ger](https://github.com/axe312ger)
 
-Stars: 3425
+Stars: 3426
 
 Forks: 86
 
@@ -66067,9 +66212,9 @@ Repository: [berty/berty](https://github.com/berty/berty)
 
 Author: [berty](https://github.com/berty)
 
-Stars: 9369
+Stars: 9374
 
-Forks: 515
+Forks: 517
 
 License: Other
 
@@ -66101,9 +66246,9 @@ Repository: [blitz-js/blitz](https://github.com/blitz-js/blitz)
 
 Author: [blitz-js](https://github.com/blitz-js)
 
-Stars: 14113
+Stars: 14117
 
-Forks: 799
+Forks: 800
 
 License: MIT License
 
@@ -66118,9 +66263,9 @@ Repository: [bufbuild/protobuf-es](https://github.com/bufbuild/protobuf-es)
 
 Author: [bufbuild](https://github.com/bufbuild)
 
-Stars: 1689
+Stars: 1691
 
-Forks: 220
+Forks: 225
 
 License: Apache License 2.0
 
@@ -66135,9 +66280,9 @@ Repository: [bytebase/bytebase](https://github.com/bytebase/bytebase)
 
 Author: [bytebase](https://github.com/bytebase)
 
-Stars: 14744
+Stars: 14762
 
-Forks: 1017
+Forks: 1020
 
 License: Other
 
@@ -66152,7 +66297,7 @@ Repository: [centrifugal/centrifuge-js](https://github.com/centrifugal/centrifug
 
 Author: [centrifugal](https://github.com/centrifugal)
 
-Stars: 514
+Stars: 515
 
 Forks: 119
 
@@ -66186,9 +66331,9 @@ Repository: [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui)
 
 Author: [chakra-ui](https://github.com/chakra-ui)
 
-Stars: 40751
+Stars: 40761
 
-Forks: 3650
+Forks: 3656
 
 License: MIT License
 
@@ -66237,9 +66382,9 @@ Repository: [cline/cline](https://github.com/cline/cline)
 
 Author: [cline](https://github.com/cline)
 
-Stars: 71906
+Stars: 72027
 
-Forks: 7968
+Forks: 7998
 
 License: Apache License 2.0
 
@@ -66254,9 +66399,9 @@ Repository: [cloudflare/capnweb](https://github.com/cloudflare/capnweb)
 
 Author: [cloudflare](https://github.com/cloudflare)
 
-Stars: 4049
+Stars: 4048
 
-Forks: 156
+Forks: 157
 
 License: MIT License
 
@@ -66288,9 +66433,9 @@ Repository: [code-yeongyu/lazycodex](https://github.com/code-yeongyu/lazycodex)
 
 Author: [code-yeongyu](https://github.com/code-yeongyu)
 
-Stars: 3948
+Stars: 3969
 
-Forks: 253
+Forks: 255
 
 License: MIT License
 
@@ -66305,9 +66450,9 @@ Repository: [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my
 
 Author: [code-yeongyu](https://github.com/code-yeongyu)
 
-Stars: 71125
+Stars: 71241
 
-Forks: 5840
+Forks: 5925
 
 License: Other
 
@@ -66356,9 +66501,9 @@ Repository: [coder/code-server](https://github.com/coder/code-server)
 
 Author: [coder](https://github.com/coder)
 
-Stars: 79953
+Stars: 80000
 
-Forks: 6935
+Forks: 6938
 
 License: MIT License
 
@@ -66373,9 +66518,9 @@ Repository: [colinhacks/zod](https://github.com/colinhacks/zod)
 
 Author: [colinhacks](https://github.com/colinhacks)
 
-Stars: 44423
+Stars: 44543
 
-Forks: 2378
+Forks: 2400
 
 License: MIT License
 
@@ -66390,7 +66535,7 @@ Repository: [common-voice/common-voice](https://github.com/common-voice/common-v
 
 Author: [common-voice](https://github.com/common-voice)
 
-Stars: 3506
+Stars: 3507
 
 Forks: 870
 
@@ -66407,9 +66552,9 @@ Repository: [continuedev/continue](https://github.com/continuedev/continue)
 
 Author: [continuedev](https://github.com/continuedev)
 
-Stars: 36569
+Stars: 36595
 
-Forks: 5593
+Forks: 5604
 
 License: Apache License 2.0
 
@@ -66424,9 +66569,9 @@ Repository: [conwnet/github1s](https://github.com/conwnet/github1s)
 
 Author: [conwnet](https://github.com/conwnet)
 
-Stars: 23316
+Stars: 23312
 
-Forks: 905
+Forks: 907
 
 License: MIT License
 
@@ -66441,9 +66586,9 @@ Repository: [corbt/agent.exe](https://github.com/corbt/agent.exe)
 
 Author: [corbt](https://github.com/corbt)
 
-Stars: 3464
+Stars: 3460
 
-Forks: 320
+Forks: 319
 
 License: MIT License
 
@@ -66475,9 +66620,9 @@ Repository: [danielroe/magic-regexp](https://github.com/danielroe/magic-regexp)
 
 Author: [danielroe](https://github.com/danielroe)
 
-Stars: 4332
+Stars: 4335
 
-Forks: 74
+Forks: 73
 
 License: MIT License
 
@@ -66509,9 +66654,9 @@ Repository: [devswha/ovis](https://github.com/devswha/ovis)
 
 Author: [devswha](https://github.com/devswha)
 
-Stars: 2222
+Stars: 2277
 
-Forks: 315
+Forks: 327
 
 License: MIT License
 
@@ -66543,7 +66688,7 @@ Repository: [djyde/cusdis](https://github.com/djyde/cusdis)
 
 Author: [djyde](https://github.com/djyde)
 
-Stars: 2773
+Stars: 2772
 
 Forks: 294
 
@@ -66560,9 +66705,9 @@ Repository: [docmost/docmost](https://github.com/docmost/docmost)
 
 Author: [docmost](https://github.com/docmost)
 
-Stars: 22429
+Stars: 22471
 
-Forks: 1704
+Forks: 1710
 
 License: GNU Affero General Public License v3.0
 
@@ -66611,7 +66756,7 @@ Repository: [dzhng/deep-research](https://github.com/dzhng/deep-research)
 
 Author: [dzhng](https://github.com/dzhng)
 
-Stars: 19932
+Stars: 19954
 
 Forks: 2008
 
@@ -66628,9 +66773,9 @@ Repository: [e2b-dev/fragments](https://github.com/e2b-dev/fragments)
 
 Author: [e2b-dev](https://github.com/e2b-dev)
 
-Stars: 6415
+Stars: 6418
 
-Forks: 862
+Forks: 863
 
 License: Apache License 2.0
 
@@ -66645,9 +66790,9 @@ Repository: [eclipse-theia/theia](https://github.com/eclipse-theia/theia)
 
 Author: [eclipse-theia](https://github.com/eclipse-theia)
 
-Stars: 21793
+Stars: 21800
 
-Forks: 2951
+Forks: 2954
 
 License: Eclipse Public License 2.0
 
@@ -66662,9 +66807,9 @@ Repository: [egoist/tsup](https://github.com/egoist/tsup)
 
 Author: [egoist](https://github.com/egoist)
 
-Stars: 11348
+Stars: 11373
 
-Forks: 275
+Forks: 277
 
 License: MIT License
 
@@ -66679,9 +66824,9 @@ Repository: [elastic/eui](https://github.com/elastic/eui)
 
 Author: [elastic](https://github.com/elastic)
 
-Stars: 6388
+Stars: 6389
 
-Forks: 930
+Forks: 931
 
 License: Other
 
@@ -66696,9 +66841,9 @@ Repository: [electron-react-boilerplate/electron-react-boilerplate](https://gith
 
 Author: [electron-react-boilerplate](https://github.com/electron-react-boilerplate)
 
-Stars: 24245
+Stars: 24239
 
-Forks: 3940
+Forks: 3939
 
 License: MIT License
 
@@ -66713,9 +66858,9 @@ Repository: [elysiajs/elysia](https://github.com/elysiajs/elysia)
 
 Author: [elysiajs](https://github.com/elysiajs)
 
-Stars: 19404
+Stars: 19445
 
-Forks: 615
+Forks: 618
 
 License: MIT License
 
@@ -66730,7 +66875,7 @@ Repository: [eveningkid/denodb](https://github.com/eveningkid/denodb)
 
 Author: [eveningkid](https://github.com/eveningkid)
 
-Stars: 1914
+Stars: 1912
 
 Forks: 126
 
@@ -66747,9 +66892,9 @@ Repository: [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)
 
 Author: [excalidraw](https://github.com/excalidraw)
 
-Stars: 136330
+Stars: 136672
 
-Forks: 16315
+Forks: 16399
 
 License: MIT License
 
@@ -66781,7 +66926,7 @@ Repository: [extension-js/extension.js](https://github.com/extension-js/extensio
 
 Author: [extension-js](https://github.com/extension-js)
 
-Stars: 5223
+Stars: 5228
 
 Forks: 145
 
@@ -66815,7 +66960,7 @@ Repository: [felixrieseberg/windows95](https://github.com/felixrieseberg/windows
 
 Author: [felixrieseberg](https://github.com/felixrieseberg)
 
-Stars: 24320
+Stars: 24323
 
 Forks: 1350
 
@@ -66832,7 +66977,7 @@ Repository: [fingerprintjs/BotD](https://github.com/fingerprintjs/BotD)
 
 Author: [fingerprintjs](https://github.com/fingerprintjs)
 
-Stars: 1502
+Stars: 1507
 
 Forks: 104
 
@@ -66849,9 +66994,9 @@ Repository: [floccusaddon/floccus](https://github.com/floccusaddon/floccus)
 
 Author: [floccusaddon](https://github.com/floccusaddon)
 
-Stars: 8721
+Stars: 8746
 
-Forks: 344
+Forks: 346
 
 License: Mozilla Public License 2.0
 
@@ -66866,9 +67011,9 @@ Repository: [fosrl/pangolin](https://github.com/fosrl/pangolin)
 
 Author: [fosrl](https://github.com/fosrl)
 
-Stars: 23994
+Stars: 24085
 
-Forks: 864
+Forks: 873
 
 License: Other
 
@@ -66883,9 +67028,9 @@ Repository: [freshframework/fresh](https://github.com/freshframework/fresh)
 
 Author: [freshframework](https://github.com/freshframework)
 
-Stars: 13783
+Stars: 13780
 
-Forks: 756
+Forks: 757
 
 License: MIT License
 
@@ -66900,7 +67045,7 @@ Repository: [getezy/ezy](https://github.com/getezy/ezy)
 
 Author: [getezy](https://github.com/getezy)
 
-Stars: 1039
+Stars: 1038
 
 Forks: 23
 
@@ -66917,7 +67062,7 @@ Repository: [giscus/giscus](https://github.com/giscus/giscus)
 
 Author: [giscus](https://github.com/giscus)
 
-Stars: 12246
+Stars: 12251
 
 Forks: 490
 
@@ -66934,7 +67079,7 @@ Repository: [github/webauthn-json](https://github.com/github/webauthn-json)
 
 Author: [github](https://github.com/github)
 
-Stars: 787
+Stars: 786
 
 Forks: 62
 
@@ -66985,13 +67130,30 @@ Repository: [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-c
 
 Author: [google-gemini](https://github.com/google-gemini)
 
-Stars: 109147
+Stars: 109490
 
-Forks: 15010
+Forks: 15054
 
 License: Apache License 2.0
 
 An open-source AI agent that brings the power of Gemini directly into your terminal.
+
+[✅ Return to TypeScript](#typescript)
+
+<a name="repo-tzd4laaclm7jy3buab4xmbfg"></a>
+## google-labs-code/stax
+
+Repository: [google-labs-code/stax](https://github.com/google-labs-code/stax)
+
+Author: [google-labs-code](https://github.com/google-labs-code)
+
+Stars: 245
+
+Forks: 38
+
+License: Apache License 2.0
+
+
 
 [✅ Return to TypeScript](#typescript)
 
@@ -67002,9 +67164,9 @@ Repository: [google/brotli](https://github.com/google/brotli)
 
 Author: [google](https://github.com/google)
 
-Stars: 15159
+Stars: 15208
 
-Forks: 1407
+Forks: 1413
 
 License: MIT License
 
@@ -67046,23 +67208,6 @@ An example Node.js Relying Party implementation of the WebAuthn specification
 
 [✅ Return to TypeScript](#typescript)
 
-<a name="repo-35hzxhcfnnahiitjnkjo64zm"></a>
-## grafana/grafana
-
-Repository: [grafana/grafana](https://github.com/grafana/grafana)
-
-Author: [grafana](https://github.com/grafana)
-
-Stars: 78194
-
-Forks: 15026
-
-License: GNU Affero General Public License v3.0
-
-The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. 
-
-[✅ Return to TypeScript](#typescript)
-
 <a name="repo-nmwuzln6l45evhspl25j4s3t"></a>
 ## gvergnaud/ts-pattern
 
@@ -67070,9 +67215,9 @@ Repository: [gvergnaud/ts-pattern](https://github.com/gvergnaud/ts-pattern)
 
 Author: [gvergnaud](https://github.com/gvergnaud)
 
-Stars: 15224
+Stars: 15226
 
-Forks: 183
+Forks: 184
 
 License: MIT License
 
@@ -67087,9 +67232,9 @@ Repository: [h3js/h3](https://github.com/h3js/h3)
 
 Author: [h3js](https://github.com/h3js)
 
-Stars: 5550
+Stars: 5586
 
-Forks: 416
+Forks: 418
 
 License: MIT License
 
@@ -67206,9 +67351,9 @@ Repository: [honojs/hono](https://github.com/honojs/hono)
 
 Author: [honojs](https://github.com/honojs)
 
-Stars: 33081
+Stars: 33194
 
-Forks: 1501
+Forks: 1520
 
 License: MIT License
 
@@ -67223,9 +67368,9 @@ Repository: [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
 
 Author: [hoppscotch](https://github.com/hoppscotch)
 
-Stars: 80975
+Stars: 81030
 
-Forks: 6254
+Forks: 6278
 
 License: MIT License
 
@@ -67240,7 +67385,7 @@ Repository: [httpcats/http.cat](https://github.com/httpcats/http.cat)
 
 Author: [httpcats](https://github.com/httpcats)
 
-Stars: 3746
+Stars: 3749
 
 Forks: 215
 
@@ -67257,9 +67402,9 @@ Repository: [hunvreus/devpush](https://github.com/hunvreus/devpush)
 
 Author: [hunvreus](https://github.com/hunvreus)
 
-Stars: 4833
+Stars: 4835
 
-Forks: 190
+Forks: 189
 
 License: MIT License
 
@@ -67291,9 +67436,9 @@ Repository: [illacloud/illa-builder](https://github.com/illacloud/illa-builder)
 
 Author: [illacloud](https://github.com/illacloud)
 
-Stars: 12365
+Stars: 12369
 
-Forks: 1202
+Forks: 1203
 
 License: Apache License 2.0
 
@@ -67310,7 +67455,7 @@ Author: [imgly](https://github.com/imgly)
 
 Stars: 7379
 
-Forks: 478
+Forks: 479
 
 License: GNU Affero General Public License v3.0
 
@@ -67325,9 +67470,9 @@ Repository: [immich-app/immich](https://github.com/immich-app/immich)
 
 Author: [immich-app](https://github.com/immich-app)
 
-Stars: 120137
+Stars: 120598
 
-Forks: 7703
+Forks: 7740
 
 License: GNU Affero General Public License v3.0
 
@@ -67359,9 +67504,9 @@ Repository: [isaacs/minimatch](https://github.com/isaacs/minimatch)
 
 Author: [isaacs](https://github.com/isaacs)
 
-Stars: 3530
+Stars: 3531
 
-Forks: 403
+Forks: 404
 
 License: Blue Oak Model License 1.0.0
 
@@ -67461,7 +67606,7 @@ Repository: [kubero-dev/kubero](https://github.com/kubero-dev/kubero)
 
 Author: [kubero-dev](https://github.com/kubero-dev)
 
-Stars: 4482
+Stars: 4483
 
 Forks: 215
 
@@ -67478,9 +67623,9 @@ Repository: [kysely-org/kysely](https://github.com/kysely-org/kysely)
 
 Author: [kysely-org](https://github.com/kysely-org)
 
-Stars: 14383
+Stars: 14390
 
-Forks: 463
+Forks: 465
 
 License: MIT License
 
@@ -67495,7 +67640,7 @@ Repository: [leafac/kill-the-newsletter](https://github.com/leafac/kill-the-news
 
 Author: [leafac](https://github.com/leafac)
 
-Stars: 3143
+Stars: 3141
 
 Forks: 145
 
@@ -67580,9 +67725,9 @@ Repository: [lissy93/web-check](https://github.com/lissy93/web-check)
 
 Author: [lissy93](https://github.com/lissy93)
 
-Stars: 35651
+Stars: 35694
 
-Forks: 2958
+Forks: 2967
 
 License: MIT License
 
@@ -67614,9 +67759,9 @@ Repository: [lobehub/lobehub](https://github.com/lobehub/lobehub)
 
 Author: [lobehub](https://github.com/lobehub)
 
-Stars: 86166
+Stars: 86325
 
-Forks: 16375
+Forks: 16382
 
 License: Other
 
@@ -67631,9 +67776,9 @@ Repository: [majodev/google-webfonts-helper](https://github.com/majodev/google-w
 
 Author: [majodev](https://github.com/majodev)
 
-Stars: 13087
+Stars: 13090
 
-Forks: 437
+Forks: 436
 
 License: MIT License
 
@@ -67648,9 +67793,9 @@ Repository: [makeplane/plane](https://github.com/makeplane/plane)
 
 Author: [makeplane](https://github.com/makeplane)
 
-Stars: 63190
+Stars: 63551
 
-Forks: 6534
+Forks: 6583
 
 License: GNU Affero General Public License v3.0
 
@@ -67665,9 +67810,9 @@ Repository: [marktext/marktext](https://github.com/marktext/marktext)
 
 Author: [marktext](https://github.com/marktext)
 
-Stars: 64392
+Stars: 64564
 
-Forks: 4768
+Forks: 4788
 
 License: MIT License
 
@@ -67682,9 +67827,9 @@ Repository: [massCodeIO/massCode](https://github.com/massCodeIO/massCode)
 
 Author: [massCodeIO](https://github.com/massCodeIO)
 
-Stars: 7116
+Stars: 7119
 
-Forks: 284
+Forks: 286
 
 License: GNU Affero General Public License v3.0
 
@@ -67716,9 +67861,9 @@ Repository: [mattermost/mattermost](https://github.com/mattermost/mattermost)
 
 Author: [mattermost](https://github.com/mattermost)
 
-Stars: 39707
+Stars: 39757
 
-Forks: 9137
+Forks: 9142
 
 License: Other
 
@@ -67733,7 +67878,7 @@ Repository: [mattpocock/ts-reset](https://github.com/mattpocock/ts-reset)
 
 Author: [mattpocock](https://github.com/mattpocock)
 
-Stars: 8652
+Stars: 8654
 
 Forks: 151
 
@@ -67750,9 +67895,9 @@ Repository: [mckaywrigley/chatbot-ui](https://github.com/mckaywrigley/chatbot-ui
 
 Author: [mckaywrigley](https://github.com/mckaywrigley)
 
-Stars: 33310
+Stars: 33306
 
-Forks: 9336
+Forks: 9325
 
 License: MIT License
 
@@ -67784,9 +67929,9 @@ Repository: [meta/astryx](https://github.com/meta/astryx)
 
 Author: [meta](https://github.com/meta)
 
-Stars: 33195
+Stars: 34257
 
-Forks: 2594
+Forks: 2666
 
 License: MIT License
 
@@ -67801,9 +67946,9 @@ Repository: [meta/docusaurus](https://github.com/meta/docusaurus)
 
 Author: [meta](https://github.com/meta)
 
-Stars: 66806
+Stars: 66821
 
-Forks: 10138
+Forks: 10153
 
 License: MIT License
 
@@ -67818,7 +67963,7 @@ Repository: [meursyphus/flitter](https://github.com/meursyphus/flitter)
 
 Author: [meursyphus](https://github.com/meursyphus)
 
-Stars: 392
+Stars: 391
 
 Forks: 15
 
@@ -67852,9 +67997,9 @@ Repository: [meursyphus/ssgoi](https://github.com/meursyphus/ssgoi)
 
 Author: [meursyphus](https://github.com/meursyphus)
 
-Stars: 1018
+Stars: 1020
 
-Forks: 50
+Forks: 51
 
 License: MIT License
 
@@ -67871,7 +68016,7 @@ Author: [microsoft](https://github.com/microsoft)
 
 Stars: 4954
 
-Forks: 590
+Forks: 591
 
 License: MIT License
 
@@ -67886,9 +68031,9 @@ Repository: [microsoft/tsyringe](https://github.com/microsoft/tsyringe)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 6017
+Stars: 6021
 
-Forks: 186
+Forks: 187
 
 License: MIT License
 
@@ -67903,9 +68048,9 @@ Repository: [microsoft/vscode-wasm](https://github.com/microsoft/vscode-wasm)
 
 Author: [microsoft](https://github.com/microsoft)
 
-Stars: 459
+Stars: 460
 
-Forks: 44
+Forks: 46
 
 License: MIT License
 
@@ -67920,9 +68065,9 @@ Repository: [misskey-dev/misskey](https://github.com/misskey-dev/misskey)
 
 Author: [misskey-dev](https://github.com/misskey-dev)
 
-Stars: 11403
+Stars: 11413
 
-Forks: 1648
+Forks: 1646
 
 License: GNU Affero General Public License v3.0
 
@@ -67939,7 +68084,7 @@ Author: [moltar](https://github.com/moltar)
 
 Stars: 836
 
-Forks: 91
+Forks: 92
 
 License: Other
 
@@ -68022,9 +68167,9 @@ Repository: [n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)
 
 Author: [n4ze3m](https://github.com/n4ze3m)
 
-Stars: 8362
+Stars: 8366
 
-Forks: 819
+Forks: 820
 
 License: MIT License
 
@@ -68039,9 +68184,9 @@ Repository: [nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser
 
 Author: [nanobrowser](https://github.com/nanobrowser)
 
-Stars: 14394
+Stars: 14448
 
-Forks: 1546
+Forks: 1559
 
 License: Apache License 2.0
 
@@ -68073,7 +68218,7 @@ Repository: [naver/billboard.js](https://github.com/naver/billboard.js)
 
 Author: [naver](https://github.com/naver)
 
-Stars: 6026
+Stars: 6027
 
 Forks: 361
 
@@ -68107,9 +68252,9 @@ Repository: [nextauthjs/next-auth](https://github.com/nextauthjs/next-auth)
 
 Author: [nextauthjs](https://github.com/nextauthjs)
 
-Stars: 28389
+Stars: 28390
 
-Forks: 4025
+Forks: 4027
 
 License: ISC License
 
@@ -68158,7 +68303,7 @@ Repository: [niklashigi/apk-mitm](https://github.com/niklashigi/apk-mitm)
 
 Author: [niklashigi](https://github.com/niklashigi)
 
-Stars: 5152
+Stars: 5151
 
 Forks: 438
 
@@ -68175,9 +68320,9 @@ Repository: [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-r
 
 Author: [nilbuild](https://github.com/nilbuild)
 
-Stars: 372797
+Stars: 373138
 
-Forks: 45397
+Forks: 45533
 
 License: Other
 
@@ -68226,9 +68371,9 @@ Repository: [novuhq/novu](https://github.com/novuhq/novu)
 
 Author: [novuhq](https://github.com/novuhq)
 
-Stars: 40430
+Stars: 40446
 
-Forks: 4572
+Forks: 4575
 
 License: Other
 
@@ -68260,9 +68405,9 @@ Repository: [openclaw/openclaw](https://github.com/openclaw/openclaw)
 
 Author: [openclaw](https://github.com/openclaw)
 
-Stars: 395250
+Stars: 395497
 
-Forks: 82981
+Forks: 83045
 
 License: MIT License
 
@@ -68277,7 +68422,7 @@ Repository: [opensumi/core](https://github.com/opensumi/core)
 
 Author: [opensumi](https://github.com/opensumi)
 
-Stars: 3663
+Stars: 3661
 
 Forks: 453
 
@@ -68294,9 +68439,9 @@ Repository: [outline/outline](https://github.com/outline/outline)
 
 Author: [outline](https://github.com/outline)
 
-Stars: 41391
+Stars: 41428
 
-Forks: 3677
+Forks: 3693
 
 License: Other
 
@@ -68311,7 +68456,7 @@ Repository: [paulmillr/noble-ciphers](https://github.com/paulmillr/noble-ciphers
 
 Author: [paulmillr](https://github.com/paulmillr)
 
-Stars: 439
+Stars: 443
 
 Forks: 28
 
@@ -68328,7 +68473,7 @@ Repository: [paulmillr/noble-curves](https://github.com/paulmillr/noble-curves)
 
 Author: [paulmillr](https://github.com/paulmillr)
 
-Stars: 973
+Stars: 977
 
 Forks: 108
 
@@ -68345,7 +68490,7 @@ Repository: [paulmillr/noble-ed25519](https://github.com/paulmillr/noble-ed25519
 
 Author: [paulmillr](https://github.com/paulmillr)
 
-Stars: 525
+Stars: 526
 
 Forks: 70
 
@@ -68364,7 +68509,7 @@ Author: [penxio](https://github.com/penxio)
 
 Stars: 1169
 
-Forks: 79
+Forks: 78
 
 License: Other
 
@@ -68430,7 +68575,7 @@ Repository: [pgstack-io/pgstack](https://github.com/pgstack-io/pgstack)
 
 Author: [pgstack-io](https://github.com/pgstack-io)
 
-Stars: 1532
+Stars: 1531
 
 Forks: 43
 
@@ -68447,9 +68592,9 @@ Repository: [piscinajs/piscina](https://github.com/piscinajs/piscina)
 
 Author: [piscinajs](https://github.com/piscinajs)
 
-Stars: 5245
+Stars: 5252
 
-Forks: 183
+Forks: 197
 
 License: Other
 
@@ -68464,9 +68609,9 @@ Repository: [pmndrs/jotai](https://github.com/pmndrs/jotai)
 
 Author: [pmndrs](https://github.com/pmndrs)
 
-Stars: 21352
+Stars: 21385
 
-Forks: 728
+Forks: 730
 
 License: MIT License
 
@@ -68481,9 +68626,9 @@ Repository: [pmndrs/zustand](https://github.com/pmndrs/zustand)
 
 Author: [pmndrs](https://github.com/pmndrs)
 
-Stars: 59002
+Stars: 59104
 
-Forks: 2394
+Forks: 2468
 
 License: MIT License
 
@@ -68498,9 +68643,9 @@ Repository: [portainer/portainer](https://github.com/portainer/portainer)
 
 Author: [portainer](https://github.com/portainer)
 
-Stars: 38915
+Stars: 38943
 
-Forks: 2949
+Forks: 2954
 
 License: zlib License
 
@@ -68532,9 +68677,9 @@ Repository: [prisma/orm](https://github.com/prisma/orm)
 
 Author: [prisma](https://github.com/prisma)
 
-Stars: 47775
+Stars: 47815
 
-Forks: 2621
+Forks: 2640
 
 License: Apache License 2.0
 
@@ -68549,9 +68694,9 @@ Repository: [pubkey/rxdb](https://github.com/pubkey/rxdb)
 
 Author: [pubkey](https://github.com/pubkey)
 
-Stars: 23446
+Stars: 23449
 
-Forks: 1185
+Forks: 1186
 
 License: Apache License 2.0
 
@@ -68566,9 +68711,9 @@ Repository: [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer)
 
 Author: [puppeteer](https://github.com/puppeteer)
 
-Stars: 95908
+Stars: 95927
 
-Forks: 9602
+Forks: 9608
 
 License: Apache License 2.0
 
@@ -68617,9 +68762,9 @@ Repository: [redis/ioredis](https://github.com/redis/ioredis)
 
 Author: [redis](https://github.com/redis)
 
-Stars: 15364
+Stars: 15367
 
-Forks: 1278
+Forks: 1284
 
 License: MIT License
 
@@ -68634,9 +68779,9 @@ Repository: [refinedev/refine](https://github.com/refinedev/refine)
 
 Author: [refinedev](https://github.com/refinedev)
 
-Stars: 36080
+Stars: 36094
 
-Forks: 3290
+Forks: 3293
 
 License: MIT License
 
@@ -68651,7 +68796,7 @@ Repository: [remix-run/remix](https://github.com/remix-run/remix)
 
 Author: [remix-run](https://github.com/remix-run)
 
-Stars: 33476
+Stars: 33527
 
 Forks: 2804
 
@@ -68668,9 +68813,9 @@ Repository: [responsively-org/responsively-app](https://github.com/responsively-
 
 Author: [responsively-org](https://github.com/responsively-org)
 
-Stars: 25590
+Stars: 25602
 
-Forks: 1438
+Forks: 1434
 
 License: GNU Affero General Public License v3.0
 
@@ -68804,7 +68949,7 @@ Repository: [samchon/typia](https://github.com/samchon/typia)
 
 Author: [samchon](https://github.com/samchon)
 
-Stars: 5969
+Stars: 5973
 
 Forks: 234
 
@@ -68821,9 +68966,9 @@ Repository: [scalar/scalar](https://github.com/scalar/scalar)
 
 Author: [scalar](https://github.com/scalar)
 
-Stars: 16458
+Stars: 16481
 
-Forks: 980
+Forks: 984
 
 License: MIT License
 
@@ -68838,9 +68983,9 @@ Repository: [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan)
 
 Author: [siyuan-note](https://github.com/siyuan-note)
 
-Stars: 47399
+Stars: 47489
 
-Forks: 3138
+Forks: 3144
 
 License: GNU Affero General Public License v3.0
 
@@ -68855,7 +69000,7 @@ Repository: [slashbase/slashbaseide](https://github.com/slashbase/slashbaseide)
 
 Author: [slashbase](https://github.com/slashbase)
 
-Stars: 1305
+Stars: 1304
 
 Forks: 75
 
@@ -68872,9 +69017,9 @@ Repository: [smartxworks/sunmao-ui](https://github.com/smartxworks/sunmao-ui)
 
 Author: [smartxworks](https://github.com/smartxworks)
 
-Stars: 1448
+Stars: 1446
 
-Forks: 106
+Forks: 105
 
 License: Apache License 2.0
 
@@ -68906,9 +69051,9 @@ Repository: [solidjs/solid](https://github.com/solidjs/solid)
 
 Author: [solidjs](https://github.com/solidjs)
 
-Stars: 36967
+Stars: 37043
 
-Forks: 1210
+Forks: 1227
 
 License: MIT License
 
@@ -68923,9 +69068,9 @@ Repository: [sorenisanerd/gotty](https://github.com/sorenisanerd/gotty)
 
 Author: [sorenisanerd](https://github.com/sorenisanerd)
 
-Stars: 2574
+Stars: 2577
 
-Forks: 177
+Forks: 179
 
 License: MIT License
 
@@ -68940,9 +69085,9 @@ Repository: [sourcegraph/cody-public-snapshot](https://github.com/sourcegraph/co
 
 Author: [sourcegraph](https://github.com/sourcegraph)
 
-Stars: 3796
+Stars: 3795
 
-Forks: 483
+Forks: 482
 
 License: Apache License 2.0
 
@@ -68957,9 +69102,9 @@ Repository: [stenciljs/core](https://github.com/stenciljs/core)
 
 Author: [stenciljs](https://github.com/stenciljs)
 
-Stars: 13154
+Stars: 13159
 
-Forks: 868
+Forks: 869
 
 License: Other
 
@@ -68974,7 +69119,7 @@ Repository: [stepci/stepci](https://github.com/stepci/stepci)
 
 Author: [stepci](https://github.com/stepci)
 
-Stars: 1874
+Stars: 1876
 
 Forks: 100
 
@@ -68991,9 +69136,9 @@ Repository: [stephenh/ts-proto](https://github.com/stephenh/ts-proto)
 
 Author: [stephenh](https://github.com/stephenh)
 
-Stars: 2595
+Stars: 2596
 
-Forks: 397
+Forks: 398
 
 License: Apache License 2.0
 
@@ -69008,9 +69153,9 @@ Repository: [subhashchy/The-Accidental-CTO](https://github.com/subhashchy/The-Ac
 
 Author: [subhashchy](https://github.com/subhashchy)
 
-Stars: 3929
+Stars: 3934
 
-Forks: 312
+Forks: 311
 
 License: Other
 
@@ -69025,9 +69170,9 @@ Repository: [supabase/supabase](https://github.com/supabase/supabase)
 
 Author: [supabase](https://github.com/supabase)
 
-Stars: 115524
+Stars: 115712
 
-Forks: 15147
+Forks: 15112
 
 License: Apache License 2.0
 
@@ -69061,7 +69206,7 @@ Author: [t3dotgg](https://github.com/t3dotgg)
 
 Stars: 1308
 
-Forks: 231
+Forks: 229
 
 License: MIT License
 
@@ -69076,9 +69221,9 @@ Repository: [taiga-family/maskito](https://github.com/taiga-family/maskito)
 
 Author: [taiga-family](https://github.com/taiga-family)
 
-Stars: 1673
+Stars: 1675
 
-Forks: 53
+Forks: 54
 
 License: Apache License 2.0
 
@@ -69110,9 +69255,9 @@ Repository: [theatre-js/theatre](https://github.com/theatre-js/theatre)
 
 Author: [theatre-js](https://github.com/theatre-js)
 
-Stars: 13113
+Stars: 13195
 
-Forks: 528
+Forks: 542
 
 License: Apache License 2.0
 
@@ -69127,9 +69272,9 @@ Repository: [theopenco/llmgateway](https://github.com/theopenco/llmgateway)
 
 Author: [theopenco](https://github.com/theopenco)
 
-Stars: 1762
+Stars: 1769
 
-Forks: 199
+Forks: 200
 
 License: Other
 
@@ -69161,9 +69306,9 @@ Repository: [tldraw/make-real](https://github.com/tldraw/make-real)
 
 Author: [tldraw](https://github.com/tldraw)
 
-Stars: 5412
+Stars: 5406
 
-Forks: 531
+Forks: 529
 
 License: Other
 
@@ -69178,9 +69323,9 @@ Repository: [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
 
 Author: [toeverything](https://github.com/toeverything)
 
-Stars: 78621
+Stars: 81110
 
-Forks: 5726
+Forks: 6094
 
 License: Other
 
@@ -69212,9 +69357,9 @@ Repository: [tradingview/lightweight-charts](https://github.com/tradingview/ligh
 
 Author: [tradingview](https://github.com/tradingview)
 
-Stars: 17991
+Stars: 18045
 
-Forks: 2742
+Forks: 2753
 
 License: Apache License 2.0
 
@@ -69229,9 +69374,9 @@ Repository: [transitive-bullshit/nextjs-notion-starter-kit](https://github.com/t
 
 Author: [transitive-bullshit](https://github.com/transitive-bullshit)
 
-Stars: 7042
+Stars: 7041
 
-Forks: 5623
+Forks: 5617
 
 License: MIT License
 
@@ -69246,9 +69391,9 @@ Repository: [trpc/trpc](https://github.com/trpc/trpc)
 
 Author: [trpc](https://github.com/trpc)
 
-Stars: 40870
+Stars: 40938
 
-Forks: 1753
+Forks: 1760
 
 License: MIT License
 
@@ -69263,7 +69408,7 @@ Repository: [turbolinks/turbolinks](https://github.com/turbolinks/turbolinks)
 
 Author: [turbolinks](https://github.com/turbolinks)
 
-Stars: 12556
+Stars: 12558
 
 Forks: 598
 
@@ -69280,7 +69425,7 @@ Repository: [ulixee/hero](https://github.com/ulixee/hero)
 
 Author: [ulixee](https://github.com/ulixee)
 
-Stars: 1557
+Stars: 1556
 
 Forks: 75
 
@@ -69297,7 +69442,7 @@ Repository: [undergroundwires/privacy.sexy](https://github.com/undergroundwires/
 
 Author: [undergroundwires](https://github.com/undergroundwires)
 
-Stars: 6190
+Stars: 6191
 
 Forks: 311
 
@@ -69314,9 +69459,9 @@ Repository: [unjs/unbuild](https://github.com/unjs/unbuild)
 
 Author: [unjs](https://github.com/unjs)
 
-Stars: 2759
+Stars: 2780
 
-Forks: 112
+Forks: 114
 
 License: MIT License
 
@@ -69331,7 +69476,7 @@ Repository: [unredacted/freesocks-control-plane](https://github.com/unredacted/f
 
 Author: [unredacted](https://github.com/unredacted)
 
-Stars: 300
+Stars: 301
 
 Forks: 40
 
@@ -69348,13 +69493,30 @@ Repository: [upscayl/upscayl](https://github.com/upscayl/upscayl)
 
 Author: [upscayl](https://github.com/upscayl)
 
-Stars: 53246
+Stars: 53504
 
-Forks: 2827
+Forks: 2848
 
 License: GNU Affero General Public License v3.0
 
 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.
+
+[✅ Return to TypeScript](#typescript)
+
+<a name="repo-r7tawegizsebuedo2o7uf4zv"></a>
+## usememos/memos
+
+Repository: [usememos/memos](https://github.com/usememos/memos)
+
+Author: [usememos](https://github.com/usememos)
+
+Stars: 64822
+
+Forks: 5022
+
+License: MIT License
+
+Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.
 
 [✅ Return to TypeScript](#typescript)
 
@@ -69365,9 +69527,9 @@ Repository: [vercel-labs/portless](https://github.com/vercel-labs/portless)
 
 Author: [vercel-labs](https://github.com/vercel-labs)
 
-Stars: 12961
+Stars: 12981
 
-Forks: 456
+Forks: 457
 
 License: Apache License 2.0
 
@@ -69382,9 +69544,9 @@ Repository: [vercel/satori](https://github.com/vercel/satori)
 
 Author: [vercel](https://github.com/vercel)
 
-Stars: 14218
+Stars: 14232
 
-Forks: 408
+Forks: 410
 
 License: Mozilla Public License 2.0
 
@@ -69399,9 +69561,9 @@ Repository: [vercel/vercel](https://github.com/vercel/vercel)
 
 Author: [vercel](https://github.com/vercel)
 
-Stars: 16669
+Stars: 16703
 
-Forks: 3926
+Forks: 3931
 
 License: Apache License 2.0
 
@@ -69416,9 +69578,9 @@ Repository: [vitejs/vite](https://github.com/vitejs/vite)
 
 Author: [vitejs](https://github.com/vitejs)
 
-Stars: 84112
+Stars: 84252
 
-Forks: 9248
+Forks: 9430
 
 License: MIT License
 
@@ -69433,9 +69595,9 @@ Repository: [voideditor/void](https://github.com/voideditor/void)
 
 Author: [voideditor](https://github.com/voideditor)
 
-Stars: 28704
+Stars: 28694
 
-Forks: 2660
+Forks: 2659
 
 License: Apache License 2.0
 
@@ -69518,9 +69680,9 @@ Repository: [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy)
 
 Author: [wg-easy](https://github.com/wg-easy)
 
-Stars: 27586
+Stars: 27643
 
-Forks: 2630
+Forks: 2633
 
 License: GNU Affero General Public License v3.0
 
@@ -69535,9 +69697,9 @@ Repository: [withastro/astro](https://github.com/withastro/astro)
 
 Author: [withastro](https://github.com/withastro)
 
-Stars: 64214
+Stars: 64381
 
-Forks: 3930
+Forks: 3943
 
 License: Other
 
@@ -69552,9 +69714,9 @@ Repository: [withfig/autocomplete](https://github.com/withfig/autocomplete)
 
 Author: [withfig](https://github.com/withfig)
 
-Stars: 25212
+Stars: 25209
 
-Forks: 5395
+Forks: 5392
 
 License: MIT License
 
@@ -69569,7 +69731,7 @@ Repository: [wrtnlabs/web-content-extractor](https://github.com/wrtnlabs/web-con
 
 Author: [wrtnlabs](https://github.com/wrtnlabs)
 
-Stars: 246
+Stars: 245
 
 Forks: 0
 
@@ -69586,9 +69748,9 @@ Repository: [x402-foundation/x402](https://github.com/x402-foundation/x402)
 
 Author: [x402-foundation](https://github.com/x402-foundation)
 
-Stars: 6831
+Stars: 6845
 
-Forks: 2324
+Forks: 2350
 
 License: Apache License 2.0
 
@@ -69603,9 +69765,9 @@ Repository: [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js)
 
 Author: [xtermjs](https://github.com/xtermjs)
 
-Stars: 21388
+Stars: 21396
 
-Forks: 2069
+Forks: 2082
 
 License: MIT License
 
@@ -69639,7 +69801,7 @@ Author: [yourselfhosted](https://github.com/yourselfhosted)
 
 Stars: 3194
 
-Forks: 147
+Forks: 149
 
 License: GNU Affero General Public License v3.0
 
@@ -69654,9 +69816,9 @@ Repository: [zoriya/Kyoo](https://github.com/zoriya/Kyoo)
 
 Author: [zoriya](https://github.com/zoriya)
 
-Stars: 2568
+Stars: 2569
 
-Forks: 86
+Forks: 87
 
 License: GNU General Public License v3.0
 
@@ -69696,9 +69858,9 @@ Repository: [vlang/v](https://github.com/vlang/v)
 
 Author: [vlang](https://github.com/vlang)
 
-Stars: 38156
+Stars: 38166
 
-Forks: 2316
+Forks: 2319
 
 License: MIT License
 
@@ -69721,9 +69883,9 @@ Repository: [ultraembedded/riscv](https://github.com/ultraembedded/riscv)
 
 Author: [ultraembedded](https://github.com/ultraembedded)
 
-Stars: 1828
+Stars: 1829
 
-Forks: 295
+Forks: 296
 
 License: BSD 3-Clause "New" or "Revised" License
 
@@ -69746,7 +69908,7 @@ Repository: [fatih/vim-go](https://github.com/fatih/vim-go)
 
 Author: [fatih](https://github.com/fatih)
 
-Stars: 16215
+Stars: 16219
 
 Forks: 1422
 
@@ -69814,9 +69976,9 @@ Repository: [rycont/umjunsik-lang](https://github.com/rycont/umjunsik-lang)
 
 Author: [rycont](https://github.com/rycont)
 
-Stars: 834
+Stars: 833
 
-Forks: 61
+Forks: 62
 
 License: MIT License
 
@@ -69900,7 +70062,7 @@ Repository: [WebAssembly/binaryen](https://github.com/WebAssembly/binaryen)
 
 Author: [WebAssembly](https://github.com/WebAssembly)
 
-Stars: 8689
+Stars: 8703
 
 Forks: 921
 
@@ -70002,7 +70164,7 @@ Author: [E-xyza](https://github.com/E-xyza)
 
 Stars: 1067
 
-Forks: 60
+Forks: 70
 
 License: MIT License
 
@@ -70034,7 +70196,7 @@ Repository: [Hejsil/zig-clap](https://github.com/Hejsil/zig-clap)
 
 Author: [Hejsil](https://github.com/Hejsil)
 
-Stars: 1642
+Stars: 1644
 
 Forks: 101
 
@@ -70051,9 +70213,9 @@ Repository: [NilsIrl/dockerc](https://github.com/NilsIrl/dockerc)
 
 Author: [NilsIrl](https://github.com/NilsIrl)
 
-Stars: 4907
+Stars: 4905
 
-Forks: 110
+Forks: 121
 
 License: GNU General Public License v3.0
 
@@ -70068,7 +70230,7 @@ Repository: [Snektron/vulkan-zig](https://github.com/Snektron/vulkan-zig)
 
 Author: [Snektron](https://github.com/Snektron)
 
-Stars: 950
+Stars: 953
 
 Forks: 119
 
@@ -70085,9 +70247,9 @@ Repository: [ZigEmbeddedGroup/microzig](https://github.com/ZigEmbeddedGroup/micr
 
 Author: [ZigEmbeddedGroup](https://github.com/ZigEmbeddedGroup)
 
-Stars: 2348
+Stars: 2351
 
-Forks: 212
+Forks: 221
 
 License: zlib License
 
@@ -70119,7 +70281,7 @@ Repository: [craftlinks/zig_learn_opengl](https://github.com/craftlinks/zig_lear
 
 Author: [craftlinks](https://github.com/craftlinks)
 
-Stars: 156
+Stars: 157
 
 Forks: 5
 
@@ -70153,7 +70315,7 @@ Repository: [fubark/cyber](https://github.com/fubark/cyber)
 
 Author: [fubark](https://github.com/fubark)
 
-Stars: 1520
+Stars: 1521
 
 Forks: 60
 
@@ -70170,9 +70332,9 @@ Repository: [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty)
 
 Author: [ghostty-org](https://github.com/ghostty-org)
 
-Stars: 64472
+Stars: 64672
 
-Forks: 3961
+Forks: 3988
 
 License: MIT License
 
@@ -70221,7 +70383,7 @@ Repository: [hexops/mach](https://github.com/hexops/mach)
 
 Author: [hexops](https://github.com/hexops)
 
-Stars: 4866
+Stars: 4869
 
 Forks: 207
 
@@ -70274,7 +70436,7 @@ Author: [judofyr](https://github.com/judofyr)
 
 Stars: 979
 
-Forks: 24
+Forks: 30
 
 License: BSD Zero Clause License
 
@@ -70289,9 +70451,9 @@ Repository: [karlseguin/pg.zig](https://github.com/karlseguin/pg.zig)
 
 Author: [karlseguin](https://github.com/karlseguin)
 
-Stars: 607
+Stars: 608
 
-Forks: 75
+Forks: 76
 
 License: MIT License
 
@@ -70323,9 +70485,9 @@ Repository: [lightpanda-io/browser](https://github.com/lightpanda-io/browser)
 
 Author: [lightpanda-io](https://github.com/lightpanda-io)
 
-Stars: 42576
+Stars: 42805
 
-Forks: 2156
+Forks: 2169
 
 License: GNU Affero General Public License v3.0
 
@@ -70393,7 +70555,7 @@ Author: [orhun](https://github.com/orhun)
 
 Stars: 667
 
-Forks: 31
+Forks: 32
 
 License: MIT License
 
@@ -70408,7 +70570,7 @@ Repository: [pedropark99/zig-book](https://github.com/pedropark99/zig-book)
 
 Author: [pedropark99](https://github.com/pedropark99)
 
-Stars: 2733
+Stars: 2741
 
 Forks: 171
 
@@ -70425,9 +70587,9 @@ Repository: [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle
 
 Author: [tigerbeetle](https://github.com/tigerbeetle)
 
-Stars: 17463
+Stars: 17542
 
-Forks: 943
+Forks: 947
 
 License: Apache License 2.0
 
@@ -70493,7 +70655,7 @@ Repository: [xataio/pgzx](https://github.com/xataio/pgzx)
 
 Author: [xataio](https://github.com/xataio)
 
-Stars: 585
+Stars: 584
 
 Forks: 24
 
@@ -70510,9 +70672,9 @@ Repository: [ziglang/zig](https://github.com/ziglang/zig)
 
 Author: [ziglang](https://github.com/ziglang)
 
-Stars: 43390
+Stars: 43492
 
-Forks: 3105
+Forks: 3102
 
 License: MIT License
 
@@ -70544,9 +70706,9 @@ Repository: [zigtools/zls](https://github.com/zigtools/zls)
 
 Author: [zigtools](https://github.com/zigtools)
 
-Stars: 5372
+Stars: 5410
 
-Forks: 485
+Forks: 487
 
 License: MIT License
 
@@ -70756,7 +70918,7 @@ Repository: [Acyony/gopher-pattern](https://github.com/Acyony/gopher-pattern)
 
 Author: [Acyony](https://github.com/Acyony)
 
-Stars: 284
+Stars: 285
 
 Forks: 6
 
@@ -70824,9 +70986,9 @@ Repository: [Integerous/goQuality-dev-contents](https://github.com/Integerous/go
 
 Author: [Integerous](https://github.com/Integerous)
 
-Stars: 10086
+Stars: 10087
 
-Forks: 1375
+Forks: 1373
 
 License: MIT License
 
@@ -70841,7 +71003,7 @@ Repository: [JackZeng0208/llama.cpp-android-tutorial](https://github.com/JackZen
 
 Author: [JackZeng0208](https://github.com/JackZeng0208)
 
-Stars: 176
+Stars: 175
 
 Forks: 13
 
@@ -70858,9 +71020,9 @@ Repository: [NeoVertex1/SuperPrompt](https://github.com/NeoVertex1/SuperPrompt)
 
 Author: [NeoVertex1](https://github.com/NeoVertex1)
 
-Stars: 6429
+Stars: 6427
 
-Forks: 568
+Forks: 567
 
 License: Other
 
@@ -70875,9 +71037,9 @@ Repository: [P3TERX/GeoLite.mmdb](https://github.com/P3TERX/GeoLite.mmdb)
 
 Author: [P3TERX](https://github.com/P3TERX)
 
-Stars: 5443
+Stars: 5455
 
-Forks: 557
+Forks: 558
 
 License: Other
 
@@ -70911,7 +71073,7 @@ Author: [ShareX](https://github.com/ShareX)
 
 Stars: 425
 
-Forks: 206
+Forks: 205
 
 License: Other
 
@@ -70977,9 +71139,9 @@ Repository: [TunnlTo/desktop-app](https://github.com/TunnlTo/desktop-app)
 
 Author: [TunnlTo](https://github.com/TunnlTo)
 
-Stars: 1952
+Stars: 1954
 
-Forks: 89
+Forks: 87
 
 License: Other
 
@@ -71011,9 +71173,9 @@ Repository: [XrayR-project/XrayR](https://github.com/XrayR-project/XrayR)
 
 Author: [XrayR-project](https://github.com/XrayR-project)
 
-Stars: 2800
+Stars: 2799
 
-Forks: 1118
+Forks: 1115
 
 License: Other
 
@@ -71028,7 +71190,7 @@ Repository: [Zjh-819/LLMDataHub](https://github.com/Zjh-819/LLMDataHub)
 
 Author: [Zjh-819](https://github.com/Zjh-819)
 
-Stars: 3421
+Stars: 3420
 
 Forks: 234
 
@@ -71045,9 +71207,9 @@ Repository: [a8m/golang-cheat-sheet](https://github.com/a8m/golang-cheat-sheet)
 
 Author: [a8m](https://github.com/a8m)
 
-Stars: 8837
+Stars: 8834
 
-Forks: 1106
+Forks: 1107
 
 License: Other
 
@@ -71062,7 +71224,7 @@ Repository: [ansuz/RIIR](https://github.com/ansuz/RIIR)
 
 Author: [ansuz](https://github.com/ansuz)
 
-Stars: 756
+Stars: 755
 
 Forks: 7
 
@@ -71079,7 +71241,7 @@ Repository: [awesome-devblog/awesome-devblog](https://github.com/awesome-devblog
 
 Author: [awesome-devblog](https://github.com/awesome-devblog)
 
-Stars: 3583
+Stars: 3582
 
 Forks: 738
 
@@ -71096,9 +71258,9 @@ Repository: [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-s
 
 Author: [awesome-selfhosted](https://github.com/awesome-selfhosted)
 
-Stars: 340569
+Stars: 342202
 
-Forks: 15946
+Forks: 16004
 
 License: Other
 
@@ -71113,7 +71275,7 @@ Repository: [bincode-org/bincode](https://github.com/bincode-org/bincode)
 
 Author: [bincode-org](https://github.com/bincode-org)
 
-Stars: 3059
+Stars: 3061
 
 Forks: 311
 
@@ -71130,9 +71292,9 @@ Repository: [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus
 
 Author: [binhnguyennus](https://github.com/binhnguyennus)
 
-Stars: 76045
+Stars: 76144
 
-Forks: 7247
+Forks: 7249
 
 License: MIT License
 
@@ -71164,9 +71326,9 @@ Repository: [btw-so/open-source-alternatives](https://github.com/btw-so/open-sou
 
 Author: [btw-so](https://github.com/btw-so)
 
-Stars: 9061
+Stars: 9099
 
-Forks: 386
+Forks: 390
 
 License: MIT License
 
@@ -71217,7 +71379,7 @@ Author: [codeanddonuts](https://github.com/codeanddonuts)
 
 Stars: 1137
 
-Forks: 87
+Forks: 86
 
 License: MIT License
 
@@ -71232,7 +71394,7 @@ Repository: [codersguild/System-Design](https://github.com/codersguild/System-De
 
 Author: [codersguild](https://github.com/codersguild)
 
-Stars: 2177
+Stars: 2178
 
 Forks: 417
 
@@ -71283,9 +71445,9 @@ Repository: [deepseek-ai/DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1
 
 Author: [deepseek-ai](https://github.com/deepseek-ai)
 
-Stars: 92055
+Stars: 92058
 
-Forks: 11660
+Forks: 11653
 
 License: MIT License
 
@@ -71319,7 +71481,7 @@ Author: [dgryski](https://github.com/dgryski)
 
 Stars: 2152
 
-Forks: 213
+Forks: 212
 
 License: Other
 
@@ -71334,7 +71496,7 @@ Repository: [dgryski/awesome-go-style](https://github.com/dgryski/awesome-go-sty
 
 Author: [dgryski](https://github.com/dgryski)
 
-Stars: 982
+Stars: 981
 
 Forks: 47
 
@@ -71351,7 +71513,7 @@ Repository: [dgryski/go-perfbook](https://github.com/dgryski/go-perfbook)
 
 Author: [dgryski](https://github.com/dgryski)
 
-Stars: 10897
+Stars: 10896
 
 Forks: 598
 
@@ -71385,9 +71547,9 @@ Repository: [firstcontributions/first-contributions](https://github.com/firstcon
 
 Author: [firstcontributions](https://github.com/firstcontributions)
 
-Stars: 57001
+Stars: 57066
 
-Forks: 113288
+Forks: 113524
 
 License: MIT License
 
@@ -71402,9 +71564,9 @@ Repository: [github/gitignore](https://github.com/github/gitignore)
 
 Author: [github](https://github.com/github)
 
-Stars: 176468
+Stars: 176500
 
-Forks: 81993
+Forks: 81977
 
 License: Creative Commons Zero v1.0 Universal
 
@@ -71453,7 +71615,7 @@ Repository: [google/clusterfuzzlite](https://github.com/google/clusterfuzzlite)
 
 Author: [google](https://github.com/google)
 
-Stars: 545
+Stars: 547
 
 Forks: 57
 
@@ -71504,9 +71666,9 @@ Repository: [intel/intel-one-mono](https://github.com/intel/intel-one-mono)
 
 Author: [intel](https://github.com/intel)
 
-Stars: 10264
+Stars: 11168
 
-Forks: 346
+Forks: 354
 
 License: SIL Open Font License 1.1
 
@@ -71555,9 +71717,9 @@ Repository: [karpathy/LLM101n](https://github.com/karpathy/LLM101n)
 
 Author: [karpathy](https://github.com/karpathy)
 
-Stars: 37487
+Stars: 37490
 
-Forks: 2089
+Forks: 2084
 
 License: Other
 
@@ -71606,7 +71768,7 @@ Repository: [lindelof/awesome-web-effect](https://github.com/lindelof/awesome-we
 
 Author: [lindelof](https://github.com/lindelof)
 
-Stars: 3170
+Stars: 3169
 
 Forks: 200
 
@@ -71642,7 +71804,7 @@ Author: [maidis](https://github.com/maidis)
 
 Stars: 203
 
-Forks: 39
+Forks: 41
 
 License: Creative Commons Zero v1.0 Universal
 
@@ -71674,9 +71836,9 @@ Repository: [mlabonne/llm-course](https://github.com/mlabonne/llm-course)
 
 Author: [mlabonne](https://github.com/mlabonne)
 
-Stars: 85243
+Stars: 85375
 
-Forks: 9899
+Forks: 9919
 
 License: Apache License 2.0
 
@@ -71691,7 +71853,7 @@ Repository: [mydockfinder/mydockfinder-for-Win10-Win11](https://github.com/mydoc
 
 Author: [mydockfinder](https://github.com/mydockfinder)
 
-Stars: 1322
+Stars: 1325
 
 Forks: 279
 
@@ -71742,9 +71904,9 @@ Repository: [nostr-protocol/nostr](https://github.com/nostr-protocol/nostr)
 
 Author: [nostr-protocol](https://github.com/nostr-protocol)
 
-Stars: 12155
+Stars: 12158
 
-Forks: 418
+Forks: 420
 
 License: Other
 
@@ -71759,7 +71921,7 @@ Repository: [nrdmn/awesome-zig](https://github.com/nrdmn/awesome-zig)
 
 Author: [nrdmn](https://github.com/nrdmn)
 
-Stars: 1365
+Stars: 1364
 
 Forks: 95
 
@@ -71776,7 +71938,7 @@ Repository: [oikosohn/korean-nli-datasets](https://github.com/oikosohn/korean-nl
 
 Author: [oikosohn](https://github.com/oikosohn)
 
-Stars: 8
+Stars: 9
 
 Forks: 2
 
@@ -71795,7 +71957,7 @@ Author: [othneildrew](https://github.com/othneildrew)
 
 Stars: 16503
 
-Forks: 22880
+Forks: 22872
 
 License: The Unlicense
 
@@ -71810,7 +71972,7 @@ Repository: [ratfactor/ziglings](https://github.com/ratfactor/ziglings)
 
 Author: [ratfactor](https://github.com/ratfactor)
 
-Stars: 4677
+Stars: 4676
 
 Forks: 454
 
@@ -71895,7 +72057,7 @@ Repository: [rigtorp/awesome-lockfree](https://github.com/rigtorp/awesome-lockfr
 
 Author: [rigtorp](https://github.com/rigtorp)
 
-Stars: 2079
+Stars: 2081
 
 Forks: 189
 
@@ -71963,7 +72125,7 @@ Repository: [sindresorhus/Plash](https://github.com/sindresorhus/Plash)
 
 Author: [sindresorhus](https://github.com/sindresorhus)
 
-Stars: 4045
+Stars: 4044
 
 Forks: 161
 
@@ -71980,9 +72142,9 @@ Repository: [sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesom
 
 Author: [sindresorhus](https://github.com/sindresorhus)
 
-Stars: 67640
+Stars: 67683
 
-Forks: 6240
+Forks: 6237
 
 License: Creative Commons Zero v1.0 Universal
 
@@ -72014,9 +72176,9 @@ Repository: [snflkd/fluent-korean](https://github.com/snflkd/fluent-korean)
 
 Author: [snflkd](https://github.com/snflkd)
 
-Stars: 1537
+Stars: 1548
 
-Forks: 101
+Forks: 100
 
 License: MIT License
 
@@ -72065,7 +72227,7 @@ Repository: [songys/Chatbot_data](https://github.com/songys/Chatbot_data)
 
 Author: [songys](https://github.com/songys)
 
-Stars: 361
+Stars: 362
 
 Forks: 133
 
@@ -72099,9 +72261,9 @@ Repository: [stackblitz/webcontainer-core](https://github.com/stackblitz/webcont
 
 Author: [stackblitz](https://github.com/stackblitz)
 
-Stars: 4649
+Stars: 4650
 
-Forks: 278
+Forks: 279
 
 License: MIT License
 
@@ -72150,7 +72312,7 @@ Repository: [swiftwasm/swift](https://github.com/swiftwasm/swift)
 
 Author: [swiftwasm](https://github.com/swiftwasm)
 
-Stars: 1392
+Stars: 1393
 
 Forks: 29
 
@@ -72184,9 +72346,9 @@ Repository: [theanalyst/awesome-distributed-systems](https://github.com/theanaly
 
 Author: [theanalyst](https://github.com/theanalyst)
 
-Stars: 12454
+Stars: 12455
 
-Forks: 1593
+Forks: 1592
 
 License: Other
 
@@ -72218,7 +72380,7 @@ Repository: [timvisee/send-instances](https://github.com/timvisee/send-instances
 
 Author: [timvisee](https://github.com/timvisee)
 
-Stars: 1145
+Stars: 1144
 
 Forks: 53
 
@@ -72235,7 +72397,7 @@ Repository: [veltman/clmystery](https://github.com/veltman/clmystery)
 
 Author: [veltman](https://github.com/veltman)
 
-Stars: 6317
+Stars: 6323
 
 Forks: 1312
 
@@ -72286,7 +72448,7 @@ Repository: [yackermann/awesome-webauthn](https://github.com/yackermann/awesome-
 
 Author: [yackermann](https://github.com/yackermann)
 
-Stars: 1863
+Stars: 1865
 
 Forks: 157
 
